@@ -54,7 +54,7 @@ Imagenes/                 # originales de marca: Tematica/ (Ejemplo.png = mock a
 tests/{e2e,security}.mjs
 vercel.json · public/_headers   # encabezados de seguridad
 ```
-Tokens: noche `#08080D` fondo / `#101018` superficie / texto `#E8EAED`; día `#F3F1FB` (lavanda) / `#FFFFFF` / `#14122B`; acento violeta `#9A86FF`/`#5B3FD6`, acento 2 azul `#4D8DFF`/`#2457C5`, rojo `#E5484D`/`#C2353A` (solo cuenta regresiva y alertas). Tipografías: **Michroma** (marca/título), **Geist** (texto) y **JetBrains Mono** (terminal y detalles).
+Tokens: noche `#08080D` fondo / `#101018` superficie / texto `#E8EAED`; día `#DEDAEC` (lavanda apagado, menos brillante) / `#EBE8F5` / `#16132C`; acento violeta `#9A86FF`/`#5B3FD6`, acento 2 azul `#4D8DFF`/`#2457C5`, rojo `#E5484D`/`#C2353A` (solo cuenta regresiva y alertas). Tipografías: **Michroma** (marca/título), **Geist** (texto) y **JetBrains Mono** (terminal y detalles).
 
 ## Estado por fase (brief)
 | Fase | Estado | Notas |
@@ -130,3 +130,4 @@ Onda: ahora es `Wave.tsx`, 3 ribbons con relleno suave + resplandor y morphing S
 ## Resumen de la sesión 2026-11-29 (para quien continúe)
 Hecho: identidad Yukastael (marca, fuente, paleta, emblema, favicon, OG), banner con frase y muro de diamante con chispas, terminal emergente, Home guiado por `Imagenes/Tematica/Ejemplo.png` (dragón, foto violeta, ondas, halos), Experiencia con logo Procetradi día/noche, modo día con carácter, hovers diagonales y más lentos, iconos en botones, README/HANDOFF/BRIEF actualizados.
 Sigue: (1) Contacto, (2) Proyectos (pedir a Yohaldo cuáles + capturas), (3) fase 6–7 restante (cursor de terminal, distorsión de tarjetas, LCP/Lighthouse, revisión "look de IA"), (4) despliegue (poner URL absoluta en las meta `og:image` de `index.html`), (5) revisar traducciones en/de.
+- Modo día menos brillante: fondo #DEDAEC con luces #C6B8EF/#B9CDF0, superficies #EBE8F5, texto #16132C; chips/botones semitransparentes (no blanco puro).

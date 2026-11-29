@@ -23,11 +23,11 @@
   --accent-2: #2457c5;
   --accent: #5b3fd6;
   --red: #c2353a;
-  --bg: #f3f1fb;
-  --surface: #ffffff;
-  --text: #14122b;
-  --text-soft: #5b5877;
-  --line: rgb(72 52 170 / 0.15);
+  --bg: #dedaec;
+  --surface: #ebe8f5;
+  --text: #16132c;
+  --text-soft: #4d496b;
+  --line: rgb(72 52 170 / 0.2);
   color-scheme: light;
 }
 
@@ -544,12 +544,12 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 :root[data-theme='light'] body {
   background-color: var(--bg);
   background-image:
-    radial-gradient(55% 45% at 88% -5%, #dccfff 0%, transparent 70%),
-    radial-gradient(50% 45% at -5% 105%, #cfe0ff 0%, transparent 70%),
-    radial-gradient(35% 30% at 50% 50%, #ece6ff 0%, transparent 80%);
+    radial-gradient(55% 45% at 88% -5%, #c6b8ef 0%, transparent 70%),
+    radial-gradient(50% 45% at -5% 105%, #b9cdf0 0%, transparent 70%),
+    radial-gradient(35% 30% at 50% 50%, #d3cbee 0%, transparent 80%);
   background-attachment: fixed;
 }
-:root[data-theme='light'] .rail { background: color-mix(in srgb, #ffffff 70%, var(--bg)); backdrop-filter: blur(10px); }
+:root[data-theme='light'] .rail { background: color-mix(in srgb, #ffffff 30%, var(--bg)); backdrop-filter: blur(10px); }
 :root[data-theme='light'] .page::before, :root[data-theme='light'] .page::after { opacity: 1; }
 :root[data-theme='light'] .page::before { filter: saturate(1.6); }
 :root[data-theme='light'] .page::after { filter: saturate(1.6); }
@@ -562,7 +562,7 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 :root[data-theme='light'] .term__cta { --fill: #4d8dff; }
 /* Tarjetas y chips con volumen */
 :root[data-theme='light'] .chip, :root[data-theme='light'] .home__photo, :root[data-theme='light'] .cert, :root[data-theme='light'] .btn {
-  background-color: rgb(255 255 255 / 0.72); box-shadow: 0 1px 2px rgb(60 40 140 / 0.06), 0 10px 26px -14px rgb(60 40 140 / 0.28);
+  background-color: rgb(245 243 252 / 0.6); box-shadow: 0 1px 2px rgb(60 40 140 / 0.06), 0 10px 26px -14px rgb(60 40 140 / 0.28);
 }
 :root[data-theme='light'] .btn { border-color: color-mix(in srgb, var(--accent) 28%, transparent); backdrop-filter: blur(6px); }
 :root[data-theme='light'] .home__photo { box-shadow: 0 24px 50px -24px rgb(60 40 160 / 0.6); border-color: rgb(90 70 220 / 0.3); }
