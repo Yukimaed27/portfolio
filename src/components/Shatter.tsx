@@ -1,86 +1,56 @@
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
-import { useEffect, useMemo, useRef } from 'react'
+import { useMemo, useRef } from 'react'
 import * as THREE from 'three'
-import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js'
+import { cumulative, generatePCB, sample, type Pt } from '../lib/pcb'
 
 export type Impact = { x: number; y: number } // coordenadas normalizadas (-1..1)
 
-type Shard = { geo: THREE.BufferGeometry; edge: THREE.BufferGeometry; pts: THREE.Vector2[]; pos: THREE.Vector3; vel: THREE.Vector3; spin: THREE.Vector3 }
+type Shard = { geo: THREE.BufferGeometry; pos: THREE.Vector3; vel: THREE.Vector3; spin: THREE.Vector3 }
 
-function makeShard(tri: THREE.Vector2[], size: number): Shard {
-  const cen = new THREE.Vector2().add(tri[0]).add(tri[1]).add(tri[2]).multiplyScalar(1 / 3)
-  let [a, b, c] = tri.map((p) => p.clone().sub(cen))
-  if ((b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x) < 0) [b, c] = [c, b]
-  // La mayoría de los fragmentos tienen una púa corta; unos pocos, una larga.
-  const h = size * (0.12 + Math.random() * 0.22) * (Math.random() < 0.1 ? 1.8 : 1)
-  const v = (p: THREE.Vector2, z = 0) => [p.x, p.y, z]
-  const apex = [0, 0, h]
-  const pts = [...v(a), ...v(b), ...apex, ...v(b), ...v(c), ...apex, ...v(c), ...v(a), ...apex, ...v(a), ...v(c), ...v(b)]
-  const geo = new THREE.BufferGeometry()
-  geo.setAttribute('position', new THREE.Float32BufferAttribute(pts, 3))
-  geo.computeVertexNormals()
-  const edge = new THREE.BufferGeometry()
-  edge.setAttribute('position', new THREE.Float32BufferAttribute([...v(a, 0.01), ...v(b, 0.01), ...v(c, 0.01)], 3))
-  return {
-    geo,
-    edge,
-    pts: [a, b, c],
-    pos: new THREE.Vector3(cen.x, cen.y, 0),
-    vel: new THREE.Vector3(),
-    spin: new THREE.Vector3((Math.random() - 0.5) * 12, (Math.random() - 0.5) * 12, (Math.random() - 0.5) * 8),
-  }
-}
-
+/** Muro limpio: rejilla regular de baldosas planas (sin fragmentos irregulares). Cada una lleva su trozo de la placa en las UV. */
 function buildShards(W: number, H: number): Shard[] {
-  const rows = 9
-  const cols = Math.max(10, Math.round((rows * W) / H))
+  const cols = 14
+  const cell = W / cols
+  const rows = Math.max(6, Math.round(H / cell))
   const cw = W / cols
   const ch = H / rows
-  const grid: THREE.Vector2[][] = []
-  for (let r = 0; r <= rows; r++) {
-    const row: THREE.Vector2[] = []
-    for (let c = 0; c <= cols; c++) {
-      let x = -W / 2 + c * cw
-      let y = -H / 2 + r * ch
-      if (c > 0 && c < cols) x += (Math.random() - 0.5) * cw * 0.7
-      if (r > 0 && r < rows) y += (Math.random() - 0.5) * ch * 0.7
-      row.push(new THREE.Vector2(x, y))
-    }
-    grid.push(row)
-  }
-  const size = Math.min(cw, ch)
+  const gap = Math.min(cw, ch) * 0.012
   const out: Shard[] = []
   for (let r = 0; r < rows; r++) {
     for (let c = 0; c < cols; c++) {
-      const a = grid[r][c], b = grid[r][c + 1], d = grid[r + 1][c], e = grid[r + 1][c + 1]
-      const tris = Math.random() < 0.5 ? [[a, b, e], [a, e, d]] : [[a, b, d], [b, e, d]]
-      tris.forEach((t) => out.push(makeShard(t, size)))
+      const cx = -W / 2 + (c + 0.5) * cw
+      const cy = -H / 2 + (r + 0.5) * ch
+      const geo = new THREE.BoxGeometry(cw - gap, ch - gap, 0.05)
+      const posAttr = geo.getAttribute('position')
+      const uv = new Float32Array(posAttr.count * 2)
+      for (let i = 0; i < posAttr.count; i++) {
+        uv[i * 2] = (posAttr.getX(i) + cx) / W + 0.5
+        uv[i * 2 + 1] = (posAttr.getY(i) + cy) / H + 0.5
+      }
+      geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2))
+      out.push({
+        geo,
+        pos: new THREE.Vector3(cx, cy, 0),
+        vel: new THREE.Vector3(),
+        spin: new THREE.Vector3((Math.random() - 0.5) * 7, (Math.random() - 0.5) * 7, (Math.random() - 0.5) * 3),
+      })
     }
   }
   return out
 }
 
-/** Grafo de vértices del muro: las chispas caminan de un vértice a otro por las aristas. */
-type Graph = { pts: THREE.Vector2[]; nb: number[][] }
-function buildGraph(shards: Shard[]): Graph {
-  const idx = new Map<string, number>()
-  const pts: THREE.Vector2[] = []
-  const nb: Set<number>[] = []
-  const id = (p: THREE.Vector2) => {
-    const k = `${Math.round(p.x * 500)},${Math.round(p.y * 500)}`
-    let i = idx.get(k)
-    if (i === undefined) { i = pts.length; idx.set(k, i); pts.push(p.clone()); nb.push(new Set()) }
-    return i
-  }
-  shards.forEach((s) => {
-    const w = s.pts.map((p) => id(p.clone().add(new THREE.Vector2(s.pos.x, s.pos.y))))
-    for (let i = 0; i < 3; i++) { const a = w[i], b = w[(i + 1) % 3]; nb[a].add(b); nb[b].add(a) }
-  })
-  return { pts, nb: nb.map((n) => [...n]) }
+/** Muro negro: las pistas existen solo como trayectorias invisibles (lib/pcb.ts); lo único que se ve son pequeños parpadeos que las recorren. */
+type Board = { traces: Pt[][]; cw: number; ch: number }
+
+function buildBoard(W: number, H: number): Board {
+  const cw = 2048
+  const ch = Math.max(256, Math.round((cw * H) / W))
+  const { traces } = generatePCB(cw, ch, 170, false)
+  return { traces, cw, ch }
 }
 
-const TRAIL = 9
-const SPARKS = 16
+const BOLTS = 44
+const BOLT_PTS = 9
 
 function glowTexture() {
   const c = document.createElement('canvas')
@@ -88,97 +58,94 @@ function glowTexture() {
   const g = c.getContext('2d')!
   const r = g.createRadialGradient(32, 32, 0, 32, 32, 32)
   r.addColorStop(0, 'rgba(255,255,255,1)')
-  r.addColorStop(0.25, 'rgba(255,255,255,0.55)')
+  r.addColorStop(0.3, 'rgba(255,255,255,0.4)')
   r.addColorStop(1, 'rgba(255,255,255,0)')
   g.fillStyle = r
   g.fillRect(0, 0, 64, 64)
   return new THREE.CanvasTexture(c)
 }
 
-function Sparks({ graph, hidden }: { graph: Graph; hidden: boolean }) {
-  const ref = useRef<THREE.Points>(null)
+/** Pequeños parpadeos eléctricos que siguen las líneas (invisibles) de la placa. */
+function Bolts({ board, W, H, hidden }: { board: Board; W: number; H: number; hidden: boolean }) {
   const tex = useMemo(glowTexture, [])
-  const st = useMemo(
-    () => Array.from({ length: SPARKS }, (_, i) => {
-      const a = Math.floor(Math.random() * graph.pts.length)
-      return { a, b: graph.nb[a][0] ?? a, t: Math.random(), v: 0.9 + Math.random() * 1.3, hue: i % 2, hist: Array.from({ length: TRAIL }, () => new THREE.Vector3(1e4, 1e4, 0)) }
-    }),
-    [graph],
-  )
-  const pos = useMemo(() => new Float32Array(SPARKS * TRAIL * 3), [])
-  const col = useMemo(() => new Float32Array(SPARKS * TRAIL * 3), [])
-  const geo = useMemo(() => {
-    const g = new THREE.BufferGeometry()
-    g.setAttribute('position', new THREE.BufferAttribute(pos, 3))
-    g.setAttribute('color', new THREE.BufferAttribute(col, 3))
-    return g
-  }, [pos, col])
-  const violet = useMemo(() => new THREE.Color('#9a86ff'), [])
-  const blue = useMemo(() => new THREE.Color('#4d8dff'), [])
+  const long = useMemo(() => board.traces.map((pts) => ({ pts, cum: cumulative(pts) })).filter((t) => t.cum[t.cum.length - 1] > board.ch * 0.2), [board])
+  const fresh = (b?: { path: number }) => ({
+    path: Math.floor(Math.random() * long.length),
+    d: -Math.random() * board.cw * 0.6,
+    v: board.cw * (0.18 + Math.random() * 0.4),
+    len: board.cw * (0.012 + Math.random() * 0.03),
+    amp: board.ch * (0.0015 + Math.random() * 0.003),
+    jitter: Array.from({ length: BOLT_PTS }, () => Math.random() - 0.5),
+    next: 0,
+    on: true,
+    ...(b ? {} : {}),
+  })
+  const st = useMemo(() => Array.from({ length: BOLTS }, () => fresh()), [long, board]) // eslint-disable-line react-hooks/exhaustive-deps
+  const linePos = useMemo(() => new Float32Array(BOLTS * (BOLT_PTS - 1) * 2 * 3), [])
+  const dotPos = useMemo(() => new Float32Array(BOLTS * BOLT_PTS * 3), [])
+  const lineGeo = useMemo(() => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(linePos, 3)); return g }, [linePos])
+  const dotGeo = useMemo(() => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(dotPos, 3)); return g }, [dotPos])
+  const toWorld = (p: Pt): [number, number] => [(p[0] / board.cw - 0.5) * W, (0.5 - p[1] / board.ch) * H]
 
-  useFrame((_, dt) => {
-    const d = Math.min(dt, 1 / 30)
-    st.forEach((s, i) => {
-      const A = graph.pts[s.a], B = graph.pts[s.b]
-      const len = A.distanceTo(B) || 1
-      s.t += (s.v * d) / len
-      while (s.t >= 1) {
-        s.t -= 1
-        const prev = s.a
-        s.a = s.b
-        const opts = graph.nb[s.a].filter((n) => n !== prev)
-        const list = opts.length ? opts : graph.nb[s.a]
-        s.b = list[Math.floor(Math.random() * list.length)]
+  useFrame((state, dt) => {
+    if (!long.length) return
+    const now = state.clock.elapsedTime
+    let li = 0
+    st.forEach((b, i) => {
+      b.d += b.v * Math.min(dt, 1 / 30)
+      const path = long[b.path]
+      const total = path.cum[path.cum.length - 1]
+      if (b.d - b.len > total) Object.assign(b, fresh())
+      if (now > b.next) { b.next = now + 0.04 + Math.random() * 0.08; b.jitter = b.jitter.map(() => Math.random() - 0.5); b.on = Math.random() > 0.28 } // parpadeo
+      const out: [number, number][] = []
+      for (let m = 0; m < BOLT_PTS; m++) {
+        const k = m / (BOLT_PTS - 1)
+        const dist = b.d - b.len + k * b.len
+        const { p, n } = sample(path.pts, path.cum, dist)
+        const j = b.jitter[m] * 2 * b.amp * Math.sin(k * Math.PI)
+        out.push(b.on && dist >= 0 && dist <= total ? toWorld([p[0] + n[0] * j, p[1] + n[1] * j]) : [1e4, 1e4])
       }
-      const a = graph.pts[s.a], b = graph.pts[s.b]
-      s.hist.pop()
-      s.hist.unshift(new THREE.Vector3(a.x + (b.x - a.x) * s.t, a.y + (b.y - a.y) * s.t, 0.05))
-      const c = s.hue ? blue : violet
-      s.hist.forEach((h, k) => {
-        const o = (i * TRAIL + k) * 3
-        pos[o] = h.x; pos[o + 1] = h.y; pos[o + 2] = h.z
-        const f = Math.pow(1 - k / TRAIL, 2.2) * 0.85
-        col[o] = c.r * f; col[o + 1] = c.g * f; col[o + 2] = c.b * f
+      out.forEach(([x, y], m) => {
+        const o = (i * BOLT_PTS + m) * 3
+        dotPos[o] = x; dotPos[o + 1] = y; dotPos[o + 2] = 0.05
+        if (m < BOLT_PTS - 1) {
+          let [x2, y2] = out[m + 1]
+          if (x > 1e3 || x2 > 1e3) { x2 = x; y2 = y }
+          linePos[li++] = x; linePos[li++] = y; linePos[li++] = 0.05
+          linePos[li++] = x2; linePos[li++] = y2; linePos[li++] = 0.05
+        }
       })
     })
-    geo.attributes.position.needsUpdate = true
-    geo.attributes.color.needsUpdate = true
+    lineGeo.attributes.position.needsUpdate = true
+    dotGeo.attributes.position.needsUpdate = true
   })
 
   return (
-    <points ref={ref} geometry={geo} visible={!hidden} frustumCulled={false}>
-      <pointsMaterial map={tex} size={16} sizeAttenuation={false} vertexColors transparent depthWrite={false} depthTest={false} blending={THREE.AdditiveBlending} />
-    </points>
+    <group visible={!hidden}>
+      <lineSegments geometry={lineGeo} frustumCulled={false}>
+        <lineBasicMaterial color="#d6e4ff" transparent opacity={0.9} blending={THREE.AdditiveBlending} depthTest={false} depthWrite={false} />
+      </lineSegments>
+      <points geometry={dotGeo} frustumCulled={false}>
+        <pointsMaterial map={tex} color="#7ba7ff" size={7} sizeAttenuation={false} transparent opacity={0.7} depthWrite={false} depthTest={false} blending={THREE.AdditiveBlending} />
+      </points>
+    </group>
   )
 }
 
 function Wall({ impact, onDone }: { impact: Impact | null; onDone: () => void }) {
-  const { viewport, gl, scene } = useThree()
+  const { viewport } = useThree()
   const W = viewport.width
   const H = viewport.height
   const shards = useMemo(() => buildShards(W, H), [W, H])
   const meshes = useRef<(THREE.Mesh | null)[]>([])
-  const light = useRef<THREE.PointLight>(null)
   const started = useRef(false)
   const t0 = useRef(0)
   const finished = useRef(false)
 
-  const material = useMemo(
-    () => new THREE.MeshStandardMaterial({ color: '#0f0c1f', metalness: 1, roughness: 0.3, envMapIntensity: 0.32, flatShading: true }),
-    [],
-  )
-  const edgeMat = useMemo(() => new THREE.LineBasicMaterial({ color: '#7f6ee8', transparent: true, opacity: 0.32 }), [])
-  const graph = useMemo(() => buildGraph(shards), [shards])
-
-  useEffect(() => {
-    const pmrem = new THREE.PMREMGenerator(gl)
-    const env = pmrem.fromScene(new RoomEnvironment(), 0.04).texture
-    scene.environment = env
-    return () => { scene.environment = null; env.dispose(); pmrem.dispose() }
-  }, [gl, scene])
+  const board = useMemo(() => buildBoard(W, H), [W, H])
+  const material = useMemo(() => new THREE.MeshBasicMaterial({ color: '#040407', toneMapped: false }), [])
 
   useFrame((state, dt) => {
-    light.current?.position.set((state.pointer.x * W) / 2, (state.pointer.y * H) / 2, 3.5)
     if (!impact) return
     if (!started.current) {
       started.current = true
@@ -212,15 +179,9 @@ function Wall({ impact, onDone }: { impact: Impact | null; onDone: () => void })
 
   return (
     <>
-      <ambientLight intensity={0.1} />
-      <directionalLight position={[-4, 5, 7]} intensity={0.55} />
-      <pointLight ref={light} color="#8f7bff" intensity={40} distance={14} decay={2} />
-      <pointLight position={[W * 0.35, -H * 0.35, 4]} color="#3d7bff" intensity={14} distance={16} decay={2} />
-      <Sparks graph={graph} hidden={!!impact} />
+      <Bolts board={board} W={W} H={H} hidden={!!impact} />
       {shards.map((s, i) => (
-        <mesh key={i} ref={(el) => { meshes.current[i] = el }} geometry={s.geo} material={material} position={s.pos}>
-          <lineLoop geometry={s.edge} material={edgeMat} />
-        </mesh>
+        <mesh key={i} ref={(el) => { meshes.current[i] = el }} geometry={s.geo} material={material} position={s.pos} />
       ))}
     </>
   )
@@ -233,7 +194,7 @@ export default function Shatter({ impact, onReady, onDone }: { impact: Impact | 
       camera={{ position: [0, 0, 10], fov: 40 }}
       dpr={[1, 1.75]}
       gl={{ antialias: true, powerPreference: 'high-performance' }}
-      onCreated={({ gl }) => { gl.setClearColor('#08080d'); onReady() }}
+      onCreated={({ gl }) => { gl.setClearColor('#040407'); onReady() }}
     >
       <Wall impact={impact} onDone={onDone} />
     </Canvas>

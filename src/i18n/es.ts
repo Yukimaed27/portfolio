@@ -5,7 +5,7 @@ export type ExpOther = { company: string; role: string; period: string }
 
 const es = {
   meta: { title: 'Yukastael · Desarrollador Fullstack', description: 'Portfolio de Yukastael (Yohaldo Vega), desarrollador fullstack con experiencia en web, backend, videojuegos y móvil.' },
-  nav: { open: 'Abrir menú', close: 'Cerrar menú', label: 'Navegación principal', home: 'Inicio', experience: 'Experiencia', skills: 'Skills', projects: 'Proyectos', contact: 'Contacto' },
+  nav: { top: 'Ir al inicio', open: 'Abrir menú', close: 'Cerrar menú', label: 'Navegación principal', home: 'Inicio', experience: 'Experiencia', skills: 'Skills', projects: 'Proyectos', contact: 'Contacto' },
   controls: {
     language: 'Idioma', animations: 'Animaciones', theme: 'Tema',
     animationsOn: 'Desactivar animaciones', animationsOff: 'Activar animaciones',

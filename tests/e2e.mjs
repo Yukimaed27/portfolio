@@ -25,7 +25,7 @@ console.log('\n[Banner]')
   ok('scroll unlocked', await p.evaluate(()=>getComputedStyle(document.documentElement).overflow!=='hidden'))
   await p.reload(); await p.waitForTimeout(600); ok('no banner on repeat visit', await p.locator('.banner').count()===0)
   await c.close() }
-{ const [c,p] = await open({width:1280,height:800},{seen:false}); await p.goto(URL); await p.waitForTimeout(9400)
+{ const [c,p] = await open({width:1280,height:800},{seen:false}); await p.goto(URL); await p.waitForTimeout(11000)
   ok('idle shows "¿Estás ahí?" after 8s', (await p.locator('.banner__alert').innerText()).includes('¿Estás ahí?'))
   ok('countdown shown', /Autodestrucción en [1-5]/.test(await p.locator('.banner__count').innerText()))
   await p.waitForTimeout(9000); ok('auto-break at end of countdown', await p.locator('.banner').count()===0); await c.close() }

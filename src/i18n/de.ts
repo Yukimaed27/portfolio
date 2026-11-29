@@ -1,7 +1,7 @@
 import type { ExpOther, ExpStep, Resources } from './es'
 const de: Resources = {
   meta: { title: 'Yukastael · Fullstack-Entwickler', description: 'Portfolio von Yukastael (Yohaldo Vega), Fullstack-Entwickler mit Erfahrung in Web, Backend, Videospielen und Mobile.' },
-  nav: { open: 'Menü öffnen', close: 'Menü schließen', label: 'Hauptnavigation', home: 'Start', experience: 'Erfahrung', skills: 'Skills', projects: 'Projekte', contact: 'Kontakt' },
+  nav: { top: 'Nach oben', open: 'Menü öffnen', close: 'Menü schließen', label: 'Hauptnavigation', home: 'Start', experience: 'Erfahrung', skills: 'Skills', projects: 'Projekte', contact: 'Kontakt' },
   controls: {
     language: 'Sprache', animations: 'Animationen', theme: 'Design',
     animationsOn: 'Animationen ausschalten', animationsOff: 'Animationen einschalten',

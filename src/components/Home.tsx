@@ -11,7 +11,8 @@ export default function Home() {
   const lang = (i18n.resolvedLanguage ?? 'en').toUpperCase()
   return (
     <section id="home" className="home" aria-labelledby="home-h">
-      <img className="home__art" src="/brand/dragon.webp" alt="" width="900" height="882" aria-hidden="true" />
+      <img className="home__art b-night" src="/brand/dragon.webp" alt="" width="900" height="882" aria-hidden="true" />
+      <img className="home__art b-day" src="/brand/dragon-day.webp" alt="" width="900" height="882" aria-hidden="true" />
       <h1 id="home-h" className="home__name"><span className="home__y">{t('home.name').charAt(0)}</span>{t('home.name').slice(1)}</h1>
       <i className="home__rule" aria-hidden="true" />
       <p className="home__tag">{t('home.tagline')}</p>

@@ -23,8 +23,8 @@
   --accent-2: #2457c5;
   --accent: #5b3fd6;
   --red: #c2353a;
-  --bg: #dedaec;
-  --surface: #ebe8f5;
+  --bg: #d9dbee;
+  --surface: #e8eaf7;
   --text: #16132c;
   --text-soft: #4d496b;
   --line: rgb(72 52 170 / 0.2);
@@ -191,13 +191,13 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
   position: relative; overflow: hidden; isolation: isolate; display: inline-block;
   padding: 12px 24px; border: 1px solid var(--line); border-radius: 12px;
   color: var(--text); font-size: 0.9rem; text-decoration: none; background: transparent;
-  transition: color 450ms var(--ease-out) 120ms, border-color 450ms var(--ease-out), transform 160ms var(--ease-out);
+  transition: color 500ms var(--ease-out), border-color 500ms var(--ease-out), transform 160ms var(--ease-out);
 }
 .btn::before {
   content: ''; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(315deg, var(--accent-2), var(--accent));
   clip-path: polygon(100% 100%, 100% 100%, 100% 100%);
-  transition: clip-path 800ms cubic-bezier(0.77, 0, 0.175, 1);
+  transition: clip-path 950ms cubic-bezier(0.4, 0.1, 0.3, 1);
 }
 .btn:active { transform: scale(0.97); }
 .btn:focus-visible { color: #fff; border-color: var(--accent); }
@@ -209,10 +209,10 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 
 /* Banner */
 .banner {
-  position: fixed; inset: 0; z-index: 100; background: #08080d; color: #e8eaed; overflow: hidden;
+  position: fixed; inset: 0; z-index: 100; background: #040407; color: #e8eaed; overflow: hidden;
 }
 .banner--breaking:not(.banner--lite) { background: transparent; pointer-events: none; }
-.banner__stage { position: absolute; inset: 0; opacity: 0; transition: opacity 600ms var(--ease-out); }
+.banner__stage { position: absolute; inset: 0; opacity: 0; transition: opacity 1400ms var(--ease-out) 700ms; }
 .banner__stage.is-ready { opacity: 1; }
 .banner__canvas { position: absolute; inset: 0; }
 .banner__content {
@@ -233,7 +233,8 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 /* Versión ligera (móvil): dos mitades que se separan en diagonal */
 .banner--lite { background: transparent; }
 .banner__half {
-  position: absolute; inset: 0; background: linear-gradient(135deg, #08080d 0%, #1a1530 42%, #08080d 58%, #120f22 100%);
+  position: absolute; inset: 0;
+  background: #040407;
   transition: transform 800ms cubic-bezier(0.77, 0, 0.175, 1), opacity 800ms var(--ease-out);
 }
 .banner__half--a { clip-path: polygon(0 0, 100% 0, 0 100%); }
@@ -413,9 +414,9 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 .home__art {
   position: absolute; z-index: -1; right: 0; top: -2svh; height: min(62svh, 560px); width: auto; max-width: 42vw;
   object-fit: contain; pointer-events: none; opacity: 0.62;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 78%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 82%, transparent 100%), linear-gradient(180deg, #000 62%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 82%, transparent 100%), linear-gradient(180deg, #000 62%, transparent 100%); -webkit-mask-composite: source-in; mask-composite: intersect;
 }
-:root[data-theme='light'] .home__art { filter: brightness(0.5) saturate(1.8) contrast(1.1); opacity: 0.5; }
+:root[data-theme='light'] .home__art.b-night { display: none; }
 @media (max-width: 1100px) { .home__art { opacity: 0.16; } }
 @media (max-width: 720px) { .home__art { display: none; } }
 @media (prefers-reduced-motion: no-preference) {
@@ -509,7 +510,7 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
   --fill: var(--accent);
   background-image: linear-gradient(to top left, var(--fill) 50%, transparent 50%);
   background-repeat: no-repeat; background-position: 0 0; background-size: 250% 250%;
-  transition: background-position 750ms cubic-bezier(0.77, 0, 0.175, 1), color var(--t-detail) var(--ease-out), border-color var(--t-detail) var(--ease-out);
+  transition: background-position 900ms cubic-bezier(0.4, 0.1, 0.3, 1), color var(--t-detail) var(--ease-out), border-color var(--t-detail) var(--ease-out);
 }
 .term__cta { --fill: var(--accent-2); }
 .ctl { --fill: color-mix(in srgb, var(--accent) 24%, transparent); }
@@ -534,7 +535,7 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
   background: radial-gradient(closest-side, color-mix(in srgb, var(--accent-2) 14%, transparent), transparent); }
 .exp__metric { text-shadow: 0 0 40px color-mix(in srgb, var(--accent-2) 45%, transparent); }
 .exp__bar span::after { content: ''; position: absolute; left: -3px; bottom: -3px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
-.exp__list li { transition: background-position 750ms cubic-bezier(0.77, 0, 0.175, 1), color var(--t-detail) var(--ease-out); background: linear-gradient(to top left, color-mix(in srgb, var(--accent) 8%, transparent) 50%, transparent 50%) 0 0 / 250% 250% no-repeat; }
+.exp__list li { transition: background-position 900ms cubic-bezier(0.4, 0.1, 0.3, 1), color var(--t-detail) var(--ease-out); background: linear-gradient(to top left, color-mix(in srgb, var(--accent) 8%, transparent) 50%, transparent 50%) 0 0 / 250% 250% no-repeat; }
 @media (hover: hover) and (pointer: fine) { .exp__list li:hover { background-position: 100% 100%; } }
 .exp__logo.b-day { display: none; }
 :root[data-theme='light'] .exp__logo.b-night { display: none; }
@@ -544,12 +545,12 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 :root[data-theme='light'] body {
   background-color: var(--bg);
   background-image:
-    radial-gradient(55% 45% at 88% -5%, #c6b8ef 0%, transparent 70%),
-    radial-gradient(50% 45% at -5% 105%, #b9cdf0 0%, transparent 70%),
-    radial-gradient(35% 30% at 50% 50%, #d3cbee 0%, transparent 80%);
+    radial-gradient(55% 45% at 88% -5%, #b9b4ee 0%, transparent 70%),
+    radial-gradient(50% 45% at -5% 105%, #aec6f0 0%, transparent 70%),
+    radial-gradient(35% 30% at 50% 50%, #cfd0ee 0%, transparent 80%);
   background-attachment: fixed;
 }
-:root[data-theme='light'] .rail { background: color-mix(in srgb, #ffffff 30%, var(--bg)); backdrop-filter: blur(10px); }
+:root[data-theme='light'] .rail { background: color-mix(in srgb, var(--bg) 88%, #ffffff); backdrop-filter: blur(10px); }
 :root[data-theme='light'] .page::before, :root[data-theme='light'] .page::after { opacity: 1; }
 :root[data-theme='light'] .page::before { filter: saturate(1.6); }
 :root[data-theme='light'] .page::after { filter: saturate(1.6); }
@@ -562,7 +563,7 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 :root[data-theme='light'] .term__cta { --fill: #4d8dff; }
 /* Tarjetas y chips con volumen */
 :root[data-theme='light'] .chip, :root[data-theme='light'] .home__photo, :root[data-theme='light'] .cert, :root[data-theme='light'] .btn {
-  background-color: rgb(245 243 252 / 0.6); box-shadow: 0 1px 2px rgb(60 40 140 / 0.06), 0 10px 26px -14px rgb(60 40 140 / 0.28);
+  background-color: rgb(232 234 250 / 0.6); box-shadow: 0 1px 2px rgb(60 40 140 / 0.06), 0 10px 26px -14px rgb(60 40 140 / 0.28);
 }
 :root[data-theme='light'] .btn { border-color: color-mix(in srgb, var(--accent) 28%, transparent); backdrop-filter: blur(6px); }
 :root[data-theme='light'] .home__photo { box-shadow: 0 24px 50px -24px rgb(60 40 160 / 0.6); border-color: rgb(90 70 220 / 0.3); }
@@ -573,3 +574,32 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 :root[data-theme='light'] section { border-bottom-color: rgb(72 52 170 / 0.12); }
 :root[data-theme='light'] .exp__metric { text-shadow: 0 0 40px color-mix(in srgb, var(--accent-2) 30%, transparent); }
 :root[data-theme='light'] .home__photo::after { background: linear-gradient(180deg, transparent 55%, rgb(15 13 31 / 0.85)); }
+
+/* Dragón del día: ilustración índigo con cresta violeta (Imagenes/Imagenes pedidas) */
+.home__art.b-day { display: none; }
+:root[data-theme='light'] .home__art.b-day { display: block; opacity: 0.92; filter: drop-shadow(0 20px 34px rgb(70 50 190 / 0.28)); }
+@media (max-width: 1100px) { :root[data-theme='light'] .home__art.b-day { opacity: 0.2; } }
+@media (max-width: 720px) { :root[data-theme='light'] .home__art.b-day { display: none; } }
+.rail__brand { display: block; border-radius: 10px; transition: transform 200ms var(--ease-out), filter 200ms var(--ease-out); }
+.rail__brand:active { transform: scale(0.94); }
+@media (hover: hover) and (pointer: fine) { .rail__brand:hover { transform: translateY(-2px); filter: drop-shadow(0 4px 10px color-mix(in srgb, var(--accent) 60%, transparent)); } }
+
+
+.banner__bolts { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; transition: opacity 250ms var(--ease-out); }
+.banner--breaking .banner__bolts { opacity: 0; }
+.bolt { fill: none; stroke: #cfe0ff; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 26 3800; stroke-dashoffset: 3826; filter: drop-shadow(0 0 3px #6f9eff); animation: bolt-run 2.6s linear infinite, bolt-blink 0.45s steps(2, jump-none) infinite; }
+@keyframes bolt-run { to { stroke-dashoffset: 0; } }
+@keyframes bolt-blink { 50% { opacity: 0.35; } }
+
+
+/* Secuencia de entrada: todo oscuro; a los 2 s aparece el logo y después el texto */
+:root:not([data-motion='off']) .banner__emblem { opacity: 0; animation: reveal-logo 900ms var(--ease-out) 2s forwards; }
+:root:not([data-motion='off']) .banner__name { opacity: 0; animation: reveal-text 1000ms var(--ease-out) 2.9s forwards; }
+:root:not([data-motion='off']) .banner__bolts { opacity: 0; animation: reveal-bolts 1400ms var(--ease-out) 0.7s forwards; }
+:root:not([data-motion='off']) .banner--breaking .banner__bolts { animation: none; opacity: 0; }
+@keyframes reveal-logo {
+  from { opacity: 0; transform: scale(0.94); filter: blur(8px) drop-shadow(0 0 24px rgb(154 134 255 / 0.45)); }
+  to { opacity: 1; transform: none; filter: blur(0) drop-shadow(0 0 24px rgb(154 134 255 / 0.45)); }
+}
+@keyframes reveal-text { from { opacity: 0; transform: translateY(10px); filter: blur(5px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes reveal-bolts { to { opacity: 1; } }

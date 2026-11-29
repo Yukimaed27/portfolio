@@ -74,7 +74,7 @@ export default function SideNav() {
   return (
     <>
       <div className="rail">
-        <span className="rail__brand" aria-hidden="true"><img className="b-night" src="/brand/emblem.png" alt="" width="320" height="294" /><img className="b-day" src="/brand/emblem-day.png" alt="" width="320" height="313" /></span>
+        <a className="rail__brand" href="#home" aria-label={t('nav.top')} title={t('nav.top')} onClick={(e) => { e.preventDefault(); close(); window.scrollTo({ top: 0, behavior: document.documentElement.dataset.motion === 'off' ? 'auto' : 'smooth' }); history.replaceState(null, '', location.pathname + location.search) }}><img className="b-night" src="/brand/emblem.png" alt="" width="320" height="294" /><img className="b-day" src="/brand/emblem-day.png" alt="" width="320" height="313" /></a>
         <button ref={toggleRef} className="burger" aria-expanded={open} aria-controls="menu-panel"
           aria-label={open ? t('nav.close') : t('nav.open')} onClick={() => setOpen((v) => !v)}>
           <span /><span /><span />

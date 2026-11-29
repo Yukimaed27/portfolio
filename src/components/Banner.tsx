@@ -1,6 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useMotionOn } from '../hooks/usePrefs'
+import { cumulative, generatePCB, sample, type Pt } from '../lib/pcb'
 import type { Impact } from './Shatter'
 
 const Shatter = lazy(() => import('./Shatter'))
@@ -21,6 +22,24 @@ export function shouldShowBanner(): boolean {
   } catch { return true }
 }
 
+/** Rayos para la versión ligera: polilíneas dentadas sobre pistas largas, animadas con stroke-dasharray en CSS. */
+function makeBolts(traces: Pt[][], n: number): string[] {
+  const long = traces.map((pts) => ({ pts, cum: cumulative(pts) })).filter((t) => t.cum[t.cum.length - 1] > 500)
+  const out: string[] = []
+  for (let i = 0; i < n && long.length; i++) {
+    const t = long[Math.floor(Math.random() * long.length)]
+    const total = t.cum[t.cum.length - 1]
+    const pts: string[] = []
+    for (let d = 0; d <= total; d += 16) {
+      const { p, n: nv } = sample(t.pts, t.cum, d)
+      const j = (Math.random() - 0.5) * 9
+      pts.push(`${(p[0] + nv[0] * j).toFixed(1)},${(p[1] + nv[1] * j).toFixed(1)}`)
+    }
+    out.push(pts.join(' '))
+  }
+  return out
+}
+
 type Props = { onBreak: () => void; onGone: () => void }
 
 export default function Banner({ onBreak, onGone }: Props) {
@@ -32,6 +51,14 @@ export default function Banner({ onBreak, onGone }: Props) {
   const [ready, setReady] = useState(false)
   const broken = useRef(false)
   const gone = useRef(false)
+
+  // Versión ligera (móvil, vertical): fondo negro con pequeños parpadeos SVG que recorren pistas invisibles.
+  const [bolts, setBolts] = useState<string[]>([])
+  useEffect(() => {
+    if (!lite) return
+    const { traces } = generatePCB(780, 1688, 150, false)
+    setBolts(makeBolts(traces, 34))
+  }, [lite])
 
   const finish = useCallback(() => {
     if (gone.current) return
@@ -76,7 +103,7 @@ export default function Banner({ onBreak, onGone }: Props) {
 
   // Inactividad: a los 8 s aparece "¿Estás ahí?" y una cuenta de 5 s rompe el banner solo.
   useEffect(() => {
-    if (!motion) return
+    if (!motion || (!lite && !ready)) return // el reloj de inactividad empieza cuando el muro ya se ve
     let tick = 0
     const idle = window.setTimeout(() => {
       let n = COUNT_FROM
@@ -87,7 +114,7 @@ export default function Banner({ onBreak, onGone }: Props) {
       }, 1000)
     }, IDLE_MS)
     return () => { clearTimeout(idle); clearInterval(tick) }
-  }, [motion, breakNow])
+  }, [motion, lite, ready, breakNow])
 
   return (
     <div className={`banner${impact ? ' banner--breaking' : ''}${lite ? ' banner--lite' : ''}`} role="dialog" aria-modal="true" aria-label={t('banner.enter')}>
@@ -95,6 +122,13 @@ export default function Banner({ onBreak, onGone }: Props) {
         <>
           <div className="banner__half banner__half--a" />
           <div className="banner__half banner__half--b" />
+          {bolts.length > 0 && (
+            <svg className="banner__bolts" viewBox="0 0 780 1688" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              {bolts.map((pts, i) => (
+                <polyline key={i} points={pts} className="bolt" style={{ animationDelay: `-${(i * 0.77) % 5}s`, animationDuration: `${1.8 + (i % 5) * 0.6}s` }} />
+              ))}
+            </svg>
+          )}
         </>
       ) : (
         <Suspense fallback={null}>
