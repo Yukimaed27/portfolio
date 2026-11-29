@@ -20,7 +20,19 @@ const flag = (children: ReactNode) => (
   </svg>
 )
 
-export const FlagES = () => flag(<><rect width="20" height="14" fill="#c60b1e" /><rect y="3.5" width="20" height="7" fill="#ffc400" /></>)
+export const FlagES = () => flag(
+  <>
+    <rect width="20" height="14" fill="#fff" />
+    <rect width="6.67" height="14" fill="#d91023" />
+    <rect x="13.33" width="6.67" height="14" fill="#d91023" />
+    {/* escudo simplificado */}
+    <circle cx="10" cy="7" r="2.6" fill="#f3d7a0" stroke="#8b6a2c" strokeWidth=".35" />
+    <path d="M8.1 5.6h3.8v1.5H8.1z" fill="#d91023" />
+    <path d="M8.1 7.1h1.9v1.6a1.9 1.9 0 0 1-1.9-1.6z" fill="#2d7bd0" />
+    <path d="M10 7.1h1.9a1.9 1.9 0 0 1-1.9 1.6z" fill="#fff" />
+    <path d="M8.2 9.7c.9.6 2.7.6 3.6 0" stroke="#2f8f3a" strokeWidth=".6" fill="none" strokeLinecap="round" />
+  </>,
+)
 export const FlagDE = () => flag(<><rect width="20" height="4.67" fill="#111" /><rect y="4.67" width="20" height="4.67" fill="#dd0000" /><rect y="9.33" width="20" height="4.67" fill="#ffce00" /></>)
 export const FlagEN = () => flag(
   <>

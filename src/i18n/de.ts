@@ -3,7 +3,7 @@ const de: Resources = {
   meta: { title: 'Yukastael · Fullstack-Entwickler', description: 'Portfolio von Yukastael (Yohaldo Vega), Fullstack-Entwickler mit Erfahrung in Web, Backend, Videospielen und Mobile.' },
   nav: { top: 'Nach oben', open: 'Menü öffnen', close: 'Menü schließen', label: 'Hauptnavigation', home: 'Start', experience: 'Erfahrung', skills: 'Skills', projects: 'Projekte', contact: 'Kontakt' },
   controls: {
-    language: 'Sprache', animations: 'Animationen', theme: 'Design',
+    language: 'Sprache', animations: 'Animationen', theme: 'Darstellung',
     animationsOn: 'Animationen ausschalten', animationsOff: 'Animationen einschalten',
     themeToDark: 'Zum Nachtmodus wechseln', themeToLight: 'Zum Tagmodus wechseln',
   },
@@ -84,6 +84,17 @@ const de: Resources = {
     ],
     view: 'Zertifikat ansehen', close: 'Schließen', pending: 'Zertifikatsbild folgt.',
     reposLoading: 'Repositories werden geladen…', reposError: 'Die Repositories konnten nicht geladen werden.', reposEmpty: 'Noch keine öffentlichen Repositories.', noDescription: 'Keine Beschreibung.', otherLang: 'Andere',
+  },
+  projects: {
+    lead: 'Eine Auswahl meiner Arbeiten. Jede Karte zeigt das Problem, meine Rolle und die eingesetzte Technologie.', example: 'Beispiel', code: 'Code', demo: 'Demo',
+    items: [
+      { title: 'Prozessautomatisierung mit KI', desc: 'Automatisierte Lösung mit Python und der ChatGPT-API (REST), die das Informationsmanagement um 35 % verbesserte – mit Integrationsprüfung, Versionskontrolle mit Git und kontinuierlichen Tests.', role: 'Process Engineer Trainee · Procetradi' },
+      { title: 'C#-Videospiel (Beispiel)', desc: 'Spielprototyp mit grundlegenden Mechaniken, Zustandsverwaltung und einer einfachen komponentenbasierten Architektur. Beispieltext: wird durch das echte Projekt ersetzt.', role: 'Spieleentwicklung' },
+      { title: 'REST-API mit Spring Boot (Beispiel)', desc: 'API zur Verwaltung von Ressourcen mit Authentifizierung, Validierung und relationaler Datenbank, mit Docker bereitgestellt. Beispieltext: wird durch das echte Projekt ersetzt.', role: 'Backend' },
+    ],
+  },
+  contact: {
+    status: 'Offen für neue Möglichkeiten', lead: 'Sollen wir gemeinsam etwas bauen?', text: 'Ich bin offen für neue Möglichkeiten und Zusammenarbeit. Schreib mir oder finde mich auf LinkedIn und GitHub.', email: 'Schreib mir', footer: 'Gebaut mit React, TypeScript und viel Kaffee.',
   },
   sections: {
     home: 'Start', experience: 'Erfahrung', skills: 'Skills', projects: 'Projekte', contact: 'Kontakt',

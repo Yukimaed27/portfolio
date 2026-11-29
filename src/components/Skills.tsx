@@ -2,7 +2,7 @@ import { useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { CERT_IDS, TECH, type TechItem } from '../data/tech'
 import { useRepos, type Repo } from '../hooks/useRepos'
-import { LINKS } from '../config'
+import { LINKS, PINNED_REPOS } from '../config'
 import RevealTitle from './RevealTitle'
 
 type Cert = { id: string; title: string; issuer: string; date: string; hours: string; desc: string }
@@ -51,7 +51,7 @@ function Repos() {
   const groups = useMemo(() => {
     if (state.status !== 'ok') return []
     const m = new Map<string, Repo[]>()
-    state.repos.forEach((r) => { const k = r.language ?? t('skills.otherLang'); m.set(k, [...(m.get(k) ?? []), r]) })
+    state.repos.filter((r) => !PINNED_REPOS.length || PINNED_REPOS.includes(r.name)).forEach((r) => { const k = r.language ?? t('skills.otherLang'); m.set(k, [...(m.get(k) ?? []), r]) })
     return [...m.entries()].sort((a, b) => b[1].length - a[1].length)
   }, [state, t])
 

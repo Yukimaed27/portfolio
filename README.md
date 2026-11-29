@@ -16,4 +16,5 @@ Pruebas (`tests/e2e.mjs`, `tests/security.mjs`) requieren `playwright-core` y un
 
 ## Documentación
 - `BRIEF.md`: decisiones y requisitos de Yohaldo.
+- `CONTENIDO.md`: qué es real y qué es de ejemplo (datos pendientes).
 - `HANDOFF.md`: estado, estructura, reglas, pendientes y notas técnicas para continuar.

@@ -5,6 +5,9 @@ export const LINKS = {
 
 export const GITHUB_USER = 'Yukimaed27'
 
+/** Nombres de repositorios a mostrar en Skills. Vacío = todos los públicos que no sean forks. Ej.: ['mi-repo', 'otro-repo'] */
+export const PINNED_REPOS: string[] = []
+
 /**
  * El correo nunca se muestra como texto: se arma al hacer clic.
  * Vive en VITE_CONTACT_EMAIL_B64 (base64) para que no aparezca en claro en el código publicado.

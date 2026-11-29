@@ -6,6 +6,9 @@ import IntroTerminal from './components/IntroTerminal'
 import Home from './components/Home'
 import { useSmoothScroll } from './hooks/useSmoothScroll'
 import Skills from './components/Skills'
+import Projects from './components/Projects'
+import Contact from './components/Contact'
+import TerminalCursor from './components/TerminalCursor'
 import SideNav, { SECTIONS } from './components/SideNav'
 
 function shouldRunIntro() {
@@ -35,14 +38,18 @@ export default function App() {
       <div className={`page${intro === 'pending' ? ' is-hidden' : ''}`} inert={bannerOn || intro === 'pending'}>
       <SideNav />
       <main>
-        {SECTIONS.map((id) => id === 'home' ? <Home key={id} /> : id === 'experience' ? <Experience key={id} /> : id === 'skills' ? <Skills key={id} /> : (
-          <section key={id} id={id} aria-labelledby={`${id}-h`}>
-            <h2 id={`${id}-h`}>{t(`sections.${id}`)}</h2>
-            <p>{t('sections.placeholder')}</p>
-          </section>
-        ))}
+        {SECTIONS.map((id) => {
+          switch (id) {
+            case 'home': return <Home key={id} />
+            case 'experience': return <Experience key={id} />
+            case 'skills': return <Skills key={id} />
+            case 'projects': return <Projects key={id} />
+            case 'contact': return <Contact key={id} />
+          }
+        })}
       </main>
       </div>
+      <TerminalCursor />
       {broken && intro !== 'done' && <IntroTerminal onClosing={onIntroClosing} onDone={onIntroDone} />}
       {bannerOn && <Banner onBreak={onBreak} onGone={onGone} />}
     </>

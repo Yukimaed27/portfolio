@@ -89,6 +89,17 @@ const es = {
     view: 'Ver certificado', close: 'Cerrar', pending: 'Imagen del certificado pendiente.',
     reposLoading: 'Cargando repositorios…', reposError: 'No se pudieron cargar los repositorios.', reposEmpty: 'Aún no hay repositorios públicos.', noDescription: 'Sin descripción.', otherLang: 'Otros',
   },
+  projects: {
+    lead: 'Una selección de trabajos. Cada tarjeta muestra el problema, el rol y la tecnología usada.', example: 'Ejemplo', code: 'Código', demo: 'Demo',
+    items: [
+      { title: 'Automatización de procesos con IA', desc: 'Solución automatizada con Python y la API de ChatGPT (REST) que mejoró la administración de la información en un 35 %, con validación de la integración, control de versiones con Git y pruebas continuas.', role: 'Process Engineer Trainee · Procetradi' },
+      { title: 'Videojuego en C# (ejemplo)', desc: 'Prototipo de videojuego con mecánicas básicas, gestión de estados y una arquitectura simple por componentes. Descripción de ejemplo: se reemplazará con el proyecto real.', role: 'Desarrollo de videojuegos' },
+      { title: 'API REST con Spring Boot (ejemplo)', desc: 'API para gestionar recursos con autenticación, validaciones y base de datos relacional, desplegada con Docker. Descripción de ejemplo: se reemplazará con el proyecto real.', role: 'Backend' },
+    ],
+  },
+  contact: {
+    status: 'Abierto a nuevas oportunidades', lead: '¿Construimos algo juntos?', text: 'Estoy abierto a nuevas oportunidades y colaboraciones. Escríbeme o encuéntrame en LinkedIn y GitHub.', email: 'Escribirme', footer: 'Hecho con React, TypeScript y mucho café.',
+  },
   sections: {
     home: 'Inicio', experience: 'Experiencia', skills: 'Skills', projects: 'Proyectos', contact: 'Contacto',
     placeholder: 'En construcción.',

@@ -265,3 +265,4 @@ Empieza por la fase 1 (base) y pregúntame lo que falte antes de decidir por tu 
 - Hovers: relleno diagonal desde la esquina inferior derecha hacia la superior izquierda, algo más lentos.
 - Home en una sola pantalla; foto violeta y dragón de fondo; ondas animadas (dos); modo día con más carácter.
 - Experiencia: logo de Procetradi (blanco de noche, azul de día).
+- Bandera de español: Perú. Esqueleto completo (Proyectos y Contacto con ejemplos); el contenido real se aporta después (ver `CONTENIDO.md`).

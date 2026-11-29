@@ -157,6 +157,21 @@ console.log('\n[Móvil 390px]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(800)
   ok('no horizontal overflow desktop', await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1)); await c.close() }
 
+console.log('\n[Proyectos y Contacto]')
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(900)
+  ok('proyectos: 3 tarjetas', await p.locator('.project').count()===3)
+  ok('proyectos: 2 marcadas como ejemplo', await p.locator('.project__meta em').count()===2)
+  ok('proyectos: solo enlaces https', (await p.$$eval('.project__links a', a=>a.every(x=>x.href.startsWith('https://')))))
+  ok('contacto: el correo no aparece como texto', !/@/.test(await p.locator('#contact').innerText()))
+  ok('contacto: 4 botones (correo, LinkedIn, GitHub, CV)', await p.locator('#contact .btn').count()===4)
+  ok('cursor de terminal presente con puntero fino', await p.locator('.tcursor').count()===1)
+  ok('bandera de español = Perú (rojo-blanco-rojo)', await p.locator('.lang > .ctl svg rect[fill="#d91023"]').count()>=1)
+  await c.close() }
+{ const [c,p] = await open({width:390,height:780},{touch:true}); await p.goto(URL); await p.waitForTimeout(900)
+  ok('móvil: sin cursor de terminal visible', await p.locator('.tcursor').count()===0 || !(await p.locator('.tcursor').first().isVisible()))
+  ok('móvil: sin desbordamiento con Proyectos y Contacto', await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1))
+  await c.close() }
+
 console.log('\n[Consola]'); ok('no page/console errors', errs.length===0, errs.join(' | '))
 await b.close()
 console.log(`\n${pass} ok, ${fails.length} fallos`); if (fails.length) { console.log(fails.map(f=>' - '+f).join('\n')); process.exit(1) }

@@ -85,6 +85,17 @@ const en: Resources = {
     view: 'View certificate', close: 'Close', pending: 'Certificate image pending.',
     reposLoading: 'Loading repositories…', reposError: 'Could not load the repositories.', reposEmpty: 'No public repositories yet.', noDescription: 'No description.', otherLang: 'Other',
   },
+  projects: {
+    lead: 'A selection of work. Each card shows the problem, the role and the technology used.', example: 'Example', code: 'Code', demo: 'Demo',
+    items: [
+      { title: 'Process automation with AI', desc: 'Automated solution built with Python and the ChatGPT API (REST) that improved information management by 35%, with integration validation, Git version control and continuous testing.', role: 'Process Engineer Trainee · Procetradi' },
+      { title: 'C# video game (example)', desc: 'Game prototype with basic mechanics, state management and a simple component-based architecture. Sample description: it will be replaced with the real project.', role: 'Game development' },
+      { title: 'REST API with Spring Boot (example)', desc: 'API to manage resources with authentication, validation and a relational database, deployed with Docker. Sample description: it will be replaced with the real project.', role: 'Backend' },
+    ],
+  },
+  contact: {
+    status: 'Open to new opportunities', lead: 'Shall we build something together?', text: 'I\'m open to new opportunities and collaborations. Write to me or find me on LinkedIn and GitHub.', email: 'Write to me', footer: 'Built with React, TypeScript and a lot of coffee.',
+  },
   sections: {
     home: 'Home', experience: 'Experience', skills: 'Skills', projects: 'Projects', contact: 'Contact',
     placeholder: 'Under construction.',

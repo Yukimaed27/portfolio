@@ -1,0 +1,8 @@
+[build]
+  command = "pnpm install --frozen-lockfile && pnpm build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  PNPM_VERSION = "12"
+  # Define VITE_CONTACT_EMAIL_B64 y VITE_SITE_URL en el panel de Netlify (Site settings → Environment variables).
