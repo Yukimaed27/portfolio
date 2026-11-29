@@ -1,15 +1,15 @@
 import type { ExpOther, ExpStep, Resources } from './es'
 const de: Resources = {
-  meta: { title: 'Yohaldo Vega · Fullstack-Entwickler', description: 'Portfolio von Yohaldo Vega, Fullstack-Entwickler mit Erfahrung in Web, Backend, Videospielen und Mobile.' },
+  meta: { title: 'Yukastael · Fullstack-Entwickler', description: 'Portfolio von Yukastael (Yohaldo Vega), Fullstack-Entwickler mit Erfahrung in Web, Backend, Videospielen und Mobile.' },
   nav: { open: 'Menü öffnen', close: 'Menü schließen', label: 'Hauptnavigation', home: 'Start', experience: 'Erfahrung', skills: 'Skills', projects: 'Projekte', contact: 'Kontakt' },
   controls: {
     language: 'Sprache', animations: 'Animationen', theme: 'Design',
     animationsOn: 'Animationen ausschalten', animationsOff: 'Animationen einschalten',
     themeToDark: 'Zum Nachtmodus wechseln', themeToLight: 'Zum Tagmodus wechseln',
   },
-  banner: { hint: 'Tippen oder klicken, um einzutreten', idle: 'Bist du da?', countdown: 'Selbstzerstörung in {{n}}', enter: 'Portfolio betreten' },
+  banner: { hint: 'Sollen wir etwas bauen?', go: 'Lass uns etwas bauen!', idle: 'Bist du da?', countdown: 'Selbstzerstörung in {{n}}', enter: 'Portfolio betreten' },
   intro: {
-    title: 'yohaldo@portfolio: ~',
+    title: 'yukastael@portfolio: ~',
     boot: ['Profil wird geladen', 'Verfügbare Sprachen: es · en · de', 'Oberfläche bereit'],
     lastLogin: 'Letzter Zugriff: {{date}}',
     launching: 'Portfolio wird geöffnet…',
@@ -18,7 +18,9 @@ const de: Resources = {
     progress: 'Fortschritt der Sequenz',
   },
   home: {
-    name: 'Yohaldo Vega',
+    name: 'Yukastael',
+    photoAlt: 'Porträt von Yohaldo Vega',
+    tagline: 'Softwareingenieur',
     roles: ['Backend', 'Fullstack'],
     skip: 'Terminal überspringen',
     email: 'E-Mail',

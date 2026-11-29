@@ -1,9 +1,9 @@
 # HANDOFF — contexto para continuar el portfolio
 
-Última actualización: 2026-11-29. Lee primero `BRIEF.md` (decisiones de Yohaldo: lo "Decidido" no se discute; lo "Propuesta" se puede ajustar explicando por qué). Este archivo dice **qué está hecho, cómo está hecho y por dónde seguir**.
+Última actualización: 2026-11-29 (identidad Yukastael, modo día renovado, hovers diagonales, hero a una pantalla). Lee primero `BRIEF.md` (decisiones de Yohaldo: lo "Decidido" no se discute; lo "Propuesta" se puede ajustar explicando por qué). Este archivo dice **qué está hecho, cómo está hecho y por dónde seguir**.
 
 ## Qué es
-Portfolio personal de Yohaldo Vega (fullstack, 10.º ciclo de Ingeniería de Software). Sitio estático en **Vite + React + TypeScript**, en español, inglés y alemán, noche/día, con animaciones que se pueden apagar. Estilo sobrio, minimalista y elegante, sin "look de IA" (sin degradados morados, sin emojis como iconos, líneas de 1 px, un solo acento por zona).
+Portfolio personal de Yohaldo Vega, que usa la marca **Yukastael** (fullstack, 10.º ciclo de Ingeniería de Software). Sitio estático en **Vite + React + TypeScript**, en español, inglés y alemán, noche/día, con animaciones que se pueden apagar. Estilo sobrio y futurista tipo terminal, con la paleta del emblema (violeta + azul sobre negro) usada con mesura: líneas de 1 px, brillos sutiles, sin emojis como iconos. (El brief original pedía evitar degradados morados; Yohaldo cambió la paleta a violeta/azul al diseñar su marca, así que el violeta es ahora la identidad.)
 
 Repositorio: https://github.com/Yukimaed27/portfolio.git · Usuario de GitHub: `Yukimaed27`.
 
@@ -22,9 +22,9 @@ pnpm install          # instalar
 pnpm dev              # desarrollo (http://localhost:5173)
 pnpm build            # tsc -b && vite build
 pnpm preview --port 4173
-pnpm lint             # oxlint (quedan 5 avisos de "only-export-components", inofensivos)
+pnpm lint             # oxlint (solo avisos: fast-refresh, y purity/immutability por Math.random/Date en memo; inofensivos)
 ```
-**Pruebas end-to-end** (`tests/e2e.mjs`, 97 comprobaciones: banner, terminal emergente, idiomas, menú, tema, experiencia, skills, móvil) y de **seguridad** (`tests/security.mjs`): necesitan `playwright-core` y un Chromium. Se corrieron con `playwright-core` instalado fuera del proyecto y `CHROMIUM_PATH` apuntando al Chromium de `~/.cache/ms-playwright`. Con `pnpm build` y `pnpm preview --port 4173` levantado: `node tests/e2e.mjs` y `node tests/security.mjs` (enlazar `playwright-core` en `node_modules` temporalmente o instalarlo con `pnpm add -D playwright-core`). Para ver la página mientras se diseña se tomaron capturas con el mismo Chromium (noche, día, móvil 390 px).
+**Estado de pruebas (2026-11-29): e2e 97/97 y seguridad 52/52.** Los tests con espera por tiempo (auto-ruptura del banner, pasos fijos de Experiencia) pueden fallar en máquinas lentas con WebGL por software: subir los `waitForTimeout`. **Pruebas end-to-end** (`tests/e2e.mjs`, 97 comprobaciones: banner, terminal emergente, idiomas, menú, tema, experiencia, skills, móvil) y de **seguridad** (`tests/security.mjs`): necesitan `playwright-core` y un Chromium. Se corrieron con `playwright-core` instalado fuera del proyecto y `CHROMIUM_PATH` apuntando al Chromium de `~/.cache/ms-playwright`. Con `pnpm build` y `pnpm preview --port 4173` levantado: `node tests/e2e.mjs` y `node tests/security.mjs` (enlazar `playwright-core` en `node_modules` temporalmente o instalarlo con `pnpm add -D playwright-core`). Para ver la página mientras se diseña se tomaron capturas con el mismo Chromium (noche, día, móvil 390 px).
 
 ## Estructura
 ```
@@ -43,26 +43,28 @@ src/
     Home.tsx · Terminal.tsx (About me estático) · IntroTerminal.tsx (ventana emergente) · RoleRotator.tsx
     Banner.tsx · Shatter.tsx  # banner y 3D (Shatter se carga con lazy)
     Experience.tsx · Counter.tsx · RevealTitle.tsx
-    Skills.tsx · icons.tsx
+    Skills.tsx · icons.tsx (banderas, controles e iconos de botones) · Wave.tsx (onda SMIL del Home)
 public/cv/                # CV-Yohaldo-Vega-Quinto-{ES,EN,DE}.pdf (versión web: sin teléfono)
-public/favicon.svg
+public/brand/             # emblem.png (noche), emblem-day.png, dragon.webp (Home), yo.webp (retrato violeta), og.jpg (tarjeta social), procetradi/logo-{night,day}.webp
+public/certs/             # 6 certificados .webp
+public/favicon.{svg,png}
 Docs/                     # copias de los CV originales
 Certificados/             # originales (PDF/PNG/JPG), fuera de git; los publicados están en public/certs/*.webp
-Imagenes/                 # (vacía)
+Imagenes/                 # originales de marca: Tematica/ (Ejemplo.png = mock a seguir), Imagenes pedidas/, Yo/Foto.jpeg, extra/ (logos Procetradi)
 tests/{e2e,security}.mjs
 vercel.json · public/_headers   # encabezados de seguridad
 ```
-Tokens: noche `#0B0C0E` fondo / `#14161A` superficie / texto `#E8EAED`; día `#F5F5F3` / `#FFFFFF` / `#0E0F12`; azul `#3B7DDD`/`#2B63B8`, verde `#34C47C`/`#1F8F5B`, rojo `#E5484D`/`#C2353A` (rojo solo para cuenta regresiva y alertas). Tipografías fijas: **Geist** (texto/títulos) y **JetBrains Mono** (terminal y detalles).
+Tokens: noche `#08080D` fondo / `#101018` superficie / texto `#E8EAED`; día `#F3F1FB` (lavanda) / `#FFFFFF` / `#14122B`; acento violeta `#9A86FF`/`#5B3FD6`, acento 2 azul `#4D8DFF`/`#2457C5`, rojo `#E5484D`/`#C2353A` (solo cuenta regresiva y alertas). Tipografías: **Michroma** (marca/título), **Geist** (texto) y **JetBrains Mono** (terminal y detalles).
 
 ## Estado por fase (brief)
 | Fase | Estado | Notas |
 |---|---|---|
 | 1 Base | Hecha | Vite/React/TS, tokens, i18n (es/en/de, detección del navegador, otro idioma → inglés, se recuerda), tema, animaciones, menú. |
-| 2 Inicio + terminal emergente | Hecha | **Flujo (decidido por Yohaldo):** banner/muro → se rompe → aparece SOLA una terminal como ventana emergente (`IntroTerminal.tsx`) → al terminar su secuencia se cierra y recién entonces aparece la página (`.page.is-hidden` + `inert` mientras tanto). La terminal tiene barra de título con controles, pestañas, arranque con `[ OK ]`, "último acceso" con fecha localizada, `whoami` / `cat sobre-mi.txt` / `./contacto`, línea final "Abriendo portfolio…", barra de estado con progreso %, cursor con brillo, barrido de luz y esquinas. Se salta con el botón o Esc. Se repite en cada visita (con el banner solo 1 vez/semana) pero **no se repite al recargar en la misma pestaña** (`sessionStorage.introDone`; `?banner` lo fuerza). Con animaciones apagadas no hay ventana. La terminal "About me" de la página (`Terminal.tsx`, prop `instant`) queda ya escrita, con `./contacto` como botón. Detalle previo: | Terminal que se escribe sola **carácter por carácter** con cursor parpadeante, botón "saltar terminal", texto completo para lectores de pantalla, `./contacto` pasa a botón al terminar; rol que rota Backend/Fullstack; botones LinkedIn/GitHub/Correo/CV con relleno diagonal al hover. Toque futurista: marco con esquinas, cuadrícula tenue, barrido de luz, punto de estado `tty/01`. Al cambiar de idioma se muestra el texto completo sin reescribir. |
+| 2 Inicio + terminal emergente | Hecha | **Flujo (decidido por Yohaldo):** banner/muro → se rompe → aparece SOLA una terminal como ventana emergente (`IntroTerminal.tsx`) → al terminar su secuencia se cierra y recién entonces aparece la página (`.page.is-hidden` + `inert` mientras tanto). La terminal tiene barra de título con controles, pestañas, arranque con `[ OK ]`, "último acceso" con fecha localizada, `whoami` / `cat sobre-mi.txt` / `./contacto`, línea final "Abriendo portfolio…", barra de estado con progreso %, cursor con brillo, barrido de luz y esquinas. Se salta con el botón o Esc. Se repite en cada visita (con el banner solo 1 vez/semana) pero **no se repite al recargar en la misma pestaña** (`sessionStorage.introDone`; `?banner` lo fuerza). Con animaciones apagadas no hay ventana. La terminal "About me" de la página (`Terminal.tsx`, prop `instant`) queda ya escrita, con `./contacto` como botón. Detalle previo: | Terminal que se escribe sola **carácter por carácter** con cursor parpadeante, botón "saltar terminal", texto completo para lectores de pantalla, `./contacto` pasa a botón al terminar; rol que rota Backend/Fullstack; botones LinkedIn/GitHub/Correo/CV (con icono) con relleno diagonal al hover; Home ajustado a una pantalla (100 svh). Toque futurista: marco con esquinas, cuadrícula tenue, barrido de luz, punto de estado `tty/01`. Al cambiar de idioma se muestra el texto completo sin reescribir. |
 | 3 Banner | Hecha | Pared 3D de fragmentos con púas (Three.js + R3F, `Shatter.tsx`, carga diferida). Se rompe desde el punto del clic con click/scroll/toque/tecla; a los 8 s sin reacción sale "¿Estás ahí?" y cuenta 5 s en rojo y se rompe solo. Una vez por semana (`localStorage.bannerBrokenAt`). `?banner` en la URL lo fuerza. Con animaciones apagadas no hay banner. Móvil: versión ligera CSS (dos mitades), sin 3D. Al romperse (`onBreak` → `broken`) se monta `IntroTerminal`. |
 | 4 Experiencia | Hecha | Procetradi destacado en sección fija (sticky) con 4 pasos según scroll y cifra 35 % que cuenta; otros dos trabajos, educación y 3 descargas de CV. En móvil/animaciones apagadas es lista normal. |
-| 5 Skills | Construida, faltan datos | Tecnologías por grupo con icono (siglas de texto cuando no hay icono libre: C#, SQL Server, API…), 6 certificados con visor `<dialog>`, repos de GitHub agrupados por lenguaje. |
-| 6 Pulido de movimiento | Parcial | Hecho: hover diagonal de botones, revelado de titulares por líneas, Lenis. **Falta**: cursor de terminal en todo el portfolio (se omite en móvil), distorsión de tarjetas estilo Lusion (solo Proyectos/certificados). |
+| 5 Skills | Construida (certificados ya cargados) | Tecnologías por grupo con icono (siglas de texto cuando no hay icono libre: C#, SQL Server, API…), 6 certificados con visor `<dialog>`, repos de GitHub agrupados por lenguaje. |
+| 6 Pulido de movimiento | Parcial | Hecho: hovers diagonales (esquina inferior derecha → superior izquierda, ~800 ms), revelado de titulares por líneas, Lenis, halos con motas, ondas animadas, entrada escalonada del hero. **Falta**: cursor de terminal en todo el portfolio (se omite en móvil), distorsión de tarjetas estilo Lusion (solo Proyectos/certificados). |
 | 7 Móvil, accesibilidad, rendimiento | Parcial | Hecho: diseño móvil, teclado en menú/desplegables, `inert`, etiquetas ARIA, contraste revisado. **Falta**: medir LCP (<2,5 s en móvil), fondo 3D discreto estático/ligero en móvil, revisión con Impeccable del "look de IA", Lighthouse. |
 | 8 Proyectos y despliegue | Pendiente | Proyectos y Contacto son esqueleto ("En construcción"). Despliegue en Vercel o Netlify con `pnpm install --frozen-lockfile` y la variable `VITE_CONTACT_EMAIL_B64`. |
 
@@ -73,7 +75,7 @@ Encabezados en `vercel.json` y `public/_headers` (Netlify) — **mantener sincro
 
 ## Pendientes y decisiones abiertas (preguntar a Yohaldo)
 1. ~~Imágenes de certificados~~ **Resuelto (2026-11-28)**: los 6 originales de `Certificados/` se convirtieron a `public/certs/<id>.webp` (PDF → 1.ª página a 110 dpi; PNG/JPG → 1600 px, calidad 82) con ids `sql-uni`, `python-312`, `icpna-intermedio`, `utp-top`, `claude-day`, `todocode-algoritmos`. Pendiente solo comprobar el visor en navegador y repetir e2e/seguridad.
-2. **Disposición de Skills**: hoy apilado (tecnologías, certificados, repos). El brief dice "uno junto a otro": ¿pestañas, tres columnas o apilado?
+2. Revisar en navegador real (GPU) el rendimiento de halos/ondas y el modo día de Experiencia/Skills. **Disposición de Skills**: hoy apilado (tecnologías, certificados, repos). El brief dice "uno junto a otro": ¿pestañas, tres columnas o apilado?
 3. **Repos**: hoy se muestran todos los públicos no-fork. ¿Elegir cuáles?
 4. **Iconos** con sigla de texto: ¿aceptables o dibujar propios?
 5. **Proyectos**: elegir repos y descripciones. **Contacto**: construir (correo solo como botón, LinkedIn, GitHub).
@@ -90,3 +92,41 @@ Encabezados en `vercel.json` y `public/_headers` (Netlify) — **mantener sincro
 - Si Vite no encuentra una dependencia recién instalada, reiniciar `pnpm dev`.
 - No usar `pkill -f` con patrones que coincidan con el propio comando de shell.
 - Herramientas de diseño usadas: skill `emil-design-eng` (curvas, popovers, feedback al pulsar). Pendiente aplicar `impeccable` en la revisión final.
+
+## Identidad Yukastael y muro de diamante (2026-11-29)
+- **Marca**: la identidad pública es **Yukastael** (H1, título, banner, terminal, menú). "Yohaldo Vega" solo en lo formal: salida de `whoami`/About me, CV (`/cv/CV-Yohaldo-Vega-Quinto-*.pdf`) y descripción meta.
+- **Fuente de marca**: Michroma (`--font-brand`, `@fontsource/michroma`); cuerpo Geist, terminal JetBrains Mono.
+- **Paleta** (tomada del emblema, sobria): `--accent` violeta (#9a86ff noche / #5b3fd6 día) y `--accent-2` azul (#4d8dff / #2457c5); fondo noche #08080d. Antes eran `--green`/`--blue`.
+- **Emblema**: `Imagenes/Emblema neón de Yukastael-2.png` (original, 2172x724). Recorte del dragón con alfa en `public/brand/emblem.png` (usado en el menú y el banner).
+- **Banner**: frase `¿Construyamos algo?` → al romper cambia a `¡Construyamos algo!` (claves `banner.hint` / `banner.go`, es/en/de). Muro = facetas de diamante oscuras con aristas finas violeta y chispas (`Sparks` en `Shatter.tsx`: 16 puntos con estela que caminan por el grafo de aristas, se ocultan al romper). Móvil: mitades CSS con un destello diagonal.
+- **Botones**: radio 12 px; hover = relleno diagonal desde la esquina inferior derecha (`clip-path` en `.btn::before`; el resto de elementos usa `linear-gradient(to top left)` + `background-position`).
+- Tests actualizados (H1/título esperan "Yukastael"): e2e 97/97.
+- **Pendiente**: más imágenes tuyas (solo había un emblema), revisar el emblema en modo día, ajustar sutileza del muro si hace falta.
+
+### Imágenes (verificado 2026-11-29)
+- `Imagenes/Tematica/`: 7 PNG de marca. **`Ejemplo.png` es el mock de diseño a seguir** (Home con logo lockup, línea luminosa bajo el título, "INGENIERO DE SOFTWARE / DESARROLLADOR", dragón grande a la derecha, ondas abajo, rail con burger/banderas/play/luna). Se aplicó en versión sutil: wordmark Michroma inclinado con la Y violeta, línea luminosa, tagline en mayúsculas espaciadas (`home.tagline`) y dragón de fondo (`public/brand/dragon.webp`, recortado del mock, oculto en modo día y <720 px).
+- `Imagenes/Yo/Foto.jpeg`: retrato con luz roja (tiene un cuadrito en la esquina inferior derecha, recortado). Versión lista: `public/brand/yo.webp`, **aún sin ubicar en la página** (pendiente decidir dónde: About me).
+- Pendiente: ondas inferiores del mock, tarjeta de código tenue, revisar `Ejemplo.png` para Proyectos/Contacto.
+- Foto virada a violeta (duotono, `public/brand/yo.webp`) y ubicada junto a la terminal del Home (`.home__row`), pie 'Yohaldo Vega'. Pendiente: revisión del usuario.
+- Onda sinusoidal violeta/azul al pie del Home (`.home__wave`, SVG, deriva lenta; sin animación con motion off).
+
+### Imágenes pedidas integradas (2026-11-29)
+Origen: `Imagenes/Imagenes pedidas/` → `public/brand/`: `dragon.webp` (Home, arriba a la derecha, alfa por luminancia), `emblem.png` (noche) y `emblem-day.png` (día, rail), `yo.webp` (retrato violeta ya listo), `og.jpg` (1200x629, tarjeta social; las meta og usan ruta relativa: poner URL absoluta al desplegar) y `public/favicon.png`.
+Onda: ahora es `Wave.tsx`, 3 ribbons con relleno suave + resplandor y morphing SMIL (`<animate d>`), solo con animaciones activas; colores por `var(--accent)`.
+
+### Ajustes del Home (2026-11-29, ronda 3)
+- Revertida la fila de iconos bajo `whoami` (vuelve el texto "Yohaldo Vega · …"; se quitó `HERO_TECH` y `icons` de `TermLine`).
+- Los botones LinkedIn / GitHub / Correo / Descargar CV llevan icono (`icons.tsx`: `IconLinkedin`, `IconGithub` con `siGithub`, `IconMail`, `IconDownload`; simple-icons ya no trae LinkedIn).
+- Hero ajustado a 100 svh: título ≈4.4vw/7.4svh máx 4rem, terminal y fotos escalan con svh. Verificado 1920x1080, 1440x900, 1366x768, 1280x720, 1100x800 (todo el Home cabe sin scroll).
+- Ondas: solo dos (misma forma, distinto grosor/desfase).
+- Vida: aurora lenta (`.page::before`), motas flotantes (`.page::after`) y entrada escalonada del hero; solo con animaciones activas.
+- Halos: dos halos grandes (::before/::after de .page) con sus motas dentro recorren toda la pantalla a la derecha del menú lateral (47 s y 59 s, solo con animaciones activas). Sustituyen aurora+motas anteriores.
+- Hovers: todos rellenan en diagonal desde la esquina inferior derecha hacia la superior izquierda (corrige versión vertical anterior; .btn con clip-path polygon desde (100% 100%), el resto con linear-gradient(to top left) y background-position) (botones .btn con ::before translateY; .term__cta, .ctl, opciones de idioma, .cert y enlaces de repos con background-size 0→100% desde abajo). Los antiguos hovers diagonales (clip-path) ya no existen.
+- Experiencia: logo Procetradi (logo-night blanco / logo-day azul según tema) con destello periódico, halo detrás, punto luminoso en la barra de progreso y filas de 'otros trabajos/educación' con relleno de abajo hacia arriba. Originales en Imagenes/extra.
+- Hover más lento: .btn 800 ms (color 450 ms con 120 ms de retraso), resto 750 ms.
+- Modo día con carácter (2026-11-29): fondo lavanda con luces fijas, terminal oscura también de día, tarjetas/chips/botones con sombra suave, dragón de fondo visible (filtro violeta profundo), halos y ondas más saturados, título con degradado. Bloque al final de index.css marcado '===== Modo día con carácter'.
+
+
+## Resumen de la sesión 2026-11-29 (para quien continúe)
+Hecho: identidad Yukastael (marca, fuente, paleta, emblema, favicon, OG), banner con frase y muro de diamante con chispas, terminal emergente, Home guiado por `Imagenes/Tematica/Ejemplo.png` (dragón, foto violeta, ondas, halos), Experiencia con logo Procetradi día/noche, modo día con carácter, hovers diagonales y más lentos, iconos en botones, README/HANDOFF/BRIEF actualizados.
+Sigue: (1) Contacto, (2) Proyectos (pedir a Yohaldo cuáles + capturas), (3) fase 6–7 restante (cursor de terminal, distorsión de tarjetas, LCP/Lighthouse, revisión "look de IA"), (4) despliegue (poner URL absoluta en las meta `og:image` de `index.html`), (5) revisar traducciones en/de.

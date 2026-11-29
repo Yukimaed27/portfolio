@@ -255,3 +255,13 @@ Empieza por la fase 1 (base) y pregúntame lo que falte antes de decidir por tu 
 - Banner: `?banner` en la URL lo fuerza aunque ya se haya visto esa semana (útil para probar). Con animaciones apagadas no hay banner.
 - Pruebas: suite end-to-end con Playwright (banner, terminal, idiomas, menú, tema, experiencia, skills, móvil).
 - Flujo decidido: muro roto → terminal emergente sola (con secuencia detallada) → al terminar aparece la página. Seguridad: ver `HANDOFF.md` (CSP estricto, validación de datos externos, 52 pruebas).
+
+
+---
+## Notas 2026-11-29 (cambios decididos por Yohaldo durante el desarrollo)
+- La identidad pública pasa a ser **Yukastael**; "Yohaldo Vega" solo para lo formal (About me, CV).
+- Paleta violeta + azul del emblema (sustituye al verde/azul anterior); tipografía de marca Michroma.
+- Banner: frase "¿Construyamos algo?" → "¡Construyamos algo!" al romper; muro de diamante con chispas.
+- Hovers: relleno diagonal desde la esquina inferior derecha hacia la superior izquierda, algo más lentos.
+- Home en una sola pantalla; foto violeta y dragón de fondo; ondas animadas (dos); modo día con más carácter.
+- Experiencia: logo de Procetradi (blanco de noche, azul de día).

@@ -4,16 +4,16 @@ export type ExpStep = { title: string; text: string; metric?: number }
 export type ExpOther = { company: string; role: string; period: string }
 
 const es = {
-  meta: { title: 'Yohaldo Vega · Desarrollador Fullstack', description: 'Portfolio de Yohaldo Vega, desarrollador fullstack con experiencia en web, backend, videojuegos y móvil.' },
+  meta: { title: 'Yukastael · Desarrollador Fullstack', description: 'Portfolio de Yukastael (Yohaldo Vega), desarrollador fullstack con experiencia en web, backend, videojuegos y móvil.' },
   nav: { open: 'Abrir menú', close: 'Cerrar menú', label: 'Navegación principal', home: 'Inicio', experience: 'Experiencia', skills: 'Skills', projects: 'Proyectos', contact: 'Contacto' },
   controls: {
     language: 'Idioma', animations: 'Animaciones', theme: 'Tema',
     animationsOn: 'Desactivar animaciones', animationsOff: 'Activar animaciones',
     themeToDark: 'Cambiar a modo noche', themeToLight: 'Cambiar a modo día',
   },
-  banner: { hint: 'Toca o haz clic para entrar', idle: '¿Estás ahí?', countdown: 'Autodestrucción en {{n}}', enter: 'Entrar al portfolio' },
+  banner: { hint: '¿Construyamos algo?', go: '¡Construyamos algo!', idle: '¿Estás ahí?', countdown: 'Autodestrucción en {{n}}', enter: 'Entrar al portfolio' },
   intro: {
-    title: 'yohaldo@portfolio: ~',
+    title: 'yukastael@portfolio: ~',
     boot: ['Cargando perfil', 'Idiomas disponibles: es · en · de', 'Interfaz lista'],
     lastLogin: 'Último acceso: {{date}}',
     launching: 'Abriendo portfolio…',
@@ -22,7 +22,9 @@ const es = {
     progress: 'Progreso de la secuencia',
   },
   home: {
-    name: 'Yohaldo Vega',
+    name: 'Yukastael',
+    photoAlt: 'Retrato de Yohaldo Vega',
+    tagline: 'Ingeniero de software',
     roles: ['Backend', 'Fullstack'],
     skip: 'Saltar terminal',
     email: 'Correo',

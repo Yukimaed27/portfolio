@@ -1,15 +1,15 @@
 import type { ExpOther, ExpStep, Resources } from './es'
 const en: Resources = {
-  meta: { title: 'Yohaldo Vega · Fullstack Developer', description: 'Portfolio of Yohaldo Vega, a fullstack developer with experience in web, backend, video games and mobile.' },
+  meta: { title: 'Yukastael · Fullstack Developer', description: 'Portfolio of Yukastael (Yohaldo Vega), a fullstack developer with experience in web, backend, video games and mobile.' },
   nav: { open: 'Open menu', close: 'Close menu', label: 'Main navigation', home: 'Home', experience: 'Experience', skills: 'Skills', projects: 'Projects', contact: 'Contact' },
   controls: {
     language: 'Language', animations: 'Animations', theme: 'Theme',
     animationsOn: 'Turn animations off', animationsOff: 'Turn animations on',
     themeToDark: 'Switch to night mode', themeToLight: 'Switch to day mode',
   },
-  banner: { hint: 'Tap or click to enter', idle: 'Are you there?', countdown: 'Self-destruct in {{n}}', enter: 'Enter the portfolio' },
+  banner: { hint: 'Shall we build something?', go: 'Let\'s build something!', idle: 'Are you there?', countdown: 'Self-destruct in {{n}}', enter: 'Enter the portfolio' },
   intro: {
-    title: 'yohaldo@portfolio: ~',
+    title: 'yukastael@portfolio: ~',
     boot: ['Loading profile', 'Available languages: es · en · de', 'Interface ready'],
     lastLogin: 'Last login: {{date}}',
     launching: 'Opening portfolio…',
@@ -18,7 +18,9 @@ const en: Resources = {
     progress: 'Sequence progress',
   },
   home: {
-    name: 'Yohaldo Vega',
+    name: 'Yukastael',
+    photoAlt: 'Portrait of Yohaldo Vega',
+    tagline: 'Software engineer',
     roles: ['Backend', 'Fullstack'],
     skip: 'Skip terminal',
     email: 'Email',

@@ -74,7 +74,7 @@ export default function SideNav() {
   return (
     <>
       <div className="rail">
-        <span className="rail__brand" aria-hidden="true">yv</span>
+        <span className="rail__brand" aria-hidden="true"><img className="b-night" src="/brand/emblem.png" alt="" width="320" height="294" /><img className="b-day" src="/brand/emblem-day.png" alt="" width="320" height="313" /></span>
         <button ref={toggleRef} className="burger" aria-expanded={open} aria-controls="menu-panel"
           aria-label={open ? t('nav.close') : t('nav.open')} onClick={() => setOpen((v) => !v)}>
           <span /><span /><span />

@@ -40,7 +40,12 @@ export default function Experience() {
         <div className="exp__stage">
           <div className="exp__head">
             <p className="exp__tag">{t('experience.featured')}</p>
-            <h3 className="exp__company">{t('experience.company')}</h3>
+            <div className="exp__brand">
+              <h3 className="exp__company">
+                <img className="exp__logo b-night" src="/brand/procetradi/logo-night.webp" alt={t('experience.company')} width="536" height="106" />
+                <img className="exp__logo b-day" src="/brand/procetradi/logo-day.webp" alt={t('experience.company')} width="432" height="86" />
+              </h3>
+            </div>
             <p className="exp__role">{t('experience.role')}</p>
             <p className="exp__period">{t('experience.period')}</p>
           </div>

@@ -25,7 +25,7 @@ export default function IntroTerminal({ onClosing, onDone }: Props) {
     const term = t('home.terminal', { returnObjects: true }) as unknown as TermLine[]
     const date = new Intl.DateTimeFormat(lang, { dateStyle: 'medium', timeStyle: 'short' }).format(new Date())
     return [
-      { k: 'sys', t: 'yv-os 1.0 · portfolio kernel' },
+      { k: 'sys', t: 'yk-os 1.0 · portfolio kernel' },
       ...boot.map((b): L => ({ k: 'boot', t: b })),
       { k: 'sys', t: t('intro.lastLogin', { date }) },
       ...term.map((l): L => ({ k: l.k === 'out' ? 'out' : 'cmd', t: l.t })),

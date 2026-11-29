@@ -44,7 +44,7 @@ export default function Terminal({ active = true, instant = false }: { active?: 
   return (
     <div className="term">
       <div className="term__bar">
-        <span className="term__title" aria-hidden="true"><i className="term__dot" />yohaldo@portfolio ~ <b>tty/01</b></span>
+        <span className="term__title" aria-hidden="true"><i className="term__dot" />yukastael@portfolio ~ <b>tty/01</b></span>
         {!finished && (
           <button className="term__skip" onClick={() => setForced(true)}>{t('home.skip')}</button>
         )}

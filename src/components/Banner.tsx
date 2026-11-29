@@ -104,10 +104,9 @@ export default function Banner({ onBreak, onGone }: Props) {
         </Suspense>
       )}
       <div className="banner__content">
-        <p className="banner__name" aria-hidden="true">Yohaldo Vega</p>
-        {count === null ? (
-          <p className="banner__hint">{t('banner.hint')}</p>
-        ) : (
+        <img className="banner__emblem" src="/brand/emblem.png" alt="" width="320" height="294" />
+        <p className="banner__name">{impact ? t('banner.go') : t('banner.hint')}</p>
+        {count !== null && !impact && (
           <div className="banner__alert" role="alert">
             <p>{t('banner.idle')}</p>
             <p className="banner__count">{t('banner.countdown', { n: count })}</p>

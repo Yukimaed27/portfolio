@@ -1,32 +1,19 @@
-# React + TypeScript + Vite
+# Yukastael · Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Portfolio personal de Yohaldo Vega (marca **Yukastael**): sitio estático en **Vite + React + TypeScript**, en español, inglés y alemán, con modo noche/día y animaciones que se pueden apagar.
 
-Currently, two official plugins are available:
+- Banner con muro de diamante 3D que se rompe, terminal emergente de arranque, Home con terminal "About me", Experiencia inmersiva, Skills con certificados y repos de GitHub.
+- Seguridad: CSP estricta, encabezados (`vercel.json` y `public/_headers`), datos externos saneados, correo solo como botón (variable `VITE_CONTACT_EMAIL_B64`).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Uso
+```bash
+pnpm install            # solo pnpm (hay política de antigüedad de paquetes)
+cp .env.example .env.local   # y rellenar VITE_CONTACT_EMAIL_B64 (correo en base64)
+pnpm dev                # http://localhost:5173
+pnpm build && pnpm preview --port 4173
 ```
+Pruebas (`tests/e2e.mjs`, `tests/security.mjs`) requieren `playwright-core` y un Chromium; ver `HANDOFF.md`.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Documentación
+- `BRIEF.md`: decisiones y requisitos de Yohaldo.
+- `HANDOFF.md`: estado, estructura, reglas, pendientes y notas técnicas para continuar.

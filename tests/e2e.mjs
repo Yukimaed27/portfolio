@@ -28,7 +28,7 @@ console.log('\n[Banner]')
 { const [c,p] = await open({width:1280,height:800},{seen:false}); await p.goto(URL); await p.waitForTimeout(9400)
   ok('idle shows "¿Estás ahí?" after 8s', (await p.locator('.banner__alert').innerText()).includes('¿Estás ahí?'))
   ok('countdown shown', /Autodestrucción en [1-5]/.test(await p.locator('.banner__count').innerText()))
-  await p.waitForTimeout(6500); ok('auto-break at end of countdown', await p.locator('.banner').count()===0); await c.close() }
+  await p.waitForTimeout(9000); ok('auto-break at end of countdown', await p.locator('.banner').count()===0); await c.close() }
 { const [c,p] = await open({width:1280,height:800},{seen:false}); await p.goto(URL); await p.waitForTimeout(1500)
   await p.keyboard.press('Enter'); await p.waitForTimeout(2600); ok('keyboard (Enter) breaks banner', await p.locator('.banner').count()===0); await c.close() }
 { const [c,p] = await open({width:1280,height:800},{seen:false, motion:'off'}); await p.goto(URL); await p.waitForTimeout(800)
@@ -71,13 +71,13 @@ console.log('\n[Terminal emergente: muro → terminal → página]')
 
 console.log('\n[Inicio]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(1200)
-  ok('H1 is the name', (await p.locator('h1').innerText()).includes('Yohaldo Vega'))
+  ok('H1 is the name', (await p.locator('h1').innerText()).includes('Yukastael'))
   ok('terminal "About me" completa y con cursor', (await p.locator('.term__body').innerText()).includes('colaboraciones') && await p.locator('.term .caret').count()>0)
   ok('contact command is a button', await p.locator('button.term__cta').count()===1)
   ok('role rotator renders', (await p.locator('.role').innerText()).trim().length>0)
   ok('no email text on page', !/[\w.+-]+@[\w-]+\.[a-z]{2,}/i.test(await p.evaluate(()=>document.body.innerText)))
   ok('no mailto/gmail in DOM', !/mailto:|gmail/i.test(await p.content()))
-  ok('LinkedIn + GitHub links', await p.locator('a[href*="linkedin.com/in/yohaldo"]').count()===1 && await p.locator('a[href="https://github.com/Yukimaed27"]').count()===1)
+  ok('LinkedIn + GitHub links', await p.locator('#home a[href*="linkedin.com/in/yohaldo"]').count()===1 && await p.locator('#home a[href="https://github.com/Yukimaed27"]').count()===1)
   const cv = await p.locator('a[download]').first().getAttribute('href'); ok('CV link points to ES pdf', cv.endsWith('-ES.pdf'))
   ok('CV pdf is served', (await p.request.get(URL+cv.slice(1))).status()===200)
   await c.close() }
@@ -92,7 +92,7 @@ console.log('\n[Idiomas]')
     await pickLang(p, name); await p.waitForTimeout(300)
     const text = await p.evaluate(()=>document.body.innerText)
     ok(`${code}: html lang`, await p.evaluate(()=>document.documentElement.lang)===code)
-    ok(`${code}: title`, (await p.title()).includes('Yohaldo Vega'))
+    ok(`${code}: title`, (await p.title()).includes('Yukastael'))
     for (const k of checks) ok(`${code}: contains "${k}"`, text.toLowerCase().includes(k.toLowerCase()))
     ok(`${code}: CV link follows language`, (await p.locator('.actions a[download]').first().getAttribute('href')).endsWith(`-${code.toUpperCase()}.pdf`))
   }
@@ -124,7 +124,7 @@ console.log('\n[Experiencia]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(600)
   const top = await p.evaluate(()=>document.querySelector('.exp__track').getBoundingClientRect().top+scrollY)
   const seen = []
-  for (const off of [100,700,1250,1900]) { await p.evaluate(y=>window.scrollTo(0,y), top+off); await p.waitForTimeout(900); seen.push(await p.evaluate(()=>document.querySelector('.exp__step[data-state="on"] .exp__n')?.textContent)) }
+  for (const off of [100,700,1250,1900]) { await p.evaluate(y=>window.scrollTo(0,y), top+off); await p.waitForTimeout(1800); seen.push(await p.evaluate(()=>document.querySelector('.exp__step[data-state="on"] .exp__n')?.textContent)) }
   ok('pinned steps advance with scroll', new Set(seen).size===4, JSON.stringify(seen))
   await p.evaluate(y=>window.scrollTo(0,y), top+1250); await p.waitForTimeout(1800)
   ok('35% counter reaches 35', (await p.locator('.exp__metric').innerText()).trim()==='35%')

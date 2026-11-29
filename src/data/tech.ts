@@ -40,3 +40,4 @@ export const TECH: TechGroup[] = [
 ]
 
 export const CERT_IDS = ['sql-uni', 'python-312', 'icpna-intermedio', 'utp-top', 'claude-day', 'todocode-algoritmos'] as const
+
