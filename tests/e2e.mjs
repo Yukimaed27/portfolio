@@ -1,0 +1,162 @@
+import { chromium } from 'playwright-core'
+const URL = 'http://localhost:4173/'
+const b = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH ?? (process.env.HOME + '/.cache/ms-playwright/chromium-1243/chrome-linux64/chrome'), args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'] })
+let pass = 0; const fails = []
+const ok = (name, cond, extra='') => { if (cond) { pass++; console.log('  ok  ', name) } else { fails.push(name+' '+extra); console.log('  FAIL', name, extra) } }
+const errs = []
+const open = async (vp, { seen = true, motion = 'on', touch = false, intro = false } = {}) => {
+  const ctx = await b.newContext({ viewport: vp, hasTouch: touch, isMobile: touch, colorScheme: 'dark' })
+  await ctx.addInitScript(([seen, motion, intro]) => { if (!sessionStorage.getItem('__i')) { sessionStorage.setItem('__i','1'); if (!intro) sessionStorage.setItem('introDone','1'); if (seen) localStorage.setItem('bannerBrokenAt', String(Date.now())); localStorage.setItem('motion', motion) } }, [seen, motion, intro])
+  const p = await ctx.newPage()
+  p.on('pageerror', e => errs.push('pageerror: ' + e.message))
+  p.on('console', m => { if (m.type()==='error' && !/Failed to load resource|rate limit|403/.test(m.text())) errs.push('console: ' + m.text()) })
+  return [ctx, p]
+}
+const pickLang = async (p, name) => { await p.click('.lang > .ctl'); await p.click(`.lang__list button:has-text("${name}")`); await p.waitForTimeout(300) }
+
+console.log('\n[Banner]')
+{ const [c,p] = await open({width:1280,height:800},{seen:false}); await p.goto(URL); await p.waitForTimeout(2500)
+  ok('banner visible on first visit', await p.locator('.banner').count()===1)
+  ok('page behind banner is inert', await p.evaluate(()=>!!document.querySelector('[inert] .rail')))
+  ok('scroll locked', await p.evaluate(()=>getComputedStyle(document.documentElement).overflow==='hidden'))
+  await p.mouse.click(600,400); await p.waitForTimeout(2600)
+  ok('banner removed after click', await p.locator('.banner').count()===0)
+  ok('weekly date stored', await p.evaluate(()=>!!localStorage.getItem('bannerBrokenAt')))
+  ok('scroll unlocked', await p.evaluate(()=>getComputedStyle(document.documentElement).overflow!=='hidden'))
+  await p.reload(); await p.waitForTimeout(600); ok('no banner on repeat visit', await p.locator('.banner').count()===0)
+  await c.close() }
+{ const [c,p] = await open({width:1280,height:800},{seen:false}); await p.goto(URL); await p.waitForTimeout(9400)
+  ok('idle shows "¿Estás ahí?" after 8s', (await p.locator('.banner__alert').innerText()).includes('¿Estás ahí?'))
+  ok('countdown shown', /Autodestrucción en [1-5]/.test(await p.locator('.banner__count').innerText()))
+  await p.waitForTimeout(6500); ok('auto-break at end of countdown', await p.locator('.banner').count()===0); await c.close() }
+{ const [c,p] = await open({width:1280,height:800},{seen:false}); await p.goto(URL); await p.waitForTimeout(1500)
+  await p.keyboard.press('Enter'); await p.waitForTimeout(2600); ok('keyboard (Enter) breaks banner', await p.locator('.banner').count()===0); await c.close() }
+{ const [c,p] = await open({width:1280,height:800},{seen:false, motion:'off'}); await p.goto(URL); await p.waitForTimeout(800)
+  ok('no banner when animations are off', await p.locator('.banner').count()===0); await c.close() }
+{ const [c,p] = await open({width:390,height:780},{seen:false, touch:true}); await p.goto(URL); await p.waitForTimeout(700)
+  ok('mobile uses light banner (no canvas)', await p.locator('.banner--lite').count()===1 && await p.locator('canvas').count()===0)
+  await p.touchscreen.tap(200,300); await p.waitForTimeout(1500); ok('mobile banner breaks on tap', await p.locator('.banner').count()===0); await c.close() }
+
+console.log('\n[Terminal emergente: muro → terminal → página]')
+{ const [c,p] = await open({width:1280,height:800},{seen:false, intro:true}); await p.goto(URL); await p.waitForTimeout(2200)
+  ok('banner primero; la terminal aún no existe', await p.locator('.banner').count()===1 && await p.locator('.intro').count()===0)
+  ok('la página está oculta mientras tanto', await p.evaluate(()=>document.querySelector('.page').classList.contains('is-hidden')))
+  await p.mouse.click(640,400); await p.waitForTimeout(2800)
+  ok('al romper el muro aparece sola la terminal emergente', await p.locator('.intro').count()===1)
+  ok('la página sigue oculta e inerte durante la terminal', await p.evaluate(()=>{const e=document.querySelector('.page');return e.classList.contains('is-hidden')&&e.inert}))
+  ok('es un diálogo modal accesible', await p.getAttribute('.intro','role')==='dialog' && await p.getAttribute('.intro','aria-modal')==='true')
+  ok('la secuencia se está escribiendo (incompleta)', !(await p.locator('.intro__body').innerText()).includes('colaboraciones'))
+  ok('copia completa para lectores de pantalla', (await p.locator('.intro .sr-only').innerText()).includes('colaboraciones'))
+  ok('barra de progreso avanza', Number(await p.getAttribute('.intro [role=progressbar]','aria-valuenow'))>0)
+  await p.waitForTimeout(3000)
+  ok('arranque con [ OK ] y último acceso', (await p.locator('.intro__body').innerText()).includes('[ OK ]') && /acceso/i.test(await p.locator('.intro__body').innerText()))
+  for (let i=0;i<60;i++){ if (await p.locator('.intro').count()===0) break; await p.waitForTimeout(1000) }
+  ok('al terminar la secuencia la terminal se cierra sola', await p.locator('.intro').count()===0)
+  ok('y aparece la página', await p.evaluate(()=>!document.querySelector('.page').classList.contains('is-hidden') && !document.querySelector('.page').inert))
+  await p.reload(); await p.waitForTimeout(800); ok('misma sesión: no repite la terminal', await p.locator('.intro').count()===0)
+  await c.close() }
+{ const [c,p] = await open({width:1280,height:800},{intro:true}); await p.goto(URL); await p.waitForTimeout(1800)
+  ok('visita repetida (sin banner): entra directo a la terminal', await p.locator('.banner').count()===0 && await p.locator('.intro').count()===1)
+  await p.keyboard.press('Escape'); await p.waitForTimeout(1600)
+  ok('Esc salta la terminal y muestra la página', await p.locator('.intro').count()===0 && await p.evaluate(()=>!document.querySelector('.page').classList.contains('is-hidden')))
+  await c.close() }
+{ const [c,p] = await open({width:1280,height:800},{intro:true}); await p.goto(URL); await p.waitForTimeout(1500)
+  await p.click('.intro .term__skip'); await p.waitForTimeout(1600); ok('botón "Saltar" cierra la terminal', await p.locator('.intro').count()===0); await c.close() }
+{ const [c,p] = await open({width:1280,height:800},{intro:true, motion:'off'}); await p.goto(URL); await p.waitForTimeout(800)
+  ok('animaciones apagadas: sin terminal emergente', await p.locator('.intro').count()===0 && await p.evaluate(()=>!document.querySelector('.page').classList.contains('is-hidden'))); await c.close() }
+{ const [c,p] = await open({width:390,height:780},{seen:false, touch:true, intro:true}); await p.goto(URL); await p.waitForTimeout(700)
+  await p.touchscreen.tap(200,300); await p.waitForTimeout(3200)
+  ok('móvil: la terminal emergente aparece y cabe en pantalla', await p.locator('.intro').count()===1 && await p.evaluate(()=>{const r=document.querySelector('.intro__win').getBoundingClientRect();return r.left>=0&&r.right<=innerWidth&&r.bottom<=innerHeight}))
+  await c.close() }
+
+console.log('\n[Inicio]')
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(1200)
+  ok('H1 is the name', (await p.locator('h1').innerText()).includes('Yohaldo Vega'))
+  ok('terminal "About me" completa y con cursor', (await p.locator('.term__body').innerText()).includes('colaboraciones') && await p.locator('.term .caret').count()>0)
+  ok('contact command is a button', await p.locator('button.term__cta').count()===1)
+  ok('role rotator renders', (await p.locator('.role').innerText()).trim().length>0)
+  ok('no email text on page', !/[\w.+-]+@[\w-]+\.[a-z]{2,}/i.test(await p.evaluate(()=>document.body.innerText)))
+  ok('no mailto/gmail in DOM', !/mailto:|gmail/i.test(await p.content()))
+  ok('LinkedIn + GitHub links', await p.locator('a[href*="linkedin.com/in/yohaldo"]').count()===1 && await p.locator('a[href="https://github.com/Yukimaed27"]').count()===1)
+  const cv = await p.locator('a[download]').first().getAttribute('href'); ok('CV link points to ES pdf', cv.endsWith('-ES.pdf'))
+  ok('CV pdf is served', (await p.request.get(URL+cv.slice(1))).status()===200)
+  await c.close() }
+{ const [c,p] = await open({width:1280,height:800},{motion:'off'}); await p.goto(URL); await p.waitForTimeout(500)
+  ok('motion off: terminal fully shown instantly', (await p.locator('.term__body').innerText()).includes('colaboraciones'))
+  ok('motion off: role static', (await p.locator('.role').innerText()).includes('Backend'))
+  await c.close() }
+
+console.log('\n[Idiomas]')
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(600)
+  for (const [name, code, checks] of [['English','en',['cat about-me.txt','Experience','Technologies','Download CV','Languages','Featured','Certificates']],['Deutsch','de',['cat ueber-mich.txt','Erfahrung','Technologien','Lebenslauf herunterladen','Sprachen','Hervorgehoben','Zertifikate']],['Español','es',['cat sobre-mi.txt','Experiencia','Tecnologías','Descargar CV','Lenguajes','Destacado','Certificados']]]) {
+    await pickLang(p, name); await p.waitForTimeout(300)
+    const text = await p.evaluate(()=>document.body.innerText)
+    ok(`${code}: html lang`, await p.evaluate(()=>document.documentElement.lang)===code)
+    ok(`${code}: title`, (await p.title()).includes('Yohaldo Vega'))
+    for (const k of checks) ok(`${code}: contains "${k}"`, text.toLowerCase().includes(k.toLowerCase()))
+    ok(`${code}: CV link follows language`, (await p.locator('.actions a[download]').first().getAttribute('href')).endsWith(`-${code.toUpperCase()}.pdf`))
+  }
+  await p.reload(); await p.waitForTimeout(500); ok('language choice persists', await p.evaluate(()=>document.documentElement.lang)==='es')
+  await c.close() }
+{ const ctx = await b.newContext({ locale:'de-DE', viewport:{width:1280,height:800} }); await ctx.addInitScript(()=>localStorage.setItem('bannerBrokenAt',String(Date.now()))); const p = await ctx.newPage(); await p.goto(URL); await p.waitForTimeout(600)
+  ok('browser language de detected', await p.evaluate(()=>document.documentElement.lang)==='de'); await ctx.close() }
+{ const ctx = await b.newContext({ locale:'fr-FR', viewport:{width:1280,height:800} }); await ctx.addInitScript(()=>localStorage.setItem('bannerBrokenAt',String(Date.now()))); const p = await ctx.newPage(); await p.goto(URL); await p.waitForTimeout(600)
+  ok('unsupported language falls back to en', await p.evaluate(()=>document.documentElement.lang)==='en'); await ctx.close() }
+
+console.log('\n[Menú y controles]')
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(600)
+  ok('menu closed: links not focusable (inert)', await p.evaluate(()=>document.querySelector('#menu-panel').inert===true))
+  await p.focus('.burger'); await p.keyboard.press('Enter'); await p.waitForTimeout(500)
+  ok('Enter opens menu (aria-expanded)', await p.getAttribute('.burger','aria-expanded')==='true')
+  ok('5 section links', await p.locator('#menu-panel a').count()===5)
+  await p.keyboard.press('Escape'); await p.waitForTimeout(300); ok('Esc closes menu', await p.getAttribute('.burger','aria-expanded')==='false')
+  await p.click('.burger'); await p.waitForTimeout(500); await p.click('#menu-panel a[href="#skills"]'); await p.waitForTimeout(2200)
+  ok('link navigates to Skills and closes menu', await p.getAttribute('.burger','aria-expanded')==='false' && await p.evaluate(()=>{const r=document.getElementById('skills').getBoundingClientRect();return r.top<400&&r.top>-400}))
+  const t0 = await p.evaluate(()=>document.documentElement.dataset.theme); await p.click('.ctl[title="Tema"]'); await p.waitForTimeout(200)
+  ok('theme toggles', (await p.evaluate(()=>document.documentElement.dataset.theme))!==t0)
+  await p.reload(); await p.waitForTimeout(400); ok('theme persists', (await p.evaluate(()=>document.documentElement.dataset.theme))!==t0)
+  await p.click('.ctl[title="Animaciones"]'); ok('animations switch sets data-motion=off', (await p.evaluate(()=>document.documentElement.dataset.motion))==='off')
+  await p.click('.lang > .ctl'); await p.waitForTimeout(300); ok('lang dropdown opens with 3 options', await p.locator('.lang__list button').count()===3)
+  await p.keyboard.press('Escape'); await p.waitForTimeout(300)
+  await c.close() }
+
+console.log('\n[Experiencia]')
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(600)
+  const top = await p.evaluate(()=>document.querySelector('.exp__track').getBoundingClientRect().top+scrollY)
+  const seen = []
+  for (const off of [100,700,1250,1900]) { await p.evaluate(y=>window.scrollTo(0,y), top+off); await p.waitForTimeout(900); seen.push(await p.evaluate(()=>document.querySelector('.exp__step[data-state="on"] .exp__n')?.textContent)) }
+  ok('pinned steps advance with scroll', new Set(seen).size===4, JSON.stringify(seen))
+  await p.evaluate(y=>window.scrollTo(0,y), top+1250); await p.waitForTimeout(1800)
+  ok('35% counter reaches 35', (await p.locator('.exp__metric').innerText()).trim()==='35%')
+  ok('3 CV downloads', await p.locator('.exp__more a[download]').count()===3)
+  await c.close() }
+
+console.log('\n[Skills]')
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(600)
+  await p.evaluate(()=>document.getElementById('skills').scrollIntoView()); await p.waitForTimeout(1200)
+  ok('7 tech groups', await p.locator('.tech').count()===7)
+  const chips = (await p.locator('.chips').allInnerTexts()).join(' ')
+  ok('chips include Java and C#', chips.includes('Java') && chips.includes('C#'))
+  ok('6 certificate cards', await p.locator('.cert').count()===6)
+  await p.locator('.cert').first().click(); await p.waitForTimeout(400)
+  ok('certificate viewer opens', await p.evaluate(()=>document.querySelector('dialog.viewer').open))
+  await p.keyboard.press('Escape'); await p.waitForTimeout(300); ok('Esc closes viewer', await p.evaluate(()=>!document.querySelector('dialog.viewer').open))
+  await p.waitForTimeout(2500)
+  const repos = await p.locator('.repos li').count(), note = await p.locator('.skills__note').count()
+  ok('repos loaded or graceful message', repos>0 || note>0, `repos=${repos} note=${note}`); console.log('       repos:', repos, '| note:', note)
+  await c.close() }
+
+console.log('\n[Móvil 390px]')
+{ const [c,p] = await open({width:390,height:780},{touch:true}); await p.goto(URL); await p.waitForTimeout(800)
+  for (const id of ['home','experience','skills','projects','contact']) { await p.evaluate(i=>document.getElementById(i).scrollIntoView(), id); await p.waitForTimeout(500) }
+  const sw = await p.evaluate(()=>document.documentElement.scrollWidth)
+  ok('no horizontal overflow', sw<=391, String(sw))
+  await p.evaluate(()=>scrollTo(0,0)); await p.click('.burger'); await p.waitForTimeout(600)
+  ok('mobile menu opens', await p.getAttribute('.burger','aria-expanded')==='true')
+  await c.close() }
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(800)
+  ok('no horizontal overflow desktop', await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1)); await c.close() }
+
+console.log('\n[Consola]'); ok('no page/console errors', errs.length===0, errs.join(' | '))
+await b.close()
+console.log(`\n${pass} ok, ${fails.length} fallos`); if (fails.length) { console.log(fails.map(f=>' - '+f).join('\n')); process.exit(1) }

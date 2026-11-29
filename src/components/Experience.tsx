@@ -1,0 +1,82 @@
+import { useEffect, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
+import type { ExpOther, ExpStep } from '../i18n/es'
+import { useMediaQuery } from '../hooks/useSmoothScroll'
+import { useMotionOn } from '../hooks/usePrefs'
+import Counter from './Counter'
+import RevealTitle from './RevealTitle'
+
+const CVS = [['ES', 'Español'], ['EN', 'English'], ['DE', 'Deutsch']] as const
+
+export default function Experience() {
+  const { t } = useTranslation()
+  const steps = t('experience.steps', { returnObjects: true }) as unknown as ExpStep[]
+  const others = t('experience.others', { returnObjects: true }) as unknown as ExpOther[]
+  const motion = useMotionOn()
+  const wide = useMediaQuery('(min-width: 900px) and (pointer: fine)')
+  const pinned = motion && wide
+  const track = useRef<HTMLDivElement>(null)
+  const [active, setActive] = useState(0)
+
+  useEffect(() => {
+    if (!pinned) return
+    const onScroll = () => {
+      const el = track.current
+      if (!el) return
+      const r = el.getBoundingClientRect()
+      const p = Math.min(0.999, Math.max(0, -r.top / (r.height - innerHeight)))
+      setActive(Math.floor(p * steps.length))
+    }
+    onScroll()
+    addEventListener('scroll', onScroll, { passive: true })
+    return () => removeEventListener('scroll', onScroll)
+  }, [pinned, steps.length])
+
+  return (
+    <section id="experience" className="exp" aria-labelledby="experience-h">
+      <RevealTitle id="experience-h" text={t('sections.experience')} />
+
+      <div ref={track} className={`exp__track${pinned ? ' is-pinned' : ''}`} style={pinned ? { height: `${(steps.length - 1) * 75 + 100}svh` } : undefined}>
+        <div className="exp__stage">
+          <div className="exp__head">
+            <p className="exp__tag">{t('experience.featured')}</p>
+            <h3 className="exp__company">{t('experience.company')}</h3>
+            <p className="exp__role">{t('experience.role')}</p>
+            <p className="exp__period">{t('experience.period')}</p>
+          </div>
+          <div className="exp__steps">
+            {steps.map((s, i) => (
+              <article key={i} className="exp__step" data-state={!pinned || i === active ? 'on' : i < active ? 'past' : 'next'}>
+                <p className="exp__n">{String(i + 1).padStart(2, '0')} / {String(steps.length).padStart(2, '0')} · {s.title}</p>
+                {s.metric !== undefined && (
+                  <p className="exp__metric" aria-label={`${s.metric}%`}><Counter to={s.metric} suffix="%" run={!pinned || i === active} /></p>
+                )}
+                <p className="exp__text">{s.text}</p>
+              </article>
+            ))}
+            {pinned && <div className="exp__bar" aria-hidden="true"><span style={{ transform: `scaleY(${(active + 1) / steps.length})` }} /></div>}
+          </div>
+        </div>
+      </div>
+
+      <div className="exp__more">
+        <h3 className="exp__sub">{t('experience.others_title')}</h3>
+        <ul className="exp__list">
+          {others.map((o) => (
+            <li key={o.company}><span>{o.company}</span><span>{o.role}</span><span>{o.period}</span></li>
+          ))}
+        </ul>
+        <h3 className="exp__sub">{t('experience.education_title')}</h3>
+        <ul className="exp__list">
+          <li><span>{t('experience.school')}</span><span>{t('experience.degree')}</span><span>{t('experience.education_detail')}</span></li>
+        </ul>
+        <h3 className="exp__sub">{t('experience.cv_title')}</h3>
+        <div className="actions">
+          {CVS.map(([code, name]) => (
+            <a key={code} className="btn" href={`/cv/CV-Yohaldo-Vega-Quinto-${code}.pdf`} download lang={code.toLowerCase()}><span>{name}</span></a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}

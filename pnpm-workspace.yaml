@@ -1,0 +1,7 @@
+# Seguridad de la cadena de suministro
+# No instalar versiones publicadas hace menos de 7 días (en minutos)
+minimumReleaseAge: 10080
+# Rechazar dependencias transitivas desde git/tarballs
+blockExoticSubdeps: true
+# Los scripts de instalación quedan bloqueados salvo los que se aprueben aquí
+onlyBuiltDependencies: []

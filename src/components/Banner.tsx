@@ -1,0 +1,120 @@
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
+import { useMotionOn } from '../hooks/usePrefs'
+import type { Impact } from './Shatter'
+
+const Shatter = lazy(() => import('./Shatter'))
+
+const WEEK = 7 * 24 * 60 * 60 * 1000
+const KEY = 'bannerBrokenAt'
+const IDLE_MS = 8000
+const COUNT_FROM = 5
+
+/** El banner se muestra una vez por semana por visitante. `?banner` lo fuerza (útil para probar). */
+export function shouldShowBanner(): boolean {
+  if (document.documentElement.dataset.motion === 'off') return false
+  if (new URLSearchParams(location.search).has('banner')) return true
+  try {
+    const at = Number(localStorage.getItem(KEY))
+    const now = Date.now()
+    return !(Number.isFinite(at) && at > 0 && at <= now && now - at < WEEK)
+  } catch { return true }
+}
+
+type Props = { onBreak: () => void; onGone: () => void }
+
+export default function Banner({ onBreak, onGone }: Props) {
+  const { t } = useTranslation()
+  const motion = useMotionOn()
+  const lite = useMemo(() => matchMedia('(max-width: 720px), (pointer: coarse)').matches, [])
+  const [impact, setImpact] = useState<Impact | null>(null)
+  const [count, setCount] = useState<number | null>(null)
+  const [ready, setReady] = useState(false)
+  const broken = useRef(false)
+  const gone = useRef(false)
+
+  const finish = useCallback(() => {
+    if (gone.current) return
+    gone.current = true
+    onGone()
+  }, [onGone])
+
+  const breakNow = useCallback((at: Impact) => {
+    if (broken.current) return
+    broken.current = true
+    try { localStorage.setItem(KEY, String(Date.now())) } catch { /* sin almacenamiento */ }
+    setCount(null)
+    setImpact(at)
+    onBreak()
+    if (lite) window.setTimeout(finish, 900)
+  }, [onBreak, lite, finish])
+
+  // Con las animaciones apagadas no hay banner.
+  useEffect(() => { if (!motion) { broken.current = true; onBreak(); finish() } }, [motion, onBreak, finish])
+
+  // Bloquea el scroll mientras el banner está.
+  useEffect(() => {
+    const el = document.documentElement
+    const prev = el.style.overflow
+    el.style.overflow = 'hidden'
+    return () => { el.style.overflow = prev }
+  }, [])
+
+  // Cualquier reacción (click, toque, scroll, tecla) rompe el banner al instante.
+  useEffect(() => {
+    const point = (e: Event): Impact => {
+      const p = e instanceof PointerEvent ? e : null
+      return p
+        ? { x: (p.clientX / innerWidth) * 2 - 1, y: -(p.clientY / innerHeight) * 2 + 1 }
+        : { x: (Math.random() - 0.5) * 0.4, y: (Math.random() - 0.5) * 0.4 }
+    }
+    const handler = (e: Event) => breakNow(point(e))
+    const events = ['pointerdown', 'wheel', 'touchstart', 'keydown'] as const
+    events.forEach((n) => addEventListener(n, handler, { passive: true }))
+    return () => events.forEach((n) => removeEventListener(n, handler))
+  }, [breakNow])
+
+  // Inactividad: a los 8 s aparece "¿Estás ahí?" y una cuenta de 5 s rompe el banner solo.
+  useEffect(() => {
+    if (!motion) return
+    let tick = 0
+    const idle = window.setTimeout(() => {
+      let n = COUNT_FROM
+      setCount(n)
+      tick = window.setInterval(() => {
+        n -= 1
+        if (n <= 0) { clearInterval(tick); breakNow({ x: 0, y: 0 }) } else setCount(n)
+      }, 1000)
+    }, IDLE_MS)
+    return () => { clearTimeout(idle); clearInterval(tick) }
+  }, [motion, breakNow])
+
+  return (
+    <div className={`banner${impact ? ' banner--breaking' : ''}${lite ? ' banner--lite' : ''}`} role="dialog" aria-modal="true" aria-label={t('banner.enter')}>
+      {lite ? (
+        <>
+          <div className="banner__half banner__half--a" />
+          <div className="banner__half banner__half--b" />
+        </>
+      ) : (
+        <Suspense fallback={null}>
+          <div className={`banner__stage${ready ? ' is-ready' : ''}`}>
+            <Shatter impact={impact} onReady={() => setReady(true)} onDone={finish} />
+          </div>
+        </Suspense>
+      )}
+      <div className="banner__content">
+        <p className="banner__name" aria-hidden="true">Yohaldo Vega</p>
+        {count === null ? (
+          <p className="banner__hint">{t('banner.hint')}</p>
+        ) : (
+          <div className="banner__alert" role="alert">
+            <p>{t('banner.idle')}</p>
+            <p className="banner__count">{t('banner.countdown', { n: count })}</p>
+          </div>
+        )}
+        <button className="sr-only" autoFocus onClick={() => breakNow({ x: 0, y: 0 })}>{t('banner.enter')}</button>
+      </div>
+    </div>
+  )
+}
