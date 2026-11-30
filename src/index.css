@@ -708,3 +708,6 @@ html[data-native] .tcursor { opacity: 0 !important; }
 .project__bar [data-k='2'], .project__langs li[data-k='2'] i { background: color-mix(in srgb, var(--accent) 55%, var(--accent-2)); }
 .project__bar [data-k='3'], .project__langs li[data-k='3'] i { background: color-mix(in srgb, var(--accent-2) 55%, var(--text-soft)); }
 .project__bar [data-k='4'], .project__langs li[data-k='4'] i { background: var(--text-soft); }
+
+.pwin__tech { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.pwin__tech li { font-family: var(--font-mono); font-size: 0.72rem; padding: 3px 10px; border: 1px solid rgb(255 255 255 / 0.16); border-radius: 999px; color: #c9c7df; }
