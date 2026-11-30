@@ -3,6 +3,9 @@ export const LINKS = {
   github: 'https://github.com/Yukimaed27',
 } as const
 
+/** Usuario de Discord (Discord no tiene URL por nombre: el botón copia el nick). */
+export const DISCORD_NICK = 'Yukastael'
+
 export const GITHUB_USER = 'Yukimaed27'
 
 /** Nombres de repositorios a mostrar en Skills. Vacío = todos los públicos que no sean forks. Ej.: ['mi-repo', 'otro-repo'] */

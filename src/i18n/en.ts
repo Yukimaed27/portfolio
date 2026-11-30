@@ -101,7 +101,8 @@ const en: Resources = {
     ],
   },
   contact: {
-    status: 'Open to new opportunities', lead: 'Shall we build something together?', text: 'I\'m open to new opportunities and collaborations. Write to me or find me on LinkedIn and GitHub.', email: 'Write to me', footer: 'Built with React, TypeScript and a lot of coffee.',
+    status: 'Open to new opportunities', lead: 'Shall we build something together?', text: 'I\'m open to new opportunities and collaborations. Write to me or find me on LinkedIn, GitHub and Discord.', email: 'Write to me', footer: 'Built with React, TypeScript and a lot of coffee.',
+    discordAria: 'Copy my Discord username: {{nick}}', discordCopied: 'Username copied!',
   },
   sections: {
     home: 'Home', experience: 'Experience', skills: 'Skills', projects: 'Projects', contact: 'Contact',

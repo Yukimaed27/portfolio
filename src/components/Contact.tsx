@@ -1,12 +1,20 @@
+import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { LINKS, openMail } from '../config'
-import { siGithub } from 'simple-icons'
-import { IconDownload, IconGithub, IconLinkedin, IconMail } from './icons'
+import { DISCORD_NICK, LINKS, openMail } from '../config'
+import { siDiscord, siGithub } from 'simple-icons'
+import { IconGithub, IconLinkedin, IconMail } from './icons'
 import RevealTitle from './RevealTitle'
 
 export default function Contact() {
-  const { t, i18n } = useTranslation()
-  const lang = (i18n.resolvedLanguage ?? 'en').toUpperCase()
+  const { t } = useTranslation()
+  const [copied, setCopied] = useState(false)
+  const timer = useRef(0)
+  const copyDiscord = async () => {
+    try { await navigator.clipboard.writeText(DISCORD_NICK) } catch { /* sin permiso: el nick sigue visible en el botón */ }
+    setCopied(true)
+    clearTimeout(timer.current)
+    timer.current = window.setTimeout(() => setCopied(false), 2200)
+  }
   return (
     <section id="contact" className="contact" aria-labelledby="contact-h">
       <RevealTitle id="contact-h" text={t('sections.contact')} />
@@ -18,7 +26,11 @@ export default function Contact() {
           <button className="btn btn--primary" onClick={openMail}><IconMail /><span>{t('contact.email')}</span></button>
           <a className="btn" href={LINKS.linkedin} target="_blank" rel="noopener noreferrer"><IconLinkedin /><span>LinkedIn</span></a>
           <a className="btn" href={LINKS.github} target="_blank" rel="noopener noreferrer"><IconGithub d={siGithub.path} /><span>GitHub</span></a>
-          <a className="btn" href={`/cv/CV-Yohaldo-Vega-Quinto-${lang}.pdf`} download><IconDownload /><span>{t('home.cv')}</span></a>
+          <button className="btn btn--discord" onClick={copyDiscord} aria-label={t('contact.discordAria', { nick: DISCORD_NICK })} title={t('contact.discordAria', { nick: DISCORD_NICK })}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={siDiscord.path} /></svg>
+            <span>{copied ? t('contact.discordCopied') : `Discord · ${DISCORD_NICK}`}</span>
+          </button>
+          <span className="sr-only" role="status" aria-live="polite">{copied ? t('contact.discordCopied') : ''}</span>
         </div>
         <p className="contact__term" aria-hidden="true"><span>$</span> ./contacto --listo<i className="caret" /></p>
       </div>

@@ -105,7 +105,8 @@ const es = {
     ],
   },
   contact: {
-    status: 'Abierto a nuevas oportunidades', lead: '¿Construimos algo juntos?', text: 'Estoy abierto a nuevas oportunidades y colaboraciones. Escríbeme o encuéntrame en LinkedIn y GitHub.', email: 'Escribirme', footer: 'Hecho con React, TypeScript y mucho café.',
+    status: 'Abierto a nuevas oportunidades', lead: '¿Construimos algo juntos?', text: 'Estoy abierto a nuevas oportunidades y colaboraciones. Escríbeme o encuéntrame en LinkedIn, GitHub y Discord.', email: 'Escribirme', footer: 'Hecho con React, TypeScript y mucho café.',
+    discordAria: 'Copiar mi usuario de Discord: {{nick}}', discordCopied: '¡Usuario copiado!',
   },
   sections: {
     home: 'Inicio', experience: 'Experiencia', skills: 'Skills', projects: 'Proyectos', contact: 'Contacto',

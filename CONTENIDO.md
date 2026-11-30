@@ -17,7 +17,7 @@ Cada tarjeta abre una **subventana** (`ProjectWindow.tsx`): si el proyecto tiene
 - ⚠️ `contact.lead` "¿Construimos algo juntos?", `contact.text` y `contact.footer` ("Hecho con React, TypeScript y mucho café.") son míos: confirmar o reescribir.
 - `contact.status` "Abierto a nuevas oportunidades" (✔ coherente con el About me; confirmar que sigue siendo cierto).
 - Correo: botón que usa `VITE_CONTACT_EMAIL_B64` (nunca texto). Teléfono: no se muestra (decidido).
-- Opcional: añadir otras redes si Yohaldo quiere (LinkedIn y GitHub son lo decidido).
+- Botones de Contacto: correo (sin mostrar la dirección), LinkedIn, GitHub y **Discord (`Yukastael`)**. Discord no tiene URL por nombre, así que el botón **copia el nick** al portapapeles y muestra "¡Usuario copiado!" (`DISCORD_NICK` en `src/config.ts`). Si Yohaldo quiere enlace directo, hace falta su ID numérico de Discord o un enlace de invitación. El CV se descarga desde Inicio y Experiencia (se quitó de Contacto).
 
 ## 3. Skills (`src/data/tech.ts`, `src/config.ts`, `skills.*` en i18n)
 - Repos de GitHub: hoy se muestran todos los públicos no-fork agrupados por lenguaje. Para elegir cuáles: `PINNED_REPOS` en `src/config.ts` (nombres de repo).

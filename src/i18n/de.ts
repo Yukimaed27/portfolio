@@ -101,7 +101,8 @@ const de: Resources = {
     ],
   },
   contact: {
-    status: 'Offen für neue Möglichkeiten', lead: 'Sollen wir gemeinsam etwas bauen?', text: 'Ich bin offen für neue Möglichkeiten und Zusammenarbeit. Schreib mir oder finde mich auf LinkedIn und GitHub.', email: 'Schreib mir', footer: 'Gebaut mit React, TypeScript und viel Kaffee.',
+    status: 'Offen für neue Möglichkeiten', lead: 'Sollen wir gemeinsam etwas bauen?', text: 'Ich bin offen für neue Möglichkeiten und Zusammenarbeit. Schreib mir oder finde mich auf LinkedIn, GitHub und Discord.', email: 'Schreib mir', footer: 'Gebaut mit React, TypeScript und viel Kaffee.',
+    discordAria: 'Meinen Discord-Namen kopieren: {{nick}}', discordCopied: 'Name kopiert!',
   },
   sections: {
     home: 'Start', experience: 'Erfahrung', skills: 'Skills', projects: 'Projekte', contact: 'Kontakt',
