@@ -635,7 +635,6 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 .contact__text { font-size: clamp(1rem, 1.6vw, 1.2rem); max-width: 52ch; }
 .contact__term { font-family: var(--font-mono); font-size: 0.85rem; margin-top: 2rem !important; color: var(--text-soft) !important; }
 .contact__term span { color: var(--accent); }
-.btn--primary { border-color: color-mix(in srgb, var(--accent) 60%, transparent); }
 .footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; padding-top: 1.2rem; border-top: 1px solid var(--line); font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-soft); }
 section.contact { padding-bottom: 6vh; }
 

@@ -23,7 +23,7 @@ export default function Contact() {
         <p className="contact__lead">{t('contact.lead')}</p>
         <p className="contact__text">{t('contact.text')}</p>
         <div className="actions">
-          <button className="btn btn--primary" onClick={openMail}><IconMail /><span>{t('contact.email')}</span></button>
+          <button className="btn" onClick={openMail}><IconMail /><span>{t('contact.email')}</span></button>
           <a className="btn" href={LINKS.linkedin} target="_blank" rel="noopener noreferrer"><IconLinkedin /><span>LinkedIn</span></a>
           <a className="btn" href={LINKS.github} target="_blank" rel="noopener noreferrer"><IconGithub d={siGithub.path} /><span>GitHub</span></a>
           <button className="btn btn--discord" onClick={copyDiscord} aria-label={t('contact.discordAria', { nick: DISCORD_NICK })} title={t('contact.discordAria', { nick: DISCORD_NICK })}>
