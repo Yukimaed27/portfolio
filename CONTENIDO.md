@@ -45,3 +45,9 @@ Cada tarjeta abre una **subventana** (`ProjectWindow.tsx`): si el proyecto tiene
 
 ## 8. Alcance fuera de esta versión (ideas, no prometidas)
 Blog/notas, formulario de contacto con backend, analytics. Cualquier servicio externo exige ampliar el CSP.
+
+## 9. Barras de lenguajes de Proyectos (`langs` en `src/data/projects.ts`)
+- Yurstore: porcentajes de GitHub que dio Yohaldo (HTML 50,2 · TypeScript 37,3 · CSS 9,5 · JavaScript 2,6 · otros 0,4).
+- Portfolio: API pública de GitHub (TypeScript 56,9 · CSS 25,4 · JavaScript 17,2 · HTML 0,5). **Cambia con cada push**; actualizar de vez en cuando.
+- Vokal: calculado a partir de sus archivos locales (repo privado) **sin contar los módulos de datos del vocabulario** (≈4,2 MB). Reparto real de lo que queda: JavaScript 90,2 · CSS 3,9 · Python 3,4 · PLpgSQL 1,8 · HTML 0,6 (incluye scripts de Python y SQL de Supabase, lo que lo hace más equilibrado de forma honesta). Con los datos incluidos sería JavaScript 98,8 %.
+- Portadas: `public/projects/{yurstore,vokal,portfolio}.webp` (1200 px). ⚠️ Los archivos originales en `Imagenes/Proyectos/` tienen los nombres cruzados: `Vokal.png` es la imagen de **Yurstore** (perfume rojo) y `Aprendizaje de alemán en Berlín-2.png` es la de **Vokal**; se asignaron por contenido.
