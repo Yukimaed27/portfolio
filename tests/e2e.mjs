@@ -156,6 +156,15 @@ console.log('\n[Móvil 390px]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(800)
   ok('no horizontal overflow desktop', await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1)); await c.close() }
 
+console.log('\n[Tecnologías con documentación]')
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(900)
+  const hrefs = await p.$$eval('#skills .chip.is-link a', a=>a.map(x=>[x.href,x.target,x.rel]))
+  ok('skills: ≥25 tecnologías enlazan a su documentación', hrefs.length>=25)
+  ok('skills: enlaces https, pestaña nueva y noopener noreferrer', hrefs.every(([h,t,r])=>h.startsWith('https://')&&t==='_blank'&&/noopener/.test(r)&&/noreferrer/.test(r)))
+  ok('skills: los logos llevan color de marca', await p.locator('#skills .chip svg.logo[style*="--brand"]').count()>=20)
+  ok('proyectos: las etiquetas de tecnología también enlazan', await p.locator('#projects .project__tech li.is-link a').count()>=8)
+  await c.close() }
+
 console.log('\n[Proyectos y Contacto]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(900)
   ok('proyectos: 3 tarjetas', await p.locator('.project').count()===3)

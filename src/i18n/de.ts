@@ -7,7 +7,7 @@ const de: Resources = {
     animationsOn: 'Animationen ausschalten', animationsOff: 'Animationen einschalten',
     themeToDark: 'Zum Nachtmodus wechseln', themeToLight: 'Zum Tagmodus wechseln',
   },
-  banner: { hint: 'Sollen wir etwas bauen?', go: 'Lass uns etwas bauen!', idle: 'Bist du da?', countdown: 'Selbstzerstörung in {{n}}', enter: 'Portfolio betreten' },
+  banner: { hint: 'Sollen wir etwas bauen?', go: 'LASS UNS ETWAS BAUEN!', idle: 'Bist du da?', countdown: 'Selbstzerstörung in {{n}}', enter: 'Portfolio betreten' },
   intro: {
     title: 'yukastael@portfolio: ~',
     boot: ['Profil wird geladen', 'Verfügbare Sprachen: es · en · de', 'Oberfläche bereit'],
@@ -82,6 +82,7 @@ const de: Resources = {
       { title: 'Claude Day – IA aplicada', issuer: 'Data Science Research Perú', date: '10. Okt. 2026', hours: '6 Std.', desc: 'Veranstaltung zu angewandter künstlicher Intelligenz.' },
       { title: 'Introducción a los Algoritmos y la Programación', issuer: 'TodoCode Academy', date: '15. Juli 2026', hours: '3 Std.', desc: 'Einführung in Algorithmen und Programmierlogik.' },
     ],
+    docsOf: '{{name}}-Dokumentation (öffnet in neuem Tab)',
     view: 'Zertifikat ansehen', close: 'Schließen', pending: 'Zertifikatsbild folgt.',
     reposLoading: 'Repositories werden geladen…', reposError: 'Die Repositories konnten nicht geladen werden.', reposEmpty: 'Noch keine öffentlichen Repositories.', noDescription: 'Keine Beschreibung.', otherLang: 'Andere',
   },

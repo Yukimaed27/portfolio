@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { safeUrl, type Project } from '../data/projects'
+import TechTag from './TechTag'
 
 type Text = { title: string; desc: string; role: string; points: string[] }
 
@@ -76,7 +77,7 @@ export default function ProjectWindow({ project, text, onClose }: { project: Pro
                 <p className="pwin__state"><i aria-hidden="true" />{t('projects.window.pending')}</p>
                 <h3>{text.title}</h3>
                 <p className="pwin__desc">{text.desc}</p>
-                {project.tech.length > 0 && <ul className="pwin__tech">{project.tech.map((x) => <li key={x}>{x}</li>)}</ul>}
+                {project.tech.length > 0 && <ul className="pwin__tech">{project.tech.map((x) => <TechTag key={x} name={x} />)}</ul>}
                 {text.points.length > 0 && <ul className="pwin__points">{text.points.map((x) => <li key={x}>{x}</li>)}</ul>}
                 <p className="pwin__hint">{t('projects.window.soonHint')}</p>
                 {safeUrl(project.repo) && <a className="btn" href={safeUrl(project.repo)} target="_blank" rel="noopener noreferrer"><span>{t('projects.code')}</span></a>}

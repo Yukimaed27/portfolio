@@ -4,6 +4,7 @@ import { PROJECTS, safeUrl, type Project } from '../data/projects'
 import { useCardFx } from '../hooks/useCardFx'
 import { scrollToTop } from '../lib/scroll'
 import ProjectWindow from './ProjectWindow'
+import TechTag from './TechTag'
 import RevealTitle from './RevealTitle'
 
 type Text = { title: string; desc: string; role: string; points: string[] }
@@ -65,7 +66,7 @@ export default function Projects() {
                     <ul aria-hidden="true">{p.langs.slice(0, 4).map(([n, v], k) => <li key={n} data-k={k}><i />{n === 'other' ? t('skills.otherLang') : n} <b>{v}%</b></li>)}</ul>
                   </div>
                 )}
-                {p.tech.length > 0 && <ul className="project__tech">{p.tech.map((x) => <li key={x}>{x}</li>)}</ul>}
+                {p.tech.length > 0 && <ul className="project__tech">{p.tech.map((x) => <TechTag key={x} name={x} />)}</ul>}
                 <button type="button" className="project__open" onClick={() => (p.self ? scrollToTop() : setOpen(i))}>{p.self ? t('projects.top') : p.embed ? t('projects.run') : t('projects.details')}<span aria-hidden="true">{p.self ? ' ↑' : ' →'}</span></button>
                 {(repo || demo) && (
                   <p className="project__links">

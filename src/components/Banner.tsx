@@ -47,6 +47,7 @@ export default function Banner({ onBreak, onGone }: Props) {
   const motion = useMotionOn()
   const lite = useMemo(() => matchMedia('(max-width: 720px), (pointer: coarse)').matches, [])
   const [impact, setImpact] = useState<Impact | null>(null)
+  const [twist, setTwist] = useState<{ r: number; y: number; s: number }[]>([])
   const [count, setCount] = useState<number | null>(null)
   const [ready, setReady] = useState(false)
   const broken = useRef(false)
@@ -71,9 +72,11 @@ export default function Banner({ onBreak, onGone }: Props) {
     broken.current = true
     try { localStorage.setItem(KEY, String(Date.now())) } catch { /* sin almacenamiento */ }
     setCount(null)
+    // Cada letra se tuerce de forma aleatoria al romper (distinto en cada clic).
+    setTwist(Array.from({ length: 40 }, () => ({ r: (Math.random() - 0.5) * 34, y: (Math.random() - 0.5) * 0.3, s: 0.9 + Math.random() * 0.35 })))
     setImpact(at)
     onBreak()
-    if (lite) window.setTimeout(finish, 900)
+    if (lite) window.setTimeout(finish, 1500)
   }, [onBreak, lite, finish])
 
   // Con las animaciones apagadas no hay banner.
@@ -139,7 +142,16 @@ export default function Banner({ onBreak, onGone }: Props) {
       )}
       <div className="banner__content">
         <img className="banner__emblem" src="/brand/emblem.png" alt="" width="320" height="294" />
-        <p className="banner__name">{impact ? t('banner.go') : t('banner.hint')}</p>
+        {impact ? (
+          <p className="banner__name banner__name--slam" aria-label={t('banner.go')}>
+            {Array.from(t('banner.go')).map((ch, i) => {
+              const w = twist[i % twist.length] ?? { r: 0, y: 0, s: 1 }
+              return <span key={i} aria-hidden="true" style={{ '--r': `${w.r.toFixed(1)}deg`, '--y': `${w.y.toFixed(2)}em`, '--s': w.s.toFixed(2), '--i': i } as React.CSSProperties}>{ch === ' ' ? '\u00a0' : ch}</span>
+            })}
+          </p>
+        ) : (
+          <p className="banner__name">{t('banner.hint')}</p>
+        )}
         {count !== null && !impact && (
           <div className="banner__alert" role="alert">
             <p>{t('banner.idle')}</p>

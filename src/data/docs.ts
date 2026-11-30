@@ -1,0 +1,48 @@
+import { safeUrl } from './projects'
+
+/** Documentación oficial de cada tecnología (nombre tal como aparece en la página → URL https). */
+export const DOCS: Record<string, string> = {
+  Java: 'https://docs.oracle.com/en/java/',
+  'C++': 'https://en.cppreference.com/w/cpp',
+  'C#': 'https://learn.microsoft.com/dotnet/csharp/',
+  C: 'https://en.cppreference.com/w/c',
+  Python: 'https://docs.python.org/3/',
+  JavaScript: 'https://developer.mozilla.org/docs/Web/JavaScript',
+  PHP: 'https://www.php.net/docs.php',
+  Go: 'https://go.dev/doc/',
+  TypeScript: 'https://www.typescriptlang.org/docs/',
+  HTML: 'https://developer.mozilla.org/docs/Web/HTML',
+  HTML5: 'https://developer.mozilla.org/docs/Web/HTML',
+  CSS: 'https://developer.mozilla.org/docs/Web/CSS',
+  CSS3: 'https://developer.mozilla.org/docs/Web/CSS',
+  'ES modules': 'https://developer.mozilla.org/docs/Web/JavaScript/Guide/Modules',
+  React: 'https://react.dev/',
+  'Next.js': 'https://nextjs.org/docs',
+  Vite: 'https://vite.dev/guide/',
+  'Three.js': 'https://threejs.org/docs/',
+  Figma: 'https://help.figma.com/',
+  'Node.js': 'https://nodejs.org/docs/latest/api/',
+  Express: 'https://expressjs.com/',
+  'Spring Boot': 'https://docs.spring.io/spring-boot/',
+  'RESTful APIs': 'https://developer.mozilla.org/docs/Web/HTTP',
+  Postman: 'https://learning.postman.com/docs/',
+  Prisma: 'https://www.prisma.io/docs',
+  Supabase: 'https://supabase.com/docs',
+  pnpm: 'https://pnpm.io/motivation',
+  MySQL: 'https://dev.mysql.com/doc/',
+  PostgreSQL: 'https://www.postgresql.org/docs/',
+  PLpgSQL: 'https://www.postgresql.org/docs/current/plpgsql.html',
+  'SQL Server': 'https://learn.microsoft.com/sql/sql-server/',
+  MariaDB: 'https://mariadb.com/kb/en/documentation/',
+  Git: 'https://git-scm.com/doc',
+  GitHub: 'https://docs.github.com/',
+  Docker: 'https://docs.docker.com/',
+  'Linux (Linux Mint)': 'https://linuxmint.com/documentation.php',
+  JMeter: 'https://jmeter.apache.org/usermanual/index.html',
+  Selenium: 'https://www.selenium.dev/documentation/',
+  Gherkin: 'https://cucumber.io/docs/gherkin/',
+  Unity: 'https://docs.unity3d.com/Manual/',
+}
+
+/** URL de documentación de una tecnología, o undefined si no hay (o no es https válida). */
+export const docsFor = (name?: string) => safeUrl(name ? DOCS[name] : undefined)

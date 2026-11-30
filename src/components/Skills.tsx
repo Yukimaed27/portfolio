@@ -3,6 +3,9 @@ import { useTranslation } from 'react-i18next'
 import { CERT_IDS, TECH, type TechItem } from '../data/tech'
 import { useRepos, type Repo } from '../hooks/useRepos'
 import { LINKS, PINNED_REPOS } from '../config'
+import { docsFor } from '../data/docs'
+import { LOGOS } from '../data/icons'
+import Logo from './Logo'
 import RevealTitle from './RevealTitle'
 
 type Cert = { id: string; title: string; issuer: string; date: string; hours: string; desc: string }
@@ -11,12 +14,18 @@ function Chip({ item }: { item: TechItem }) {
   const { t } = useTranslation()
   const name = item.label ? t(`skills.labels.${item.label}`) : item.name
   const note = item.note ? ` ${t(`skills.labels.${item.note}`)}` : ''
-  return (
-    <li className="chip">
-      {item.icon
-        ? <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d={item.icon.path} /></svg>
-        : <span className="chip__mono" aria-hidden="true">{item.mono}</span>}
+  const url = item.name ? docsFor(item.name) : item.label === 'gamedev' ? docsFor('Unity') : undefined
+  const logo = item.name ? LOGOS[item.name] : item.label === 'gamedev' ? LOGOS.Unity : undefined
+  const inner = (
+    <>
+      {logo ? <Logo data={logo} /> : <span className="chip__mono" aria-hidden="true">{item.mono}</span>}
       <span>{name}{note}</span>
+    </>
+  )
+  if (!url) return <li className="chip">{inner}</li>
+  return (
+    <li className="chip is-link">
+      <a href={url} target="_blank" rel="noopener noreferrer" aria-label={t('skills.docsOf', { name })} title={t('skills.docsOf', { name })}>{inner}</a>
     </li>
   )
 }

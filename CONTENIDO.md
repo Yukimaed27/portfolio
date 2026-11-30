@@ -51,3 +51,8 @@ Blog/notas, formulario de contacto con backend, analytics. Cualquier servicio ex
 - Portfolio: API pública de GitHub (TypeScript 56,9 · CSS 25,4 · JavaScript 17,2 · HTML 0,5). **Cambia con cada push**; actualizar de vez en cuando.
 - Vokal: calculado a partir de sus archivos locales (repo privado) **sin contar los módulos de datos del vocabulario** (≈4,2 MB). Reparto real de lo que queda: JavaScript 90,2 · CSS 3,9 · Python 3,4 · PLpgSQL 1,8 · HTML 0,6 (incluye scripts de Python y SQL de Supabase, lo que lo hace más equilibrado de forma honesta). Con los datos incluidos sería JavaScript 98,8 %.
 - Portadas: `public/projects/{yurstore,vokal,portfolio}.webp` (1200 px). ⚠️ Los archivos originales en `Imagenes/Proyectos/` tienen los nombres cruzados: `Vokal.png` es la imagen de **Yurstore** (perfume rojo) y `Aprendizaje de alemán en Berlín-2.png` es la de **Vokal**; se asignaron por contenido.
+- Repos: Vokal `https://github.com/Yukimaed27/Vokal` devuelve 404 para visitantes (privado, o el nombre/visibilidad es otro). Si es privado no se enlaza; si debe ser público, hay que cambiar su visibilidad en GitHub y entonces añado `repo:` en `projects.ts`. Yurstore: privado, sin botón de código.
+
+## 10. Tecnologías con documentación y logos a color
+- `src/data/docs.ts`: nombre → URL de documentación oficial (https). Se usa en Skills y en las etiquetas de Proyectos (`TechTag`); al añadir una tecnología nueva, agregarla también aquí y en `src/data/icons.ts` (logo + color de marca).
+- Los colores muy oscuros (modo noche) o muy claros (modo día) cambian al color del texto para que se lean (`toneOf` en `icons.ts`).
