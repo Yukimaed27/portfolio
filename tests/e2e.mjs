@@ -121,11 +121,14 @@ console.log('\n[Menú y controles]')
 
 console.log('\n[Experiencia]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(600)
-  const top = await p.evaluate(()=>document.querySelector('.exp__track').getBoundingClientRect().top+scrollY)
+  const g = await p.evaluate(()=>{ const t=document.querySelector('.exp__track').getBoundingClientRect(); const st=document.querySelector('.exp__stage'); return { top: t.top+scrollY, run: t.height-st.offsetHeight, pin: parseFloat(getComputedStyle(st).top) } })
+  const at = (f) => g.top - g.pin + f*g.run // scroll al que la escena lleva una fracción f de su recorrido fijo
   const seen = []
-  for (const off of [76,276,476,676]) { await p.evaluate(y=>window.scrollTo(0,y), top+off); await p.waitForTimeout(1800); seen.push(await p.evaluate(()=>document.querySelector('.exp__step[data-state="on"] .exp__n')?.textContent)) }
+  for (const f of [0.05,0.35,0.6,0.9]) { await p.evaluate(y=>window.scrollTo(0,y), at(f)); await p.waitForTimeout(1800); seen.push(await p.evaluate(()=>document.querySelector('.exp__step[data-state="on"] .exp__n')?.textContent)) }
   ok('pinned steps advance with scroll', new Set(seen).size===4, JSON.stringify(seen))
-  await p.evaluate(y=>window.scrollTo(0,y), top+400); await p.waitForTimeout(1800)
+  const pinTop = await p.evaluate(()=>Math.round(document.querySelector('.exp__stage').getBoundingClientRect().top))
+  ok('la escena se fija centrada en la ventana (no pegada al borde) y cabe entera', Math.abs(pinTop - g.pin) <= 2 && g.pin >= 16 && await p.evaluate((pt)=>pt + document.querySelector('.exp__stage').offsetHeight <= innerHeight, pinTop))
+  await p.evaluate(y=>window.scrollTo(0,y), at(0.7)); await p.waitForTimeout(1800)
   ok('35% counter reaches 35', (await p.locator('.exp__metric').innerText()).trim()==='35%')
   ok('3 CV downloads', await p.locator('.exp__more a[download]').count()===3)
   await c.close() }

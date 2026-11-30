@@ -850,3 +850,10 @@ html[data-native] .tcursor { opacity: 0 !important; }
 .daily__cat { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .daily__tag { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.06em; color: var(--text-soft); }
 .daily__meta { font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-soft) !important; }
+/* Experiencia: la escena fija debe caber en la ventana (también en 768 px de alto): espacios verticales más compactos */
+.exp__stage { row-gap: clamp(0.4rem, 1.6svh, 1rem); }
+.exp__stage .exp__more { margin-top: 0; }
+.exp__stage .exp__sub { margin: clamp(0.9rem, 2.6svh, 1.6rem) 0 0.4rem; }
+.exp__stage .exp__sub:first-child { margin-top: 0; }
+.exp__stage .exp__list li { padding: 10px 0; }
+.exp__stage .actions { margin-top: 0.6rem; }

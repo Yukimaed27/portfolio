@@ -29,8 +29,8 @@ export default function Experience() {
     if (!pinned) { setGeo(null); return }
     const calc = () => {
       const h = stage.current?.offsetHeight ?? 0
-      geoTop.current = Math.min(24, Math.max(-200, (innerHeight - h) / 2))
-      setGeo({ trackH: h + ((steps.length - 1) * STEP * innerHeight) / 100, top: Math.min(24, Math.max(-200, (innerHeight - h) / 2)) })
+      geoTop.current = Math.max(16, (innerHeight - h) / 2) // la escena se fija centrada en la ventana (o a 16 px si es más alta)
+      setGeo({ trackH: h + ((steps.length - 1) * STEP * innerHeight) / 100, top: geoTop.current })
     }
     calc()
     addEventListener('resize', calc)
