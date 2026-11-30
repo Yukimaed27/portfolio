@@ -41,7 +41,7 @@ function LangMenu({ lang, onChange, label }: { lang: Lang; onChange: (l: Lang) =
   )
 }
 
-export const SECTIONS = ['home', 'experience', 'skills', 'projects', 'contact'] as const
+export const SECTIONS = ['home', 'daily', 'experience', 'skills', 'projects', 'contact'] as const
 
 export default function SideNav() {
   const { t, i18n } = useTranslation()

@@ -1,7 +1,7 @@
 import type { ExpOther, ExpStep, Resources } from './es'
 const de: Resources = {
   meta: { title: 'Yukastael · Fullstack-Entwickler', description: 'Portfolio von Yukastael (Yohaldo Vega), Fullstack-Entwickler mit Erfahrung in Web, Backend, Videospielen und Mobile.' },
-  nav: { top: 'Nach oben', open: 'Menü öffnen', close: 'Menü schließen', label: 'Hauptnavigation', home: 'Start', experience: 'Erfahrung', skills: 'Skills', projects: 'Projekte', contact: 'Kontakt' },
+  nav: { top: 'Nach oben', open: 'Menü öffnen', close: 'Menü schließen', label: 'Hauptnavigation', home: 'Start', daily: 'Täglich', experience: 'Erfahrung', skills: 'Skills', projects: 'Projekte', contact: 'Kontakt' },
   controls: {
     language: 'Sprache', animations: 'Animationen', theme: 'Darstellung',
     animationsOn: 'Animationen ausschalten', animationsOff: 'Animationen einschalten',
@@ -104,12 +104,36 @@ const de: Resources = {
     status: 'Offen für neue Möglichkeiten', lead: 'Sollen wir gemeinsam etwas bauen?', text: 'Ich bin offen für neue Möglichkeiten und Zusammenarbeit. Schreib mir oder finde mich auf LinkedIn, GitHub und Discord.', email: 'Schreib mir', footer: 'Gebaut mit React, TypeScript und viel Kaffee.',
     discordAria: 'Meinen Discord-Namen kopieren: {{nick}}', discordCopied: 'Name kopiert!',
   },
+  daily: {
+    lead: 'Eine kurze Programmieridee, die sich jeden Tag ändert. In einer Minute gelesen.', today: 'Heute', other: 'Weitere zeigen', back: 'Zurück zu heute', more: 'Mehr lesen', cmd: 'daily --heute', nth: '{{n}} von {{total}}', copy: 'Kopieren', copied: 'Kopiert',
+    cats: { tip: 'Tipp', concept: 'Konzept', history: 'Geschichte', security: 'Sicherheit', web: 'Web', tool: 'Werkzeug' },
+    items: [
+      { title: 'Ohne Angst rückgängig machen mit git restore', body: '`git restore datei` verwirft die nicht committeten Änderungen dieser Datei, und `--staged` nimmt sie aus dem Staging-Bereich, ohne deine Arbeit anzutasten. Es ersetzt die verwirrenden Einsatzfälle von `checkout` und `reset`.' },
+      { title: 'Binäre Suche: 20 Schritte für eine Million', body: 'Die Suche in einer sortierten Liste mit 1 000 000 Elementen braucht mit binärer Suche höchstens 20 Vergleiche, weil jeder Schritt die Hälfte verwirft. Sie wächst mit log₂(n): doppelt so viele Daten kosten nur einen Schritt mehr.' },
+      { title: 'Der erste echte „Bug“', body: '1947 fand das Team des Harvard Mark II eine Motte in einem Relais und klebte sie in ihr Logbuch: „erster tatsächlicher Fall eines gefundenen Bugs“. Der Begriff war in der Technik schon vorher üblich, doch die Anekdote machte ihn berühmt.' },
+      { title: 'Parametrisierte Abfragen gegen SQL-Injection', body: 'Baue nie eine Abfrage, indem du Nutzertext einfügst: übergib ihn als Parameter. Die Datenbank trennt Code und Daten, sodass SQL-Injection auf diesem Weg nicht mehr möglich ist.' },
+      { title: 'CSS :has(), der Eltern-Selektor', body: 'Mit `:has()` formatierst du ein Element danach, was es enthält, etwa eine Karte mit Bild. Es funktioniert in allen modernen Browsern und erspart JavaScript nur zum Umschalten von Klassen.' },
+      { title: 'structuredClone: native tiefe Kopie', body: '`structuredClone(obj)` kopiert Objekte, Arrays, Daten, Maps und mehr tief, ganz ohne Bibliothek. Es ist besser als `JSON.parse(JSON.stringify(...))`, das Datumswerte verliert und bei Zirkelbezügen scheitert.' },
+      { title: 'Optional Chaining und Standardwerte', body: '`?.` bricht das Lesen ab, wenn etwas `null` oder `undefined` ist, statt einen Fehler zu werfen, und `??` liefert nur dann einen Standardwert (nicht bei `0` oder leerem Text).' },
+      { title: 'Warum pnpm so schnell installiert', body: 'pnpm speichert jede Version jedes Pakets nur einmal in einem globalen Speicher und legt Hardlinks in deinen Projekten an. Das installiert schneller, spart Speicherplatz und verhindert, dass ein Projekt nicht deklarierte Pakete nutzt.' },
+      { title: 'Idempotenz: Wiederholen ändert nichts', body: 'Eine Operation ist idempotent, wenn ein- oder zehnmaliges Ausführen denselben Zustand hinterlässt. In HTTP sind GET, PUT und DELETE idempotent, POST nicht. Das ist wichtig, um Anfragen ohne doppelte Daten zu wiederholen.' },
+      { title: 'Das Jahr-2038-Problem', body: 'Unix zählt Sekunden seit dem 1. Januar 1970 UTC. Mit einer vorzeichenbehafteten 32-Bit-Ganzzahl läuft der Zähler am 19. Januar 2038 um 03:14:07 UTC über. 64-Bit-Systeme haben das bereits gelöst.' },
+      { title: 'Selbsterklärende f-Strings', body: 'In Python 3.8+ gibt `f"{x=}"` Name und Wert des Ausdrucks aus: `x=42`. So debuggst du am schnellsten mit `print`, ohne den Namen zweimal zu tippen.' },
+      { title: 'Kleinere Docker-Images mit Multi-Stage', body: 'Baue in einer Stufe mit allen Werkzeugen und kopiere nur das Ergebnis in ein schlankes Endimage. Was du auslieferst, enthält keine Compiler und keinen Quellcode, ist leichter und bietet weniger Angriffsfläche.' },
+      { title: 'Mindestkontrast: die Regel 4,5 zu 1', body: 'Die WCAG-Richtlinien (Stufe AA) verlangen mindestens 4,5:1 Kontrast für normalen Text und 3:1 für großen Text. Hellgrauer Text auf Weiß erreicht das oft nicht, auch wenn er auf deinem Bildschirm „gut aussieht“.' },
+      { title: 'EXPLAIN, bevor du blind Indizes anlegst', body: '`EXPLAIN ANALYZE` zeigt, wie deine Datenbank eine Abfrage ausführt und wie lange jeder Schritt dauert. Sieh dir den Plan an, bevor du Indizes hinzufügst: Manchmal liegt das Problem woanders.' },
+      { title: 'Conways Gesetz', body: '1967 beobachtete Melvin Conway, dass Organisationen Systeme entwerfen, die ihre eigene Kommunikationsstruktur abbilden. Wenn drei Teams einen Compiler bauen, entsteht ein Compiler mit drei Durchläufen.' },
+      { title: 'TypeScript satisfies: prüfen, ohne den Typ zu verlieren', body: '`satisfies` (TypeScript 4.9) prüft, ob ein Wert zu einem Typ passt, behält aber den genaueren abgeleiteten Typ. So findest du Fehler, ohne den Typ zu etwas Allgemeinem aufzuweiten.' },
+      { title: 'Strg+R: den Befehlsverlauf durchsuchen', body: 'In bash und zsh öffnet `Strg+R` eine inkrementelle Suche im Verlauf: Tippe einen Teil des Befehls, und er erscheint. Mit erneutem `Strg+R` blätterst du durch frühere Treffer.' },
+      { title: 'Bilder mit loading="lazy"', body: '`loading="lazy"` lässt den Browser den Download eines Bildes (oder iframes) verzögern, bis es nahe am Bildschirm ist. Das verbessert das erste Laden ohne eine Zeile JavaScript.' },
+    ] as { title: string; body: string }[],
+  },
   notfound: {
     title: 'Hier ist nichts', text: 'Diese Adresse gibt es nicht. Der Drache schläft – wecken wir ihn lieber nicht.', back: 'Zur Startseite', hint: 'Zzz… nicht wecken',
     term: [{ c: 'cd ./pfad', o: 'bash: kein solcher Pfad' }, { c: 'dragon --status', o: 'schläft · Schlaf 100 %' }, { c: 'ping portfolio', o: 'Startseite erreichbar ✓' }] as { c: string; o: string }[],
   },
   sections: {
-    home: 'Start', experience: 'Erfahrung', skills: 'Skills', projects: 'Projekte', contact: 'Kontakt',
+    home: 'Start', daily: 'Täglich', experience: 'Erfahrung', skills: 'Skills', projects: 'Projekte', contact: 'Kontakt',
     placeholder: 'In Arbeit.',
   },
 }

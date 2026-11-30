@@ -7,6 +7,7 @@ import Home from './components/Home'
 import { useSmoothScroll } from './hooks/useSmoothScroll'
 import Skills from './components/Skills'
 import Projects from './components/Projects'
+import Daily from './components/Daily'
 import Contact from './components/Contact'
 import TerminalCursor from './components/TerminalCursor'
 import SideNav, { SECTIONS } from './components/SideNav'
@@ -41,6 +42,7 @@ export default function App() {
         {SECTIONS.map((id) => {
           switch (id) {
             case 'home': return <Home key={id} />
+            case 'daily': return <Daily key={id} />
             case 'experience': return <Experience key={id} />
             case 'skills': return <Skills key={id} />
             case 'projects': return <Projects key={id} />

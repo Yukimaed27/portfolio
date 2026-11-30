@@ -108,7 +108,7 @@ console.log('\n[Menú y controles]')
   ok('menu closed: links not focusable (inert)', await p.evaluate(()=>document.querySelector('#menu-panel').inert===true))
   await p.focus('.burger'); await p.keyboard.press('Enter'); await p.waitForTimeout(500)
   ok('Enter opens menu (aria-expanded)', await p.getAttribute('.burger','aria-expanded')==='true')
-  ok('5 section links', await p.locator('#menu-panel a').count()===5)
+  ok('6 section links', await p.locator('#menu-panel a').count()===6)
   await p.keyboard.press('Escape'); await p.waitForTimeout(300); ok('Esc closes menu', await p.getAttribute('.burger','aria-expanded')==='false')
   await p.click('.burger'); await p.waitForTimeout(500); await p.click('#menu-panel a[href="#skills"]'); await p.waitForTimeout(2200)
   ok('link navigates to Skills and closes menu', await p.getAttribute('.burger','aria-expanded')==='false' && await p.evaluate(()=>{const r=document.getElementById('skills').getBoundingClientRect();return r.top<400&&r.top>-400}))
@@ -155,6 +155,18 @@ console.log('\n[Móvil 390px]')
   await c.close() }
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(800)
   ok('no horizontal overflow desktop', await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1)); await c.close() }
+
+console.log('\n[Del día]')
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(900)
+  ok('del día: sección con tarjeta, título, texto y enlace https', await p.locator('#daily .daily__card h3').count()===1 && (await p.locator('#daily .daily__text').innerText()).length>40 && await p.locator('#daily .daily__foot a[href^="https://"]').count()===1)
+  const t0 = await p.locator('#daily h3').innerText()
+  await p.locator('#daily .daily__nav button').first().click(); await p.waitForTimeout(300)
+  ok('del día: "Ver otra" cambia la entrada y aparece "Volver a la de hoy"', (await p.locator('#daily h3').innerText())!==t0 && await p.locator('#daily .daily__nav button').count()===2)
+  await p.locator('#daily .daily__nav button').nth(1).click(); await p.waitForTimeout(200)
+  ok('del día: volver restaura la entrada de hoy', (await p.locator('#daily h3').innerText())===t0)
+  ok('del día: está en el menú (6 secciones)', await p.locator('#menu-panel a').count()===6)
+  ok('del día: es la misma entrada al recargar el mismo día', await (async()=>{ await p.reload(); await p.waitForTimeout(900); return (await p.locator('#daily h3').innerText())===t0 })())
+  await c.close() }
 
 console.log('\n[404]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL+'esta-ruta-no-existe?x=<img src=x onerror=alert(1)>'); await p.waitForTimeout(900)

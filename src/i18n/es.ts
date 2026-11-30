@@ -5,7 +5,7 @@ export type ExpOther = { company: string; role: string; period: string }
 
 const es = {
   meta: { title: 'Yukastael · Desarrollador Fullstack', description: 'Portfolio de Yukastael (Yohaldo Vega), desarrollador fullstack con experiencia en web, backend, videojuegos y móvil.' },
-  nav: { top: 'Ir al inicio', open: 'Abrir menú', close: 'Cerrar menú', label: 'Navegación principal', home: 'Inicio', experience: 'Experiencia', skills: 'Skills', projects: 'Proyectos', contact: 'Contacto' },
+  nav: { top: 'Ir al inicio', open: 'Abrir menú', close: 'Cerrar menú', label: 'Navegación principal', home: 'Inicio', daily: 'Del día', experience: 'Experiencia', skills: 'Skills', projects: 'Proyectos', contact: 'Contacto' },
   controls: {
     language: 'Idioma', animations: 'Animaciones', theme: 'Tema',
     animationsOn: 'Desactivar animaciones', animationsOff: 'Activar animaciones',
@@ -108,12 +108,36 @@ const es = {
     status: 'Abierto a nuevas oportunidades', lead: '¿Construimos algo juntos?', text: 'Estoy abierto a nuevas oportunidades y colaboraciones. Escríbeme o encuéntrame en LinkedIn, GitHub y Discord.', email: 'Escribirme', footer: 'Hecho con React, TypeScript y mucho café.',
     discordAria: 'Copiar mi usuario de Discord: {{nick}}', discordCopied: '¡Usuario copiado!',
   },
+  daily: {
+    lead: 'Una idea corta de programación que cambia cada día. Léela en un minuto.', today: 'Hoy', other: 'Ver otra', back: 'Volver a la de hoy', more: 'Leer más', cmd: 'daily --hoy', nth: '{{n}} de {{total}}', copy: 'Copiar', copied: 'Copiado',
+    cats: { tip: 'Truco', concept: 'Concepto', history: 'Historia', security: 'Seguridad', web: 'Web', tool: 'Herramienta' },
+    items: [
+      { title: 'Deshacer sin miedo con git restore', body: '`git restore archivo` descarta los cambios sin confirmar de ese archivo, y `--staged` lo saca del área de preparación sin tocar tu trabajo. Reemplaza a los usos confusos de `checkout` y `reset`.' },
+      { title: 'Búsqueda binaria: 20 pasos para un millón', body: 'Buscar en una lista ordenada de 1 000 000 de elementos con búsqueda binaria necesita como máximo 20 comparaciones, porque cada paso descarta la mitad. Crece con log₂(n): duplicar los datos solo suma un paso.' },
+      { title: 'El primer «bug» real', body: 'En 1947, el equipo del Harvard Mark II encontró una polilla atascada en un relé y la pegó en su bitácora: «primer caso real de un bug encontrado». El término ya se usaba en ingeniería desde antes, pero la anécdota lo hizo famoso.' },
+      { title: 'Consultas parametrizadas contra la inyección SQL', body: 'Nunca armes una consulta pegando texto del usuario: úsalo como parámetro. El motor separa el código de los datos y la inyección SQL deja de ser posible por esa vía.' },
+      { title: 'CSS :has(), el selector padre', body: '`:has()` permite estilizar un elemento según lo que contiene, por ejemplo una tarjeta que lleva una imagen. Ya funciona en todos los navegadores modernos y evita escribir JavaScript solo para añadir clases.' },
+      { title: 'structuredClone: copia profunda nativa', body: '`structuredClone(obj)` hace una copia profunda de objetos, arreglos, fechas, mapas y más, sin librerías. Es mejor que `JSON.parse(JSON.stringify(...))`, que pierde fechas y falla con referencias circulares.' },
+      { title: 'Encadenamiento opcional y valor por defecto', body: '`?.` corta la lectura si algo es `null` o `undefined` en lugar de lanzar un error, y `??` da un valor por defecto solo en esos casos (no con `0` ni con texto vacío).' },
+      { title: 'Por qué pnpm instala tan rápido', body: 'pnpm guarda cada versión de cada paquete una sola vez en un almacén global y crea enlaces duros en tus proyectos. Instala más rápido, ahorra disco y evita que un proyecto use paquetes que no declaró.' },
+      { title: 'Idempotencia: repetir no cambia el resultado', body: 'Una operación es idempotente si ejecutarla una o diez veces deja el mismo estado. En HTTP, GET, PUT y DELETE lo son; POST no. Es clave para reintentar peticiones sin duplicar datos.' },
+      { title: 'El problema del año 2038', body: 'Unix cuenta segundos desde el 1 de enero de 1970 UTC. Con un entero de 32 bits con signo el contador se desborda el 19 de enero de 2038 a las 03:14:07 UTC. Los sistemas de 64 bits ya lo resolvieron.' },
+      { title: 'f-strings que se explican solas', body: 'En Python 3.8+, `f"{x=}"` imprime el nombre y el valor de la expresión: `x=42`. Es la forma más rápida de depurar con un `print` sin escribir el nombre dos veces.' },
+      { title: 'Imágenes Docker más pequeñas con multi-stage', body: 'Compila en una etapa con todas las herramientas y copia solo el resultado a una imagen final ligera. La imagen que despliegas no lleva compiladores ni código fuente, así que pesa menos y expone menos.' },
+      { title: 'Contraste mínimo: la regla 4,5 a 1', body: 'Las pautas de accesibilidad WCAG (nivel AA) piden un contraste de al menos 4,5:1 para texto normal y 3:1 para texto grande. Un texto gris claro sobre blanco suele no llegar, aunque «se vea bien» en tu pantalla.' },
+      { title: 'EXPLAIN antes de crear índices a ciegas', body: '`EXPLAIN ANALYZE` muestra cómo ejecuta tu base de datos una consulta y cuánto tarda cada paso. Mira el plan antes de añadir índices: a veces el problema es otro.' },
+      { title: 'La ley de Conway', body: 'En 1967, Melvin Conway observó que las organizaciones diseñan sistemas que copian su propia estructura de comunicación. Si tres equipos construyen un compilador, saldrá un compilador de tres pasos.' },
+      { title: 'TypeScript satisfies: validar sin perder el tipo', body: '`satisfies` (TypeScript 4.9) comprueba que un valor cumple un tipo pero conserva el tipo más específico que se infiere. Así detectas errores sin ensanchar el tipo a algo genérico.' },
+      { title: 'Ctrl+R: busca en tu historial de comandos', body: 'En bash y zsh, `Ctrl+R` abre una búsqueda incremental en el historial: escribe parte del comando y aparece. Pulsa otra vez `Ctrl+R` para ver coincidencias anteriores.' },
+      { title: 'Imágenes con loading="lazy"', body: '`loading="lazy"` hace que el navegador retrase la descarga de una imagen (o iframe) hasta que está cerca de la pantalla. Mejora la carga inicial sin una sola línea de JavaScript.' },
+    ] as { title: string; body: string }[],
+  },
   notfound: {
     title: 'Aquí no hay nada', text: 'Esta ruta no existe. El dragón duerme: mejor no lo despertemos.', back: 'Volver al inicio', hint: 'Zzz… no lo despiertes',
     term: [{ c: 'cd ./ruta', o: 'bash: no such route' }, { c: 'dragon --status', o: 'dormido · sueño 100%' }, { c: 'ping portfolio', o: 'inicio disponible ✓' }] as { c: string; o: string }[],
   },
   sections: {
-    home: 'Inicio', experience: 'Experiencia', skills: 'Skills', projects: 'Proyectos', contact: 'Contacto',
+    home: 'Inicio', daily: 'Del día', experience: 'Experiencia', skills: 'Skills', projects: 'Proyectos', contact: 'Contacto',
     placeholder: 'En construcción.',
   },
 }

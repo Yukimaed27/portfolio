@@ -56,3 +56,12 @@ Blog/notas, formulario de contacto con backend, analytics. Cualquier servicio ex
 ## 10. Tecnologías con documentación y logos a color
 - `src/data/docs.ts`: nombre → URL de documentación oficial (https). Se usa en Skills y en las etiquetas de Proyectos (`TechTag`); al añadir una tecnología nueva, agregarla también aquí y en `src/data/icons.ts` (logo + color de marca).
 - Los colores muy oscuros (modo noche) o muy claros (modo día) cambian al color del texto para que se lean (`toneOf` en `icons.ts`).
+
+## 11. Sección "Del día" (`src/data/daily.ts` + `daily.*` en i18n)
+- Una entrada corta de programación que cambia cada día (calendario local del visitante): 18 entradas en un orden fijo pseudoaleatorio, sin repetir hasta agotarlas, igual para todos ese día. Botón "Ver otra" para recorrer más y "Volver a la de hoy".
+- ⚠️ **Los 18 textos los escribí yo** (es/en/de) con datos que conozco de memoria (Git, búsqueda binaria, bug de Harvard 1947, año 2038, ley de Conway, WCAG 4,5:1, etc.): conviene que Yohaldo los revise o los cambie por los suyos.
+- Añadir una: agregar al final de `DAILY` (id, categoría, código opcional, enlace https) y su `{title, body}` en es/en/de, en el mismo orden. Cuerpo con `código` entre acentos graves. Con más entradas el ciclo se alarga (con 18, se repite cada 18 días).
+- Es estático y sin servidor: no consulta noticias en vivo. Si Yohaldo quiere "actualidad" real (novedades de lenguajes), haría falta una API externa (hay que ampliar el CSP) o actualizar la lista a mano.
+## 12. Favicon
+- `Imagenes/Tematica/favicon.png` (Y con dragón) → `public/favicon.ico`, `favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png`. Sustituyó a la "Y" provisional.
+- **Pendiente (propuesta, sin implementar):** alimentar "Del día" con noticias automáticas. Opción recomendada: una GitHub Action diaria que baje DEV.to / Hacker News / releases de GitHub, sanee los datos y guarde un JSON en el repo (la página sigue estática y el CSP no cambia; las 18 entradas actuales quedan de respaldo). Requiere hosting conectado al repo. Las fuentes publican en inglés (mostrar etiqueta "EN"), solo título + resumen corto + enlace con atribución, texto plano y URLs https.

@@ -1,7 +1,7 @@
 import type { ExpOther, ExpStep, Resources } from './es'
 const en: Resources = {
   meta: { title: 'Yukastael · Fullstack Developer', description: 'Portfolio of Yukastael (Yohaldo Vega), a fullstack developer with experience in web, backend, video games and mobile.' },
-  nav: { top: 'Back to top', open: 'Open menu', close: 'Close menu', label: 'Main navigation', home: 'Home', experience: 'Experience', skills: 'Skills', projects: 'Projects', contact: 'Contact' },
+  nav: { top: 'Back to top', open: 'Open menu', close: 'Close menu', label: 'Main navigation', home: 'Home', daily: 'Daily', experience: 'Experience', skills: 'Skills', projects: 'Projects', contact: 'Contact' },
   controls: {
     language: 'Language', animations: 'Animations', theme: 'Theme',
     animationsOn: 'Turn animations off', animationsOff: 'Turn animations on',
@@ -104,12 +104,36 @@ const en: Resources = {
     status: 'Open to new opportunities', lead: 'Shall we build something together?', text: 'I\'m open to new opportunities and collaborations. Write to me or find me on LinkedIn, GitHub and Discord.', email: 'Write to me', footer: 'Built with React, TypeScript and a lot of coffee.',
     discordAria: 'Copy my Discord username: {{nick}}', discordCopied: 'Username copied!',
   },
+  daily: {
+    lead: 'A short programming idea that changes every day. A one-minute read.', today: 'Today', other: 'Show another', back: 'Back to today\'s', more: 'Read more', cmd: 'daily --today', nth: '{{n}} of {{total}}', copy: 'Copy', copied: 'Copied',
+    cats: { tip: 'Tip', concept: 'Concept', history: 'History', security: 'Security', web: 'Web', tool: 'Tool' },
+    items: [
+      { title: 'Undo without fear using git restore', body: '`git restore file` discards the uncommitted changes in that file, and `--staged` unstages it without touching your work. It replaces the confusing uses of `checkout` and `reset`.' },
+      { title: 'Binary search: 20 steps for a million', body: 'Searching a sorted list of 1,000,000 items with binary search takes at most 20 comparisons, because each step discards half. It grows with log₂(n): doubling the data adds just one step.' },
+      { title: 'The first real “bug”', body: 'In 1947 the Harvard Mark II team found a moth stuck in a relay and taped it into their logbook: “first actual case of bug being found”. The term was already used in engineering before, but the anecdote made it famous.' },
+      { title: 'Parameterized queries against SQL injection', body: 'Never build a query by pasting user text into it: pass it as a parameter. The engine keeps code and data apart, so SQL injection is no longer possible this way.' },
+      { title: 'CSS :has(), the parent selector', body: '`:has()` lets you style an element based on what it contains, such as a card that holds an image. It works in all modern browsers and saves you JavaScript just to toggle classes.' },
+      { title: 'structuredClone: native deep copy', body: '`structuredClone(obj)` deep-copies objects, arrays, dates, maps and more, with no libraries. It beats `JSON.parse(JSON.stringify(...))`, which loses dates and fails on circular references.' },
+      { title: 'Optional chaining and default values', body: '`?.` stops reading when something is `null` or `undefined` instead of throwing, and `??` gives a default only in those cases (not for `0` or an empty string).' },
+      { title: 'Why pnpm installs so fast', body: 'pnpm stores each version of each package once in a global store and creates hard links in your projects. It installs faster, saves disk and stops a project from using packages it never declared.' },
+      { title: 'Idempotency: repeating changes nothing', body: 'An operation is idempotent if running it once or ten times leaves the same state. In HTTP, GET, PUT and DELETE are; POST is not. It is key to retrying requests without duplicating data.' },
+      { title: 'The Year 2038 problem', body: 'Unix counts seconds since 1 January 1970 UTC. With a signed 32-bit integer the counter overflows on 19 January 2038 at 03:14:07 UTC. 64-bit systems already solved it.' },
+      { title: 'Self-explaining f-strings', body: 'In Python 3.8+, `f"{x=}"` prints the expression\'s name and value: `x=42`. It is the fastest way to debug with a `print` without typing the name twice.' },
+      { title: 'Smaller Docker images with multi-stage builds', body: 'Build in one stage with all the tools and copy only the result into a slim final image. What you deploy has no compilers or source code, so it is lighter and exposes less.' },
+      { title: 'Minimum contrast: the 4.5 to 1 rule', body: 'The WCAG accessibility guidelines (level AA) ask for a contrast of at least 4.5:1 for normal text and 3:1 for large text. Light gray text on white often falls short, even if it “looks fine” on your screen.' },
+      { title: 'EXPLAIN before adding indexes blindly', body: '`EXPLAIN ANALYZE` shows how your database runs a query and how long each step takes. Read the plan before adding indexes: sometimes the problem is elsewhere.' },
+      { title: 'Conway\'s law', body: 'In 1967 Melvin Conway observed that organizations design systems that copy their own communication structure. If three teams build a compiler, you get a three-pass compiler.' },
+      { title: 'TypeScript satisfies: validate without losing the type', body: '`satisfies` (TypeScript 4.9) checks that a value fits a type but keeps the more specific type that is inferred. You catch mistakes without widening the type to something generic.' },
+      { title: 'Ctrl+R: search your command history', body: 'In bash and zsh, `Ctrl+R` opens an incremental history search: type part of the command and it shows up. Press `Ctrl+R` again to cycle through earlier matches.' },
+      { title: 'Images with loading="lazy"', body: '`loading="lazy"` makes the browser delay downloading an image (or iframe) until it is near the screen. It improves the first load without a single line of JavaScript.' },
+    ] as { title: string; body: string }[],
+  },
   notfound: {
     title: 'Nothing here', text: 'This route doesn\'t exist. The dragon is asleep: let\'s not wake it up.', back: 'Back to home', hint: 'Zzz… don\'t wake it',
     term: [{ c: 'cd ./route', o: 'bash: no such route' }, { c: 'dragon --status', o: 'asleep · sleep 100%' }, { c: 'ping portfolio', o: 'home available ✓' }] as { c: string; o: string }[],
   },
   sections: {
-    home: 'Home', experience: 'Experience', skills: 'Skills', projects: 'Projects', contact: 'Contact',
+    home: 'Home', daily: 'Daily', experience: 'Experience', skills: 'Skills', projects: 'Projects', contact: 'Contact',
     placeholder: 'Under construction.',
   },
 }
