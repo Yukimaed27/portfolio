@@ -86,11 +86,16 @@ const de: Resources = {
     reposLoading: 'Repositories werden geladen…', reposError: 'Die Repositories konnten nicht geladen werden.', reposEmpty: 'Noch keine öffentlichen Repositories.', noDescription: 'Keine Beschreibung.', otherLang: 'Andere',
   },
   projects: {
-    lead: 'Eine Auswahl meiner Arbeiten. Jede Karte zeigt das Problem, meine Rolle und die eingesetzte Technologie.', example: 'Beispiel', code: 'Code', demo: 'Demo',
+    lead: 'Jede Karte öffnet ein Unterfenster: Ist das Projekt veröffentlicht, läuft es direkt darin; andernfalls zeigt es seinen Status.', code: 'Code', demo: 'Demo',
+    live: 'Live', soon: 'Demnächst', run: 'Im Unterfenster öffnen', details: 'Status ansehen',
+    window: {
+      offline: 'nicht veröffentlicht', device: 'Ansichtsgröße ändern', mobile: 'Mobil', desktop: 'Desktop', newTab: 'In neuem Tab öffnen',
+      loading: 'Lädt…', slow: 'Das dauert länger als üblich. Öffne es besser in einem neuen Tab (↗).', pending: 'Veröffentlichung ausstehend', soonHint: 'Es läuft hier, sobald es online ist.',
+    },
     items: [
-      { title: 'Prozessautomatisierung mit KI', desc: 'Automatisierte Lösung mit Python und der ChatGPT-API (REST), die das Informationsmanagement um 35 % verbesserte – mit Integrationsprüfung, Versionskontrolle mit Git und kontinuierlichen Tests.', role: 'Process Engineer Trainee · Procetradi' },
-      { title: 'C#-Videospiel (Beispiel)', desc: 'Spielprototyp mit grundlegenden Mechaniken, Zustandsverwaltung und einer einfachen komponentenbasierten Architektur. Beispieltext: wird durch das echte Projekt ersetzt.', role: 'Spieleentwicklung' },
-      { title: 'REST-API mit Spring Boot (Beispiel)', desc: 'API zur Verwaltung von Ressourcen mit Authentifizierung, Validierung und relationaler Datenbank, mit Docker bereitgestellt. Beispieltext: wird durch das echte Projekt ersetzt.', role: 'Backend' },
+      { title: 'Yurstore', desc: 'Onlineshop für Parfüm und Produkte zur Selbstverteidigung.', role: 'Fullstack · Onlineshop' },
+      { title: 'Vokal', desc: 'App, um Deutsch von Grund auf zu lernen, mit einer eigenen, natürlicheren Methode – damit man sich mit der Sprache und der App vertraut macht.', role: 'Sprachlern-App' },
+      { title: 'Yukastael-Portfolio', desc: 'Genau diese Website: React und TypeScript, drei Sprachen, Nacht- und Tagmodus, abschaltbare Animationen und ein sorgfältiger Fokus auf Sicherheit und Performance.', role: 'Design und Entwicklung' },
     ],
   },
   contact: {

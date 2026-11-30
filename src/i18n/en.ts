@@ -86,11 +86,16 @@ const en: Resources = {
     reposLoading: 'Loading repositories…', reposError: 'Could not load the repositories.', reposEmpty: 'No public repositories yet.', noDescription: 'No description.', otherLang: 'Other',
   },
   projects: {
-    lead: 'A selection of work. Each card shows the problem, the role and the technology used.', example: 'Example', code: 'Code', demo: 'Demo',
+    lead: 'Each card opens a sub-window: if the project is deployed it runs right there; otherwise it shows its status.', code: 'Code', demo: 'Demo',
+    live: 'Live', soon: 'Coming soon', run: 'Open in sub-window', details: 'View status',
+    window: {
+      offline: 'not deployed', device: 'Change view size', mobile: 'Mobile', desktop: 'Desktop', newTab: 'Open in a new tab',
+      loading: 'Loading…', slow: 'This is taking longer than usual. Try opening it in a new tab (↗).', pending: 'Pending deployment', soonHint: 'It will run here once it is online.',
+    },
     items: [
-      { title: 'Process automation with AI', desc: 'Automated solution built with Python and the ChatGPT API (REST) that improved information management by 35%, with integration validation, Git version control and continuous testing.', role: 'Process Engineer Trainee · Procetradi' },
-      { title: 'C# video game (example)', desc: 'Game prototype with basic mechanics, state management and a simple component-based architecture. Sample description: it will be replaced with the real project.', role: 'Game development' },
-      { title: 'REST API with Spring Boot (example)', desc: 'API to manage resources with authentication, validation and a relational database, deployed with Docker. Sample description: it will be replaced with the real project.', role: 'Backend' },
+      { title: 'Yurstore', desc: 'Online store for perfumes and personal defense products.', role: 'Fullstack · Online store' },
+      { title: 'Vokal', desc: 'App to learn German from scratch, with its own, more natural method; meant to get you familiar with the language and with the app itself.', role: 'Language-learning app' },
+      { title: 'Yukastael Portfolio', desc: 'This very site: React and TypeScript, three languages, night and day mode, animations you can switch off, and a careful focus on security and performance.', role: 'Design and development' },
     ],
   },
   contact: {

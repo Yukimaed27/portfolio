@@ -90,11 +90,16 @@ const es = {
     reposLoading: 'Cargando repositorios…', reposError: 'No se pudieron cargar los repositorios.', reposEmpty: 'Aún no hay repositorios públicos.', noDescription: 'Sin descripción.', otherLang: 'Otros',
   },
   projects: {
-    lead: 'Una selección de trabajos. Cada tarjeta muestra el problema, el rol y la tecnología usada.', example: 'Ejemplo', code: 'Código', demo: 'Demo',
+    lead: 'Cada tarjeta abre una subventana: si el proyecto está desplegado se ejecuta ahí mismo; si no, muestra su estado.', code: 'Código', demo: 'Demo',
+    live: 'En vivo', soon: 'Próximamente', run: 'Abrir en subventana', details: 'Ver estado',
+    window: {
+      offline: 'sin desplegar', device: 'Cambiar tamaño de la vista', mobile: 'Móvil', desktop: 'Escritorio', newTab: 'Abrir en pestaña nueva',
+      loading: 'Cargando…', slow: 'Tarda más de lo normal. Prueba abrirlo en una pestaña nueva (↗).', pending: 'Pendiente de despliegue', soonHint: 'Se ejecutará aquí cuando esté en línea.',
+    },
     items: [
-      { title: 'Automatización de procesos con IA', desc: 'Solución automatizada con Python y la API de ChatGPT (REST) que mejoró la administración de la información en un 35 %, con validación de la integración, control de versiones con Git y pruebas continuas.', role: 'Process Engineer Trainee · Procetradi' },
-      { title: 'Videojuego en C# (ejemplo)', desc: 'Prototipo de videojuego con mecánicas básicas, gestión de estados y una arquitectura simple por componentes. Descripción de ejemplo: se reemplazará con el proyecto real.', role: 'Desarrollo de videojuegos' },
-      { title: 'API REST con Spring Boot (ejemplo)', desc: 'API para gestionar recursos con autenticación, validaciones y base de datos relacional, desplegada con Docker. Descripción de ejemplo: se reemplazará con el proyecto real.', role: 'Backend' },
+      { title: 'Yurstore', desc: 'Tienda en línea de perfumería y defensa personal.', role: 'Fullstack · Tienda en línea' },
+      { title: 'Vokal', desc: 'Aplicación para aprender alemán desde cero, con un método propio y más natural; pensada para familiarizarse con el idioma y con la propia app.', role: 'App de aprendizaje de idiomas' },
+      { title: 'Portfolio Yukastael', desc: 'Este mismo sitio: React y TypeScript, tres idiomas, modo noche y día, animaciones que se pueden apagar y un enfoque cuidado en seguridad y rendimiento.', role: 'Diseño y desarrollo' },
     ],
   },
   contact: {

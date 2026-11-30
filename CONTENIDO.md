@@ -2,14 +2,16 @@
 
 El esqueleto del portfolio está completo. Esta lista delimita **todo lo que falta por rellenar o confirmar**. Lo marcado ⚠️ lo escribió Claude como ejemplo/relleno y se reemplaza con datos de Yohaldo. Los textos van siempre en los **tres idiomas** (`src/i18n/{es,en,de}.ts`).
 
-## 1. Proyectos (`src/data/projects.ts` + `projects.items` en i18n)
-| # | Estado | Qué hay | Qué hace falta |
+## 1. Proyectos (`src/data/projects.ts` + `projects.*` en i18n)
+Cada tarjeta abre una **subventana** (`ProjectWindow.tsx`): si el proyecto tiene `embed` (URL https desplegada) la página se ejecuta dentro (iframe con `sandbox`, barra con host, botón de pestaña nueva y vista móvil/escritorio); si no, muestra el estado "pendiente de despliegue".
+| # | Proyecto | Estado | Falta |
 |---|---|---|---|
-| 01 | Real (basado en el CV) | Automatización de procesos con IA (Procetradi) | Confirmar texto; añadir captura/diagrama si se puede (empresa) |
-| 02 | ⚠️ Ejemplo | "Videojuego en C#" | Nombre, descripción (es/en/de), tecnologías, repo/demo (https), captura `public/projects/<id>.webp` (16:10) |
-| 03 | ⚠️ Ejemplo | "API REST con Spring Boot" (repo apunta al perfil de GitHub) | Igual que arriba |
-- Añadir un proyecto = una entrada en `PROJECTS` + un objeto en `projects.items` (mismo orden) en es/en/de. Quitar `example: true` al poner datos reales.
-- Sin imagen, la tarjeta dibuja una portada generada (iniciales + trazos). Con imagen: `image: true` y `public/projects/<id>.webp`.
+| 01 | **Yurstore** (tienda de perfumería y defensa personal) | En vivo en `yurstore.vercel.app` (se ejecuta en la subventana) | Tecnologías reales (hoy: Next.js, React, Vercel → confirmar), repo si es público, captura de portada. Nota: su página lanza un aviso de hidratación de React (#418) |
+| 02 | **Vokal** (app para aprender alemán desde cero) | Sin desplegar → ventana de estado | ⚠️ descripción redactada por Claude (revisar "familiarizarse con los controles"), tecnologías, repo, URL cuando se despliegue |
+| 03 | **Portfolio Yukastael** (este sitio) | Sin desplegar → ventana de estado | URL cuando se despliegue |
+- **Poner un proyecto en vivo**: en `PROJECTS`, añadir `embed: 'https://…'` **y** añadir ese origen a `frame-src` del CSP en `vercel.json` y `public/_headers` (hoy solo `https://yurstore.vercel.app`). Comprobar antes que el sitio permita ser incrustado (sin `X-Frame-Options: DENY` ni `frame-ancestors` restrictivo).
+- Añadir un proyecto = una entrada en `PROJECTS` + un objeto en `projects.items` (mismo orden) en es/en/de.
+- Portada: sin imagen se dibuja una generada; con imagen `image: true` y `public/projects/<id>.webp` (16:10) — originales en `Imagenes/Proyectos/`.
 
 ## 2. Contacto (`contact.*` en i18n, `src/components/Contact.tsx`)
 - ⚠️ `contact.lead` "¿Construimos algo juntos?", `contact.text` y `contact.footer` ("Hecho con React, TypeScript y mucho café.") son míos: confirmar o reescribir.

@@ -1,17 +1,19 @@
 /**
- * Proyectos mostrados en la sección "Proyectos".
+ * Proyectos de la sección "Proyectos".
  * Los textos (título, descripción, rol) viven en i18n: `projects.items[i]` en el MISMO orden que este arreglo.
- * Para añadir uno: agregar aquí la entrada y su texto en es/en/de.
+ * Cada tarjeta abre una subventana:
+ *  - con `embed` (URL https desplegada) → ejecuta la página web dentro de la ventana (iframe con sandbox);
+ *  - sin `embed` → muestra el estado "próximamente" hasta que el proyecto esté en línea.
+ * IMPORTANTE: cada origen de `embed` debe estar en `frame-src` del CSP (`vercel.json` y `public/_headers`).
  * - `repo` / `demo`: solo URLs https (se validan); omitir si no hay.
  * - `image`: true si existe `public/projects/<id>.webp` (16:10 recomendado); si no, se dibuja una portada generada.
- * - `example`: true marca la tarjeta como ejemplo (quitar al poner datos reales).
  */
-export type Project = { id: string; tech: string[]; repo?: string; demo?: string; image?: boolean; example?: boolean }
+export type Project = { id: string; tech: string[]; embed?: string; repo?: string; demo?: string; image?: boolean }
 
 export const PROJECTS: Project[] = [
-  { id: 'automatizacion-ia', tech: ['Python', 'REST API', 'Git'] },
-  { id: 'juego-csharp', tech: ['C#', 'Unity'], example: true },
-  { id: 'api-spring', tech: ['Java', 'Spring Boot', 'PostgreSQL', 'Docker'], repo: 'https://github.com/Yukimaed27', example: true },
+  { id: 'yurstore', tech: ['Next.js', 'React', 'Vercel'], embed: 'https://yurstore.vercel.app', demo: 'https://yurstore.vercel.app' },
+  { id: 'vokal', tech: [] },
+  { id: 'portfolio', tech: ['React', 'TypeScript', 'Vite', 'Three.js'], repo: 'https://github.com/Yukimaed27/portfolio' },
 ]
 
 /** Solo se aceptan enlaces https. */

@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { PROJECTS, safeUrl, type Project } from '../data/projects'
 import { useCardFx } from '../hooks/useCardFx'
+import ProjectWindow from './ProjectWindow'
 import RevealTitle from './RevealTitle'
 
 type Text = { title: string; desc: string; role: string }
@@ -30,6 +31,7 @@ export default function Projects() {
   const { t } = useTranslation()
   const items = t('projects.items', { returnObjects: true }) as unknown as Text[]
   const grid = useRef<HTMLUListElement>(null)
+  const [open, setOpen] = useState<number | null>(null)
   useCardFx(grid, '.project', 'warp')
 
   return (
@@ -51,10 +53,11 @@ export default function Projects() {
             <li key={p.id} className="project">
               <Cover p={p} title={tx.title} />
               <div className="project__body">
-                <p className="project__meta">{String(i + 1).padStart(2, '0')} · {tx.role}{p.example && <em>{t('projects.example')}</em>}</p>
+                <p className="project__meta">{String(i + 1).padStart(2, '0')} · {tx.role}<em data-live={p.embed ? '1' : '0'}>{p.embed ? t('projects.live') : t('projects.soon')}</em></p>
                 <h3>{tx.title}</h3>
                 <p className="project__desc">{tx.desc}</p>
-                <ul className="project__tech">{p.tech.map((x) => <li key={x}>{x}</li>)}</ul>
+                {p.tech.length > 0 && <ul className="project__tech">{p.tech.map((x) => <li key={x}>{x}</li>)}</ul>}
+                <button type="button" className="project__open" onClick={() => setOpen(i)}>{p.embed ? t('projects.run') : t('projects.details')}<span aria-hidden="true"> →</span></button>
                 {(repo || demo) && (
                   <p className="project__links">
                     {repo && <a href={repo} target="_blank" rel="noopener noreferrer">{t('projects.code')}</a>}
@@ -66,6 +69,7 @@ export default function Projects() {
           )
         })}
       </ul>
+      <ProjectWindow project={open === null ? null : PROJECTS[open]} text={open === null ? undefined : items[open]} onClose={() => setOpen(null)} />
     </section>
   )
 }
