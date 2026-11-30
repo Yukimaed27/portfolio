@@ -142,3 +142,12 @@ Sigue: (1) Contacto, (2) Proyectos (pedir a Yohaldo cuáles + capturas), (3) fas
 
 ## Esqueleto completo (2026-11-29)
 Secciones: Inicio, Experiencia, Skills, **Proyectos** (`Projects.tsx`, datos en `src/data/projects.ts`), **Contacto** (`Contact.tsx`, con pie de página). Bandera de español = **Perú** (`FlagES` en `icons.tsx`). `PINNED_REPOS` en `config.ts` para elegir repos. Despliegue: `vercel.json`/`netlify.toml`, `.env` (`VITE_SITE_URL`), `public/robots.txt`. **Lee `CONTENIDO.md`: lista exacta de lo que es ejemplo (⚠️) y lo que Yohaldo debe aportar.**
+
+## Cómo retomar (cierre del 2026-11-29)
+Estado: todo comiteado y subido (`main` = `origin/main`), árbol limpio, e2e 106/106 y seguridad 52/52, ningún proceso en segundo plano (dev/preview detenidos).
+1. `cd` al proyecto y `pnpm install` (solo si cambian dependencias; pnpm aplica la política de antigüedad de 7 días).
+2. `pnpm dev` → http://localhost:5173 (usa `?banner` para ver el banner y la terminal emergente; el banner sale una vez por semana y la terminal una vez por pestaña).
+3. Para probar: `pnpm build && pnpm preview --port 4173` y luego `node tests/e2e.mjs` / `node tests/security.mjs` (necesitan `playwright-core` y un Chromium: `CHROMIUM_PATH=...`; enlazar `playwright-core` en `node_modules` temporalmente y quitarlo después). Los tests con esperas por tiempo pueden fallar en máquinas lentas con WebGL por software.
+4. Al terminar, parar servidores con `fuser -k 5173/tcp 4173/tcp` (no usar `pkill -f` con patrones que aparezcan en el propio comando).
+5. **Siguiente trabajo:** rellenar contenido real con Yohaldo siguiendo `CONTENIDO.md` (proyectos con capturas, textos ⚠️ de Contacto/certificados/Procetradi, repos de `PINNED_REPOS`, revisión del alemán) → elegir hosting/dominio y desplegar (`VITE_CONTACT_EMAIL_B64`, `VITE_SITE_URL`) → Lighthouse/LCP y revisión final del "look de IA".
+6. Pendiente de verificar visualmente: Proyectos/Contacto en móvil y en modo día (solo hay comprobaciones automáticas), rendimiento real con GPU de banner/halos/ondas.
