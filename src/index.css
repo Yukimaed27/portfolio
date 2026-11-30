@@ -812,7 +812,7 @@ html[data-native] .tcursor { opacity: 0 !important; }
 .exp__cv .btn { padding: 9px 18px; }
 
 /* ===== Del día ===== */
-.daily { min-height: auto; padding-top: clamp(40px, 8vh, 80px); padding-bottom: clamp(40px, 8vh, 80px); }
+.daily { padding-block: clamp(32px, 6svh, 64px); }
 .daily__lead { max-width: 60ch; margin-top: 0.8rem !important; }
 .daily__card { margin-top: clamp(1.4rem, 3vh, 2.2rem); max-width: 860px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: color-mix(in srgb, var(--surface) 72%, transparent); animation: daily-in 600ms var(--ease-out) both; }
 @keyframes daily-in { from { opacity: 0; transform: translateY(10px); } }
@@ -837,3 +837,16 @@ html[data-native] .tcursor { opacity: 0 !important; }
 .daily__nav button { font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-soft); transition: color 200ms var(--ease-out); }
 @media (hover: hover) and (pointer: fine) { .daily__nav button:hover, .daily__code button:hover { color: var(--accent); } }
 .daily__nav button:focus-visible, .daily__code button:focus-visible, .daily__code pre:focus-visible { outline: 1px solid var(--accent); outline-offset: 2px; }
+
+/* Encuadre: Del día y Proyectos miden al menos una pantalla y centran su contenido, con el mismo aire arriba y abajo al llegar desde el menú */
+.daily, .projects { min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: clamp(32px, 6svh, 64px); }
+.projects__grid { margin-top: clamp(1rem, 3svh, 2rem); }
+.projects__lead { margin-top: 0.6rem !important; }
+.project__cover { aspect-ratio: 2.2 / 1; }
+.daily__card { margin-top: clamp(1rem, 3svh, 1.8rem); }
+/* Inicio: el nombre respira más respecto a la terminal */
+.home__row { margin-top: clamp(1.8rem, 6.5svh, 3.6rem); }
+
+.daily__cat { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.daily__tag { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.06em; color: var(--text-soft); }
+.daily__meta { font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-soft) !important; }

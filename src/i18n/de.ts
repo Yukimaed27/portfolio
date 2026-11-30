@@ -106,7 +106,8 @@ const de: Resources = {
   },
   daily: {
     lead: 'Eine kurze Programmieridee, die sich jeden Tag ändert. In einer Minute gelesen.', today: 'Heute', other: 'Weitere zeigen', back: 'Zurück zu heute', more: 'Mehr lesen', cmd: 'daily --heute', nth: '{{n}} von {{total}}', copy: 'Kopieren', copied: 'Kopiert',
-    cats: { tip: 'Tipp', concept: 'Konzept', history: 'Geschichte', security: 'Sicherheit', web: 'Web', tool: 'Werkzeug' },
+    auto: 'Automatische Meldung', readOn: 'Lesen auf {{source}}',
+    cats: { news: 'Neuigkeit', tip: 'Tipp', concept: 'Konzept', history: 'Geschichte', security: 'Sicherheit', web: 'Web', tool: 'Werkzeug' },
     items: [
       { title: 'Ohne Angst rückgängig machen mit git restore', body: '`git restore datei` verwirft die nicht committeten Änderungen dieser Datei, und `--staged` nimmt sie aus dem Staging-Bereich, ohne deine Arbeit anzutasten. Es ersetzt die verwirrenden Einsatzfälle von `checkout` und `reset`.' },
       { title: 'Binäre Suche: 20 Schritte für eine Million', body: 'Die Suche in einer sortierten Liste mit 1 000 000 Elementen braucht mit binärer Suche höchstens 20 Vergleiche, weil jeder Schritt die Hälfte verwirft. Sie wächst mit log₂(n): doppelt so viele Daten kosten nur einen Schritt mehr.' },

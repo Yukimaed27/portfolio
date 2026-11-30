@@ -110,7 +110,8 @@ const es = {
   },
   daily: {
     lead: 'Una idea corta de programación que cambia cada día. Léela en un minuto.', today: 'Hoy', other: 'Ver otra', back: 'Volver a la de hoy', more: 'Leer más', cmd: 'daily --hoy', nth: '{{n}} de {{total}}', copy: 'Copiar', copied: 'Copiado',
-    cats: { tip: 'Truco', concept: 'Concepto', history: 'Historia', security: 'Seguridad', web: 'Web', tool: 'Herramienta' },
+    auto: 'Noticia automática', readOn: 'Leer en {{source}}',
+    cats: { news: 'Noticia', tip: 'Truco', concept: 'Concepto', history: 'Historia', security: 'Seguridad', web: 'Web', tool: 'Herramienta' },
     items: [
       { title: 'Deshacer sin miedo con git restore', body: '`git restore archivo` descarta los cambios sin confirmar de ese archivo, y `--staged` lo saca del área de preparación sin tocar tu trabajo. Reemplaza a los usos confusos de `checkout` y `reset`.' },
       { title: 'Búsqueda binaria: 20 pasos para un millón', body: 'Buscar en una lista ordenada de 1 000 000 de elementos con búsqueda binaria necesita como máximo 20 comparaciones, porque cada paso descarta la mitad. Crece con log₂(n): duplicar los datos solo suma un paso.' },

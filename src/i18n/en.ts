@@ -106,7 +106,8 @@ const en: Resources = {
   },
   daily: {
     lead: 'A short programming idea that changes every day. A one-minute read.', today: 'Today', other: 'Show another', back: 'Back to today\'s', more: 'Read more', cmd: 'daily --today', nth: '{{n}} of {{total}}', copy: 'Copy', copied: 'Copied',
-    cats: { tip: 'Tip', concept: 'Concept', history: 'History', security: 'Security', web: 'Web', tool: 'Tool' },
+    auto: 'Automatic news', readOn: 'Read on {{source}}',
+    cats: { news: 'News', tip: 'Tip', concept: 'Concept', history: 'History', security: 'Security', web: 'Web', tool: 'Tool' },
     items: [
       { title: 'Undo without fear using git restore', body: '`git restore file` discards the uncommitted changes in that file, and `--staged` unstages it without touching your work. It replaces the confusing uses of `checkout` and `reset`.' },
       { title: 'Binary search: 20 steps for a million', body: 'Searching a sorted list of 1,000,000 items with binary search takes at most 20 comparisons, because each step discards half. It grows with log₂(n): doubling the data adds just one step.' },

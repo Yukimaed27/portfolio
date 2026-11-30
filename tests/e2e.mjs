@@ -168,6 +168,30 @@ console.log('\n[Del día]')
   ok('del día: es la misma entrada al recargar el mismo día', await (async()=>{ await p.reload(); await p.waitForTimeout(900); return (await p.locator('#daily h3').innerText())===t0 })())
   await c.close() }
 
+console.log('\n[Noticias automáticas]')
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(1500)
+  ok('noticias: hoy toca una noticia automática (fuente + etiqueta EN + enlace https)', await p.locator('#daily .daily__cat [data-cat="news"]').count()===1 && /EN/.test(await p.locator('#daily .daily__tag').innerText()) && await p.locator('#daily .daily__foot a[href^="https://"]').count()===1)
+  const hrefs = []; for (let i=0;i<6;i++) { hrefs.push(await p.locator('#daily .daily__foot a').getAttribute('href')); await p.locator('#daily .daily__nav button').first().click(); await p.waitForTimeout(150) }
+  ok('noticias: "Ver otra" recorre varias entradas distintas', new Set(hrefs).size>=5)
+  await c.close() }
+{ // archivo hostil: javascript:, data:, HTML en el título, fuente desconocida → se descarta / se muestra como texto
+  const [c,p] = await open({width:1280,height:800}); await p.route('**/daily-feed.json', r => r.fulfill({ contentType:'application/json', body: JSON.stringify({ updated: new Date().toISOString().slice(0,10), items: [
+    { id:'a', source:'hn', title:'<img src=x onerror=window.__feed=1>Título', summary:'<script>window.__feed=1</script>texto', url:'https://example.com/ok', meta:'m' },
+    { id:'b', source:'hn', title:'malo js', summary:'', url:'javascript:window.__feed=1', meta:'' },
+    { id:'c', source:'devto', title:'malo data', summary:'', url:'data:text/html,<script>window.__feed=1</script>', meta:'' },
+    { id:'d', source:'evil', title:'fuente rara', summary:'', url:'https://example.com/x', meta:'' },
+    { id:'e', source:'github', title:'segundo bueno', summary:'', url:'https://example.com/2', meta:'' },
+    { id:'f', source:'github', title:'tercero bueno', summary:'', url:'https://example.com/3', meta:'' } ] }) }))
+  await p.goto(URL); await p.waitForTimeout(1500)
+  const bad = await p.evaluate(()=>window.__feed ?? 0)
+  ok('noticias hostiles: no se ejecuta nada y no hay enlaces javascript:/data:', bad===0 && await p.locator('#daily a[href^="javascript:"], #daily a[href^="data:"]').count()===0 && await p.locator('#daily img[onerror]').count()===0)
+  await c.close() }
+{ // archivo viejo o roto → respaldo con entradas propias
+  const [c,p] = await open({width:1280,height:800}); await p.route('**/daily-feed.json', r => r.fulfill({ contentType:'application/json', body: JSON.stringify({ updated:'2020-01-01', items: [] }) }))
+  await p.goto(URL); await p.waitForTimeout(1500)
+  ok('noticias: archivo viejo → se usa el respaldo propio (sin etiqueta de noticia)', await p.locator('#daily .daily__card h3').count()===1 && await p.locator('#daily [data-cat="news"]').count()===0)
+  await c.close() }
+
 console.log('\n[404]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL+'esta-ruta-no-existe?x=<img src=x onerror=alert(1)>'); await p.waitForTimeout(900)
   ok('404: ruta desconocida muestra la página del dragón dormido', await p.locator('.nf').count()===1 && await p.locator('.nf h1').count()===1)
@@ -175,6 +199,14 @@ console.log('\n[404]')
   ok('404: botón para volver al inicio', await p.locator('.nf a[href="/"]').count()===1)
   ok('404: no se indexa (noindex)', await p.locator('meta[name="robots"][content="noindex"]').count()===1)
   await c.close() }
+
+console.log('\n[URL: consulta no válida → 404]')
+for (const [q, esperado, nombre] of [['?loquesea','404','?loquesea'],['?a=1&b=2','404','?a=1&b=2'],['?banner=x','404','?banner=x (con valor)'],['?banner&otro','404','?banner&otro'],['?banner','home','?banner (permitido)'],['','home','sin consulta']]) {
+  const [c,p] = await open({width:1280,height:800}); await p.goto(URL+q); await p.waitForTimeout(1100)
+  const es404 = await p.locator('.nf').count()===1
+  ok(`URL ${nombre}: ${esperado==='404'?'muestra el 404':'abre el portfolio'}`, esperado==='404' ? es404 && await p.locator('#home').count()===0 : !es404 && await p.locator('#home').count()===1)
+  await c.close()
+}
 
 console.log('\n[Navegación sin #hash]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(900)

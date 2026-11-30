@@ -11,8 +11,14 @@ import { initPrefs } from './hooks/usePrefs'
 
 initPrefs()
 
-// Una sola página: cualquier otra ruta (o una URL manipulada) muestra el 404 del dragón dormido.
-const isHome = ['/', '/index.html'].includes(location.pathname)
+// Una sola página y una sola opción de consulta (`?banner`, sin valor): cualquier otra ruta o cualquier otro parámetro (p. ej. `/?loquesea`) muestra el 404 del dragón dormido.
+const ALLOWED_QUERY = new Set(['banner'])
+const validUrl = () => {
+  if (!['/', '/index.html'].includes(location.pathname)) return false
+  for (const [k, v] of new URLSearchParams(location.search)) if (!ALLOWED_QUERY.has(k) || v !== '') return false
+  return true
+}
+const isHome = validUrl()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
