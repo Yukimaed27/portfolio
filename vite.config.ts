@@ -1,4 +1,5 @@
 import react from '@vitejs/plugin-react'
+import { copyFileSync } from 'node:fs'
 import { readFileSync } from 'node:fs'
 import { defineConfig } from 'vite'
 
@@ -9,7 +10,11 @@ const headers = Object.fromEntries(
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  plugins: [
+    react(),
+    // Los hosts estáticos (Vercel, Netlify) sirven /404.html con estado 404 para rutas desconocidas; la app lo pinta como el dragón dormido.
+    { name: 'copy-404', apply: 'build', closeBundle() { copyFileSync('dist/index.html', 'dist/404.html') } },
+  ],
   // Sin assets en línea (data:): permite un CSP estricto, con font-src 'self'.
   build: { assetsInlineLimit: 0 },
   preview: { headers },

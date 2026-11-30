@@ -104,6 +104,10 @@ const en: Resources = {
     status: 'Open to new opportunities', lead: 'Shall we build something together?', text: 'I\'m open to new opportunities and collaborations. Write to me or find me on LinkedIn, GitHub and Discord.', email: 'Write to me', footer: 'Built with React, TypeScript and a lot of coffee.',
     discordAria: 'Copy my Discord username: {{nick}}', discordCopied: 'Username copied!',
   },
+  notfound: {
+    title: 'Nothing here', text: 'This route doesn\'t exist. The dragon is asleep: let\'s not wake it up.', back: 'Back to home', hint: 'Zzz… don\'t wake it',
+    term: [{ c: 'cd ./route', o: 'bash: no such route' }, { c: 'dragon --status', o: 'asleep · sleep 100%' }, { c: 'ping portfolio', o: 'home available ✓' }] as { c: string; o: string }[],
+  },
   sections: {
     home: 'Home', experience: 'Experience', skills: 'Skills', projects: 'Projects', contact: 'Contact',
     placeholder: 'Under construction.',

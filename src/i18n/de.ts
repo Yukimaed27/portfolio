@@ -104,6 +104,10 @@ const de: Resources = {
     status: 'Offen für neue Möglichkeiten', lead: 'Sollen wir gemeinsam etwas bauen?', text: 'Ich bin offen für neue Möglichkeiten und Zusammenarbeit. Schreib mir oder finde mich auf LinkedIn, GitHub und Discord.', email: 'Schreib mir', footer: 'Gebaut mit React, TypeScript und viel Kaffee.',
     discordAria: 'Meinen Discord-Namen kopieren: {{nick}}', discordCopied: 'Name kopiert!',
   },
+  notfound: {
+    title: 'Hier ist nichts', text: 'Diese Adresse gibt es nicht. Der Drache schläft – wecken wir ihn lieber nicht.', back: 'Zur Startseite', hint: 'Zzz… nicht wecken',
+    term: [{ c: 'cd ./pfad', o: 'bash: kein solcher Pfad' }, { c: 'dragon --status', o: 'schläft · Schlaf 100 %' }, { c: 'ping portfolio', o: 'Startseite erreichbar ✓' }] as { c: string; o: string }[],
+  },
   sections: {
     home: 'Start', experience: 'Erfahrung', skills: 'Skills', projects: 'Projekte', contact: 'Kontakt',
     placeholder: 'In Arbeit.',

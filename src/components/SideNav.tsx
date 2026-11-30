@@ -1,4 +1,4 @@
-import { scrollToTop } from '../lib/scroll'
+import { scrollToSection, scrollToTop } from '../lib/scroll'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { LANGS, LANG_NAMES, type Lang } from '../i18n'
@@ -98,7 +98,7 @@ export default function SideNav() {
         <ol>
           {SECTIONS.map((id, i) => (
             <li key={id} style={{ '--i': i } as React.CSSProperties}>
-              <a href={`#${id}`} aria-current={active === id} onClick={close}>
+              <a href={`#${id}`} aria-current={active === id} onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return; e.preventDefault(); close(); scrollToSection(id) }}>
                 <span className="panel__n">{String(i + 1).padStart(2, '0')}</span>
                 <span className="panel__label">{t(`nav.${id}`)}</span>
               </a>

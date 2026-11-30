@@ -108,6 +108,10 @@ const es = {
     status: 'Abierto a nuevas oportunidades', lead: '¿Construimos algo juntos?', text: 'Estoy abierto a nuevas oportunidades y colaboraciones. Escríbeme o encuéntrame en LinkedIn, GitHub y Discord.', email: 'Escribirme', footer: 'Hecho con React, TypeScript y mucho café.',
     discordAria: 'Copiar mi usuario de Discord: {{nick}}', discordCopied: '¡Usuario copiado!',
   },
+  notfound: {
+    title: 'Aquí no hay nada', text: 'Esta ruta no existe. El dragón duerme: mejor no lo despertemos.', back: 'Volver al inicio', hint: 'Zzz… no lo despiertes',
+    term: [{ c: 'cd ./ruta', o: 'bash: no such route' }, { c: 'dragon --status', o: 'dormido · sueño 100%' }, { c: 'ping portfolio', o: 'inicio disponible ✓' }] as { c: string; o: string }[],
+  },
   sections: {
     home: 'Inicio', experience: 'Experiencia', skills: 'Skills', projects: 'Proyectos', contact: 'Contacto',
     placeholder: 'En construcción.',

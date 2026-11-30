@@ -123,9 +123,9 @@ console.log('\n[Experiencia]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(600)
   const top = await p.evaluate(()=>document.querySelector('.exp__track').getBoundingClientRect().top+scrollY)
   const seen = []
-  for (const off of [100,700,1250,1900]) { await p.evaluate(y=>window.scrollTo(0,y), top+off); await p.waitForTimeout(1800); seen.push(await p.evaluate(()=>document.querySelector('.exp__step[data-state="on"] .exp__n')?.textContent)) }
+  for (const off of [76,276,476,676]) { await p.evaluate(y=>window.scrollTo(0,y), top+off); await p.waitForTimeout(1800); seen.push(await p.evaluate(()=>document.querySelector('.exp__step[data-state="on"] .exp__n')?.textContent)) }
   ok('pinned steps advance with scroll', new Set(seen).size===4, JSON.stringify(seen))
-  await p.evaluate(y=>window.scrollTo(0,y), top+1250); await p.waitForTimeout(1800)
+  await p.evaluate(y=>window.scrollTo(0,y), top+400); await p.waitForTimeout(1800)
   ok('35% counter reaches 35', (await p.locator('.exp__metric').innerText()).trim()==='35%')
   ok('3 CV downloads', await p.locator('.exp__more a[download]').count()===3)
   await c.close() }
@@ -155,6 +155,24 @@ console.log('\n[Móvil 390px]')
   await c.close() }
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(800)
   ok('no horizontal overflow desktop', await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1)); await c.close() }
+
+console.log('\n[404]')
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL+'esta-ruta-no-existe?x=<img src=x onerror=alert(1)>'); await p.waitForTimeout(900)
+  ok('404: ruta desconocida muestra la página del dragón dormido', await p.locator('.nf').count()===1 && await p.locator('.nf h1').count()===1)
+  ok('404: no refleja la ruta ni la consulta en la página', !/esta-ruta|onerror|<img/i.test(await p.locator('.nf').innerText()) && await p.locator('.nf img[onerror]').count()===0)
+  ok('404: botón para volver al inicio', await p.locator('.nf a[href="/"]').count()===1)
+  ok('404: no se indexa (noindex)', await p.locator('meta[name="robots"][content="noindex"]').count()===1)
+  await c.close() }
+
+console.log('\n[Navegación sin #hash]')
+{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(900)
+  for (const [id, label] of [['skills','Skills'],['contact','Contacto'],['experience','Experiencia']]) {
+    await p.click('.burger'); await p.waitForTimeout(500)
+    await p.locator(`#menu-panel a[href="#${id}"]`).click(); await p.waitForTimeout(3200)
+    const r = await p.evaluate((i)=>({ hash: location.hash, url: location.href, top: Math.round(document.getElementById(i).getBoundingClientRect().top) }), id)
+    ok(`menú → ${label}: sin #hash en la URL y la sección queda arriba`, r.hash==='' && !r.url.includes('#') && Math.abs(r.top)<60, JSON.stringify(r))
+  }
+  await c.close() }
 
 console.log('\n[Tecnologías con documentación]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(900)

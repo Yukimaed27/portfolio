@@ -1,10 +1,13 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import type { ExpOther, ExpStep } from '../i18n/es'
 import { useMediaQuery } from '../hooks/useSmoothScroll'
 import { useMotionOn } from '../hooks/usePrefs'
 import Counter from './Counter'
 import RevealTitle from './RevealTitle'
+
+// Como antes: Procetradi y sus pasos arriba, y debajo los otros trabajos, la educación y el CV. Todo va dentro de la escena fija, que ahora mide lo que mide su contenido (no una pantalla vacía) y gasta 30 svh de scroll por paso.
+const STEP = 30
 
 const CVS = [['ES', 'Español'], ['EN', 'English'], ['DE', 'Deutsch']] as const
 
@@ -16,7 +19,25 @@ export default function Experience() {
   const wide = useMediaQuery('(min-width: 900px) and (pointer: fine)')
   const pinned = motion && wide
   const track = useRef<HTMLDivElement>(null)
+  const stage = useRef<HTMLDivElement>(null)
   const [active, setActive] = useState(0)
+  const geoTop = useRef(0)
+  const [geo, setGeo] = useState<{ trackH: number; top: number } | null>(null)
+
+  // Altura de la pista = altura de la escena + recorrido; la escena se centra en la pantalla mientras está fija.
+  useLayoutEffect(() => {
+    if (!pinned) { setGeo(null); return }
+    const calc = () => {
+      const h = stage.current?.offsetHeight ?? 0
+      geoTop.current = Math.min(24, Math.max(-200, (innerHeight - h) / 2))
+      setGeo({ trackH: h + ((steps.length - 1) * STEP * innerHeight) / 100, top: Math.min(24, Math.max(-200, (innerHeight - h) / 2)) })
+    }
+    calc()
+    addEventListener('resize', calc)
+    const ro = new ResizeObserver(calc)
+    if (stage.current) ro.observe(stage.current)
+    return () => { removeEventListener('resize', calc); ro.disconnect() }
+  }, [pinned, steps.length])
 
   useEffect(() => {
     if (!pinned) return
@@ -24,7 +45,8 @@ export default function Experience() {
       const el = track.current
       if (!el) return
       const r = el.getBoundingClientRect()
-      const p = Math.min(0.999, Math.max(0, -r.top / (r.height - innerHeight)))
+      const run = r.height - (stage.current?.offsetHeight ?? 0) // recorrido en el que la escena permanece fija
+      const p = Math.min(0.999, Math.max(0, ((geoTop.current) - r.top) / Math.max(1, run)))
       setActive(Math.floor(p * steps.length))
     }
     onScroll()
@@ -36,8 +58,8 @@ export default function Experience() {
     <section id="experience" className="exp" aria-labelledby="experience-h">
       <RevealTitle id="experience-h" text={t('sections.experience')} />
 
-      <div ref={track} className={`exp__track${pinned ? ' is-pinned' : ''}`} style={pinned ? { height: `${(steps.length - 1) * 75 + 100}svh` } : undefined}>
-        <div className="exp__stage">
+      <div ref={track} className={`exp__track${pinned ? ' is-pinned' : ''}`} style={geo ? { height: geo.trackH } : undefined}>
+        <div ref={stage} className="exp__stage" style={geo ? { top: geo.top } : undefined}>
           <div className="exp__head">
             <p className="exp__tag">{t('experience.featured')}</p>
             <div className="exp__brand">
@@ -61,25 +83,24 @@ export default function Experience() {
             ))}
             {pinned && <div className="exp__bar" aria-hidden="true"><span style={{ transform: `scaleY(${(active + 1) / steps.length})` }} /></div>}
           </div>
-        </div>
-      </div>
-
-      <div className="exp__more">
-        <h3 className="exp__sub">{t('experience.others_title')}</h3>
-        <ul className="exp__list">
-          {others.map((o) => (
-            <li key={o.company}><span>{o.company}</span><span>{o.role}</span><span>{o.period}</span></li>
-          ))}
-        </ul>
-        <h3 className="exp__sub">{t('experience.education_title')}</h3>
-        <ul className="exp__list">
-          <li><span>{t('experience.school')}</span><span>{t('experience.degree')}</span><span>{t('experience.education_detail')}</span></li>
-        </ul>
-        <h3 className="exp__sub">{t('experience.cv_title')}</h3>
-        <div className="actions">
-          {CVS.map(([code, name]) => (
-            <a key={code} className="btn" href={`/cv/CV-Yohaldo-Vega-Quinto-${code}.pdf`} download lang={code.toLowerCase()}><span>{name}</span></a>
-          ))}
+          <div className="exp__more">
+            <h3 className="exp__sub">{t('experience.others_title')}</h3>
+            <ul className="exp__list">
+              {others.map((o) => (
+                <li key={o.company}><span>{o.company}</span><span>{o.role}</span><span>{o.period}</span></li>
+              ))}
+            </ul>
+            <h3 className="exp__sub">{t('experience.education_title')}</h3>
+            <ul className="exp__list">
+              <li><span>{t('experience.school')}</span><span>{t('experience.degree')}</span><span>{t('experience.education_detail')}</span></li>
+            </ul>
+            <h3 className="exp__sub">{t('experience.cv_title')}</h3>
+            <div className="actions">
+              {CVS.map(([code, name]) => (
+                <a key={code} className="btn" href={`/cv/CV-Yohaldo-Vega-Quinto-${code}.pdf`} download lang={code.toLowerCase()}><span>{name}</span></a>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>
