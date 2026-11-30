@@ -86,16 +86,17 @@ const de: Resources = {
     reposLoading: 'Repositories werden geladen…', reposError: 'Die Repositories konnten nicht geladen werden.', reposEmpty: 'Noch keine öffentlichen Repositories.', noDescription: 'Keine Beschreibung.', otherLang: 'Andere',
   },
   projects: {
-    lead: 'Jede Karte öffnet ein Unterfenster: Ist das Projekt veröffentlicht, läuft es direkt darin; andernfalls zeigt es seinen Status.', code: 'Code', demo: 'Demo',
+    lead: 'Veröffentlichte Projekte laufen direkt hier in einem Unterfenster; die anderen zeigen ihren Status.', code: 'Code', demo: 'Demo',
+    top: 'Nach oben',
     live: 'Live', soon: 'Demnächst', run: 'Im Unterfenster öffnen', details: 'Status ansehen',
     window: {
       offline: 'nicht veröffentlicht', device: 'Ansichtsgröße ändern', mobile: 'Mobil', desktop: 'Desktop', newTab: 'In neuem Tab öffnen',
       loading: 'Lädt…', slow: 'Das dauert länger als üblich. Öffne es besser in einem neuen Tab (↗).', pending: 'Veröffentlichung ausstehend', soonHint: 'Es läuft hier, sobald es online ist.',
     },
     items: [
-      { title: 'Yurstore', desc: 'Onlineshop für Parfüm und Produkte zur Selbstverteidigung.', role: 'Fullstack · Onlineshop' },
-      { title: 'Vokal', desc: 'App, um Deutsch von Grund auf zu lernen, mit einer eigenen, natürlicheren Methode – damit man sich mit der Sprache und der App vertraut macht.', role: 'Sprachlern-App' },
-      { title: 'Yukastael-Portfolio', desc: 'Genau diese Website: React und TypeScript, drei Sprachen, Nacht- und Tagmodus, abschaltbare Animationen und ein sorgfältiger Fokus auf Sicherheit und Performance.', role: 'Design und Entwicklung' },
+      { title: 'Yurstore', desc: 'Shop für Selbstverteidigungsprodukte und Parfüm. Ein Monorepo mit öffentlichem Shop und Admin-Bereich, je mit eigenem Next.js-Frontend und Express-API (leichte Clean Architecture) sowie Prisma auf Supabase Postgres.', role: 'Fullstack · Onlineshop', points: [] as string[] },
+      { title: 'Vokal', desc: 'App, um Deutsch von Grund auf zu lernen, mit einem eigenen, natürlicheren Ansatz, um sich mit der Sprache vertraut zu machen. Ohne Abhängigkeiten gebaut: nur das, was Browser und Node schon mitbringen.', role: 'Sprachlern-App', points: ['Reines JavaScript mit ES-Modulen, ohne React und ohne Bundler', 'HTML und CSS von Hand, mit hellem und dunklem Design', '#Hash-Routen: läuft auf jedem statischen Hosting', 'Katalog mit 12 000 Wörtern (2,9 MB) wird bei Bedarf geladen', 'Keine Abhängigkeiten: weniger Wartung und weniger Angriffsfläche'] as string[] },
+      { title: 'Yukastael-Portfolio', desc: 'Genau diese Website: React und TypeScript, drei Sprachen, Nacht- und Tagmodus, abschaltbare Animationen und ein sorgfältiger Fokus auf Sicherheit und Performance.', role: 'Design und Entwicklung', points: [] as string[] },
     ],
   },
   contact: {

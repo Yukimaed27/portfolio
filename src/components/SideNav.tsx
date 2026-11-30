@@ -1,3 +1,4 @@
+import { scrollToTop } from '../lib/scroll'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { LANGS, LANG_NAMES, type Lang } from '../i18n'
@@ -74,7 +75,7 @@ export default function SideNav() {
   return (
     <>
       <div className="rail">
-        <a className="rail__brand" href="#home" aria-label={t('nav.top')} title={t('nav.top')} onClick={(e) => { e.preventDefault(); close(); window.scrollTo({ top: 0, behavior: document.documentElement.dataset.motion === 'off' ? 'auto' : 'smooth' }); history.replaceState(null, '', location.pathname + location.search) }}><img className="b-night" src="/brand/emblem.png" alt="" width="320" height="294" /><img className="b-day" src="/brand/emblem-day.png" alt="" width="320" height="313" /></a>
+        <a className="rail__brand" href="#home" aria-label={t('nav.top')} title={t('nav.top')} onClick={(e) => { e.preventDefault(); close(); scrollToTop() }}><img className="b-night" src="/brand/emblem.png" alt="" width="320" height="294" /><img className="b-day" src="/brand/emblem-day.png" alt="" width="320" height="313" /></a>
         <button ref={toggleRef} className="burger" aria-expanded={open} aria-controls="menu-panel"
           aria-label={open ? t('nav.close') : t('nav.open')} onClick={() => setOpen((v) => !v)}>
           <span /><span /><span />

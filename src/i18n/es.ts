@@ -90,16 +90,17 @@ const es = {
     reposLoading: 'Cargando repositorios…', reposError: 'No se pudieron cargar los repositorios.', reposEmpty: 'Aún no hay repositorios públicos.', noDescription: 'Sin descripción.', otherLang: 'Otros',
   },
   projects: {
-    lead: 'Cada tarjeta abre una subventana: si el proyecto está desplegado se ejecuta ahí mismo; si no, muestra su estado.', code: 'Código', demo: 'Demo',
+    lead: 'Los proyectos desplegados se ejecutan aquí mismo en una subventana; los demás muestran su estado.', code: 'Código', demo: 'Demo',
+    top: 'Volver al inicio',
     live: 'En vivo', soon: 'Próximamente', run: 'Abrir en subventana', details: 'Ver estado',
     window: {
       offline: 'sin desplegar', device: 'Cambiar tamaño de la vista', mobile: 'Móvil', desktop: 'Escritorio', newTab: 'Abrir en pestaña nueva',
       loading: 'Cargando…', slow: 'Tarda más de lo normal. Prueba abrirlo en una pestaña nueva (↗).', pending: 'Pendiente de despliegue', soonHint: 'Se ejecutará aquí cuando esté en línea.',
     },
     items: [
-      { title: 'Yurstore', desc: 'Tienda en línea de perfumería y defensa personal.', role: 'Fullstack · Tienda en línea' },
-      { title: 'Vokal', desc: 'Aplicación para aprender alemán desde cero, con un método propio y más natural; pensada para familiarizarse con el idioma y con la propia app.', role: 'App de aprendizaje de idiomas' },
-      { title: 'Portfolio Yukastael', desc: 'Este mismo sitio: React y TypeScript, tres idiomas, modo noche y día, animaciones que se pueden apagar y un enfoque cuidado en seguridad y rendimiento.', role: 'Diseño y desarrollo' },
+      { title: 'Yurstore', desc: 'Tienda de productos de defensa personal y perfumería. Monorepo con tienda pública y panel administrativo, cada uno con su frontend en Next.js y su API en Express (Clean Architecture ligera), y Prisma sobre Supabase Postgres.', role: 'Fullstack · Tienda en línea', points: [] as string[] },
+      { title: 'Vokal', desc: 'Aplicación para aprender alemán desde cero, con un enfoque propio y más natural para familiarizarse con el idioma. Escrita sin dependencias: lo que ya trae el navegador y Node.', role: 'App de aprendizaje de idiomas', points: ['JavaScript puro con módulos ES, sin React ni bundler', 'HTML y CSS a mano, con tema claro y oscuro', 'Rutas por #hash: funciona en cualquier alojamiento estático', 'Catálogo de 12 000 palabras (2,9 MB) con carga diferida', 'Sin dependencias: menos que mantener y menos superficie de ataque'] as string[] },
+      { title: 'Portfolio Yukastael', desc: 'Este mismo sitio: React y TypeScript, tres idiomas, modo noche y día, animaciones que se pueden apagar y un enfoque cuidado en seguridad y rendimiento.', role: 'Diseño y desarrollo', points: [] as string[] },
     ],
   },
   contact: {

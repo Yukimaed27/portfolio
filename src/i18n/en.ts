@@ -86,16 +86,17 @@ const en: Resources = {
     reposLoading: 'Loading repositories…', reposError: 'Could not load the repositories.', reposEmpty: 'No public repositories yet.', noDescription: 'No description.', otherLang: 'Other',
   },
   projects: {
-    lead: 'Each card opens a sub-window: if the project is deployed it runs right there; otherwise it shows its status.', code: 'Code', demo: 'Demo',
+    lead: 'Deployed projects run right here in a sub-window; the others show their status.', code: 'Code', demo: 'Demo',
+    top: 'Back to the top',
     live: 'Live', soon: 'Coming soon', run: 'Open in sub-window', details: 'View status',
     window: {
       offline: 'not deployed', device: 'Change view size', mobile: 'Mobile', desktop: 'Desktop', newTab: 'Open in a new tab',
       loading: 'Loading…', slow: 'This is taking longer than usual. Try opening it in a new tab (↗).', pending: 'Pending deployment', soonHint: 'It will run here once it is online.',
     },
     items: [
-      { title: 'Yurstore', desc: 'Online store for perfumes and personal defense products.', role: 'Fullstack · Online store' },
-      { title: 'Vokal', desc: 'App to learn German from scratch, with its own, more natural method; meant to get you familiar with the language and with the app itself.', role: 'Language-learning app' },
-      { title: 'Yukastael Portfolio', desc: 'This very site: React and TypeScript, three languages, night and day mode, animations you can switch off, and a careful focus on security and performance.', role: 'Design and development' },
+      { title: 'Yurstore', desc: 'Store for personal defense products and perfumes. A monorepo with a public storefront and an admin panel, each with its own Next.js frontend and Express API (light Clean Architecture), and Prisma on Supabase Postgres.', role: 'Fullstack · Online store', points: [] as string[] },
+      { title: 'Vokal', desc: 'App to learn German from scratch, with its own, more natural approach to get familiar with the language. Built with zero dependencies: only what the browser and Node already provide.', role: 'Language-learning app', points: ['Plain JavaScript with ES modules, no React and no bundler', 'Hand-written HTML and CSS, with light and dark themes', '#hash routes: works on any static host', '12,000-word catalog (2.9 MB) loaded lazily', 'Zero dependencies: less to maintain and a smaller attack surface'] as string[] },
+      { title: 'Yukastael Portfolio', desc: 'This very site: React and TypeScript, three languages, night and day mode, animations you can switch off, and a careful focus on security and performance.', role: 'Design and development', points: [] as string[] },
     ],
   },
   contact: {

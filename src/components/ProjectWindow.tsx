@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { safeUrl, type Project } from '../data/projects'
 
-type Text = { title: string; desc: string; role: string }
+type Text = { title: string; desc: string; role: string; points: string[] }
 
 /** Subventana tipo terminal/navegador: ejecuta el proyecto desplegado o muestra su estado "próximamente". */
 export default function ProjectWindow({ project, text, onClose }: { project: Project | null; text?: Text; onClose: () => void }) {
@@ -76,6 +76,7 @@ export default function ProjectWindow({ project, text, onClose }: { project: Pro
                 <p className="pwin__state"><i aria-hidden="true" />{t('projects.window.pending')}</p>
                 <h3>{text.title}</h3>
                 <p className="pwin__desc">{text.desc}</p>
+                {text.points.length > 0 && <ul className="pwin__points">{text.points.map((x) => <li key={x}>{x}</li>)}</ul>}
                 <p className="pwin__hint">{t('projects.window.soonHint')}</p>
                 {safeUrl(project.repo) && <a className="btn" href={safeUrl(project.repo)} target="_blank" rel="noopener noreferrer"><span>{t('projects.code')}</span></a>}
               </div>

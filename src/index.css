@@ -690,3 +690,21 @@ html[data-native] .tcursor { opacity: 0 !important; }
 .pwin .btn { color: #e8eaed; border-color: rgb(255 255 255 / 0.2); background-color: transparent; box-shadow: none; }
 @media (max-width: 720px) { .pwin { width: 100vw; height: 100svh; max-height: 100svh; border-radius: 0; border: 0; } .pwin__device { display: none !important; } .pwin__url { font-size: 0.68rem; } }
 .pwin { margin: auto; inset: 0; position: fixed; }
+
+.pwin__points { list-style: none; padding: 0; display: grid; gap: 8px; font-size: 0.92rem; color: #c9c7df; }
+.pwin__points li { position: relative; padding-left: 20px; }
+.pwin__points li::before { content: '›'; position: absolute; left: 4px; color: #9a86ff; font-family: var(--font-mono); }
+
+/* Reparto de lenguajes (como la barra de GitHub) */
+.project__langs { display: grid; gap: 8px; }
+.project__bar { display: flex; height: 6px; border-radius: 999px; overflow: hidden; gap: 2px; background: var(--line); }
+.project__bar span { min-width: 3px; }
+.project__langs ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-soft); }
+.project__langs li { display: inline-flex; align-items: center; gap: 6px; }
+.project__langs li i { width: 7px; height: 7px; border-radius: 50%; }
+.project__langs li b { font-weight: 400; color: var(--text); }
+.project__bar [data-k='0'], .project__langs li[data-k='0'] i { background: var(--accent); }
+.project__bar [data-k='1'], .project__langs li[data-k='1'] i { background: var(--accent-2); }
+.project__bar [data-k='2'], .project__langs li[data-k='2'] i { background: color-mix(in srgb, var(--accent) 55%, var(--accent-2)); }
+.project__bar [data-k='3'], .project__langs li[data-k='3'] i { background: color-mix(in srgb, var(--accent-2) 55%, var(--text-soft)); }
+.project__bar [data-k='4'], .project__langs li[data-k='4'] i { background: var(--text-soft); }
