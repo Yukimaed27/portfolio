@@ -560,13 +560,14 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 }
 :root[data-theme='light'] .rail { background: color-mix(in srgb, var(--bg) 88%, #ffffff); backdrop-filter: blur(10px); }
 :root[data-theme='light'] .page::before, :root[data-theme='light'] .page::after { opacity: 1; }
-/* Terminal oscura también de día (como la de noche) */
+/* Terminal de día: mismo aspecto que la tarjeta de "Del día" (lavanda suave, texto oscuro, borde fino) */
 :root[data-theme='light'] .term, :root[data-theme='light'] .intro__win {
-  --surface: #0f0d1f; --text: #e8eaed; --text-soft: #a3a0c0; --line: rgb(255 255 255 / 0.11); --accent: #9a86ff; --accent-2: #4d8dff;
-  box-shadow: 0 30px 60px -28px rgb(60 40 160 / 0.55), 0 0 0 1px rgb(90 70 220 / 0.25);
+  background-color: color-mix(in srgb, var(--surface) 72%, transparent);
+  box-shadow: 0 24px 50px -30px rgb(60 40 160 / 0.45), 0 0 0 1px rgb(90 70 220 / 0.14);
 }
-:root[data-theme='light'] .term__body::before, :root[data-theme='light'] .intro__body::before { background: #0f0d1f; }
-:root[data-theme='light'] .term__cta { --fill: #4d8dff; }
+:root[data-theme='light'] .term__body::before, :root[data-theme='light'] .intro__body::before { background: var(--surface); opacity: 0.55; }
+:root[data-theme='light'] .intro__win { background: var(--surface); }
+:root[data-theme='light'] .term__cta { --fill: var(--accent-2); }
 /* Tarjetas y chips con volumen */
 :root[data-theme='light'] .chip, :root[data-theme='light'] .home__photo, :root[data-theme='light'] .cert, :root[data-theme='light'] .btn {
   background-color: rgb(232 234 250 / 0.6); box-shadow: 0 1px 2px rgb(60 40 140 / 0.06), 0 10px 26px -14px rgb(60 40 140 / 0.28);
@@ -857,3 +858,34 @@ html[data-native] .tcursor { opacity: 0 !important; }
 .exp__stage .exp__sub:first-child { margin-top: 0; }
 .exp__stage .exp__list li { padding: 10px 0; }
 .exp__stage .actions { margin-top: 0.6rem; }
+
+/* Inicio: terminal más grande (más ancha, más alta, letra mayor) + foto con enlaces debajo */
+.home__row { grid-template-columns: minmax(0, 1fr) auto; max-width: 1200px; align-items: stretch; gap: clamp(1.4rem, 3vw, 2.6rem); }
+.home__row .term { max-width: none; display: flex; flex-direction: column; }
+.home__row .term__body { flex: 1; font-size: clamp(0.8rem, min(1.45vw, 2.15svh), 1.05rem); line-height: 1.68; padding: clamp(14px, 2.6svh, 26px) clamp(18px, 2vw, 30px) clamp(16px, 3svh, 30px); }
+.home__row .term__bar { min-height: 42px; padding: 10px 18px; }
+.home__side { display: grid; align-content: start; gap: clamp(0.7rem, 1.8svh, 1.1rem); width: clamp(190px, 33svh, 290px); }
+.home__side .home__photo { width: 100%; }
+.home__links { display: grid; gap: 10px; }
+.home__links .btn { justify-content: center; width: 100%; }
+@media (max-width: 1100px) { .home__row { grid-template-columns: 1fr; } .home__side { width: min(100%, 300px); order: -1; } }
+
+/* Inicio: bloque más a la izquierda y más aire (título ↔ terminal, terminal ↔ foto); la foto y los enlaces ganan campo */
+.home { padding-left: clamp(20px, 3.4vw, 56px); }
+.home__row { margin-top: clamp(2rem, 8svh, 4.4rem); gap: clamp(1.8rem, 3.8vw, 3.4rem); }
+.home__side { width: clamp(210px, 37svh, 340px); gap: clamp(0.8rem, 2svh, 1.3rem); }
+.home__row .term__body { font-size: clamp(0.78rem, min(1.4vw, 2.02svh), 1.02rem); }
+
+/* Terminal del Inicio más alta: ocupa más alto de la ventana y centra su texto verticalmente */
+.home__row .term { min-height: min(62svh, 600px); }
+.home__row .term__body { display: flex; flex-direction: column; justify-content: center; font-size: clamp(0.78rem, min(1.2vw, 2.02svh), 1.02rem); line-height: 1.72; }
+/* Sin centrar el texto (al escribirse sola la terminal el contenido no debe "saltar"): arriba, con más aire entre bloques */
+.home__row .term__body { justify-content: flex-start; padding-top: clamp(20px, 4.2svh, 44px); line-height: 1.8; }
+.home__row .term__cmd { margin-top: clamp(0.8rem, 2.4svh, 1.5rem) !important; }
+.home__row .term__cmd:first-of-type { margin-top: 0 !important; }
+.home__row .term__out { margin-top: clamp(0.35rem, 1svh, 0.7rem) !important; }
+@media (max-height: 840px) {
+  .home__row .term__body { line-height: 1.6; padding-top: clamp(12px, 2.2svh, 20px); padding-bottom: clamp(10px, 2svh, 18px); }
+  .home__row .term__cmd { margin-top: clamp(0.4rem, 1.3svh, 0.8rem) !important; }
+  .home__row .term__out { margin-top: 0.25rem !important; }
+}
