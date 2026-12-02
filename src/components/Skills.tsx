@@ -57,6 +57,7 @@ function CertViewer({ cert, onClose }: { cert: Cert | null; onClose: () => void 
 function Repos() {
   const { t } = useTranslation()
   const state = useRepos()
+  const repoDesc = t('skills.repoDesc', { returnObjects: true }) as unknown as Record<string, string> // descripciones propias de repos que en GitHub no la tienen
   const groups = useMemo(() => {
     if (state.status !== 'ok') return []
     const m = new Map<string, Repo[]>()
@@ -76,7 +77,7 @@ function Repos() {
             {list.map((r) => (
               <li key={r.id}>
                 <a href={r.html_url} target="_blank" rel="noopener noreferrer">{r.name}</a>
-                <span>{r.description ?? t('skills.noDescription')}</span>
+                <span>{r.description ?? repoDesc[r.name] ?? t('skills.noDescription')}</span>
               </li>
             ))}
           </ul>

@@ -83,6 +83,7 @@ const de: Resources = {
       { title: 'Introducción a los Algoritmos y la Programación', issuer: 'TodoCode Academy', date: '15. Juli 2026', hours: '3 Std.', desc: 'Einführung in Algorithmen und Programmierlogik.' },
     ],
     docsOf: '{{name}}-Dokumentation (öffnet in neuem Tab)',
+    repoDesc: { Yukimaed27: 'Mein GitHub-Profil: Student der Softwaretechnik, begeistert von Java, Web und Automatisierung, auf dem Weg zum Fullstack-Entwickler.' } as Record<string, string>,
     view: 'Zertifikat ansehen', close: 'Schließen', pending: 'Zertifikatsbild folgt.',
     reposLoading: 'Repositories werden geladen…', reposError: 'Die Repositories konnten nicht geladen werden.', reposEmpty: 'Noch keine öffentlichen Repositories.', noDescription: 'Keine Beschreibung.', otherLang: 'Andere',
   },

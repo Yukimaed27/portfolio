@@ -163,7 +163,7 @@ console.log('\n[Móvil 390px]')
 
 console.log('\n[Del día]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(900)
-  ok('del día: sección con tarjeta, título, texto y enlace https', await p.locator('#daily .daily__card h3').count()===1 && (await p.locator('#daily .daily__text').innerText()).length>40 && await p.locator('#daily .daily__foot a[href^="https://"]').count()===1)
+  ok('del día: sección con tarjeta, título largo y enlace https (el resumen es opcional: las noticias de Hacker News no lo traen)', (await p.locator('#daily .daily__card h3').innerText()).length>10 && await p.locator('#daily .daily__foot a[href^="https://"]').count()===1 && (await p.locator('#daily .daily__text').count()===0 || (await p.locator('#daily .daily__text').innerText()).length>20))
   const t0 = await p.locator('#daily h3').innerText()
   await p.locator('#daily .daily__nav button').first().click(); await p.waitForTimeout(300)
   ok('del día: "Ver otra" cambia la entrada y aparece "Volver a la de hoy"', (await p.locator('#daily h3').innerText())!==t0 && await p.locator('#daily .daily__nav button').count()===2)
@@ -221,6 +221,16 @@ console.log('\n[Navegación sin #hash]')
     const r = await p.evaluate((i)=>({ hash: location.hash, url: location.href, top: Math.round(document.getElementById(i).getBoundingClientRect().top) }), id)
     ok(`menú → ${label}: sin #hash en la URL y la sección queda arriba`, r.hash==='' && !r.url.includes('#') && Math.abs(r.top)<60, JSON.stringify(r))
   }
+  await c.close() }
+
+console.log('\n[Repos de Skills]')
+{ const [c,p] = await open({width:1280,height:800}); await p.route('https://api.github.com/users/*/repos*', r => r.fulfill({ contentType:'application/json', body: JSON.stringify([
+    { id:1, name:'Yukimaed27', html_url:'https://github.com/Yukimaed27/Yukimaed27', description:null, language:null, fork:false, pushed_at:'2026-01-01T00:00:00Z' },
+    { id:2, name:'otro-repo', html_url:'https://github.com/Yukimaed27/otro-repo', description:null, language:'JavaScript', fork:false, pushed_at:'2026-01-02T00:00:00Z' } ]) }))
+  await p.goto(URL); await p.waitForTimeout(1500)
+  const txt = await p.locator('#skills .repos').innerText()
+  ok('repos: Yukimaed27 muestra la descripción propia del perfil (no "Sin descripción")', /perfil de GitHub/i.test(txt) && !/Yukimaed27\s*\n\s*Sin descripción/i.test(txt))
+  ok('repos: otro repo sin descripción conserva "Sin descripción"', /otro-repo\s*\n?\s*Sin descripción/i.test(txt))
   await c.close() }
 
 console.log('\n[Tecnologías con documentación]')

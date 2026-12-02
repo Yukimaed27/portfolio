@@ -87,6 +87,7 @@ const es = {
       { title: 'Introducción a los Algoritmos y la Programación', issuer: 'TodoCode Academy', date: '15 jul 2026', hours: '3 h', desc: 'Introducción a los algoritmos y a la lógica de programación.' },
     ],
     docsOf: 'Documentación de {{name}} (se abre en una pestaña nueva)',
+    repoDesc: { Yukimaed27: 'Mi perfil de GitHub: estudiante de Ingeniería de Software, apasionado por Java, la web y la automatización, rumbo a ser desarrollador fullstack.' } as Record<string, string>,
     view: 'Ver certificado', close: 'Cerrar', pending: 'Imagen del certificado pendiente.',
     reposLoading: 'Cargando repositorios…', reposError: 'No se pudieron cargar los repositorios.', reposEmpty: 'Aún no hay repositorios públicos.', noDescription: 'Sin descripción.', otherLang: 'Otros',
   },

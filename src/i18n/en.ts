@@ -83,6 +83,7 @@ const en: Resources = {
       { title: 'Introducción a los Algoritmos y la Programación', issuer: 'TodoCode Academy', date: '15 Jul 2026', hours: '3 h', desc: 'Introduction to algorithms and programming logic.' },
     ],
     docsOf: '{{name}} documentation (opens in a new tab)',
+    repoDesc: { Yukimaed27: 'My GitHub profile: software engineering student passionate about Java, the web and automation, on the path to becoming a fullstack developer.' } as Record<string, string>,
     view: 'View certificate', close: 'Close', pending: 'Certificate image pending.',
     reposLoading: 'Loading repositories…', reposError: 'Could not load the repositories.', reposEmpty: 'No public repositories yet.', noDescription: 'No description.', otherLang: 'Other',
   },
