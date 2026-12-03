@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "items": [
     {
-      "id": "hn-50722317",
+      "id": "hn-50730738",
       "source": "hn",
-      "title": "Warren Buffett has died",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
       "summary": "",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "meta": "396 points · 148 comments"
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "meta": "1833 points · 915 comments"
     },
     {
       "id": "devto-5146876",
@@ -26,36 +26,12 @@
       "meta": "nodejs/node"
     },
     {
-      "id": "hn-50718402",
+      "id": "hn-50736464",
       "source": "hn",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "summary": "",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "meta": "823 points · 357 comments"
-    },
-    {
-      "id": "devto-5139530",
-      "source": "devto",
-      "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
-      "summary": "Hoi hoi! 👋 It's event week at Necoz, so we're taking a little break from our usual weekly news....",
-      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
-      "meta": "nyaomaru · opensource, discuss, watercooler"
-    },
-    {
-      "id": "gh-vitejs/vite-v8.4.0",
-      "source": "github",
-      "title": "vite v8.4.0",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0",
-      "meta": "vitejs/vite"
-    },
-    {
-      "id": "hn-50698717",
-      "source": "hn",
-      "title": "Advent of Code 2026",
-      "summary": "",
-      "url": "https://adventofcode.com/",
-      "meta": "316 points · 490 comments"
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "meta": "592 points · 140 comments"
     },
     {
       "id": "devto-5153559",
@@ -66,6 +42,30 @@
       "meta": "Aliaksei Zelianouski · ai, webdev, security"
     },
     {
+      "id": "gh-vitejs/vite-v8.4.1",
+      "source": "github",
+      "title": "vite v8.4.1",
+      "summary": "",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
+      "meta": "vitejs/vite"
+    },
+    {
+      "id": "hn-50734452",
+      "source": "hn",
+      "title": "What to Make of the NSA Advisory",
+      "summary": "",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "meta": "696 points · 207 comments"
+    },
+    {
+      "id": "devto-5153695",
+      "source": "devto",
+      "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+      "summary": "Hoi hoi!👋 YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐ ...",
+      "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+      "meta": "nyaomaru · typescript, opensource, webdev"
+    },
+    {
       "id": "gh-pnpm/pnpm-v12.25.1",
       "source": "github",
       "title": "pnpm v12.25.1",
@@ -74,12 +74,12 @@
       "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-50719485",
+      "id": "hn-50732864",
       "source": "hn",
-      "title": "ATProto's private data protocol is now in beta",
+      "title": "The end of freelance web development",
       "summary": "",
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "meta": "188 points · 79 comments"
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "meta": "427 points · 372 comments"
     },
     {
       "id": "devto-5119621",
@@ -98,44 +98,12 @@
       "meta": "spring-projects/spring-boot"
     },
     {
-      "id": "hn-50717444",
+      "id": "hn-50730556",
       "source": "hn",
-      "title": "Ty 1.0: Fast Python type checker and language server",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
       "summary": "",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "meta": "387 points · 96 comments"
-    },
-    {
-      "id": "devto-5144985",
-      "source": "devto",
-      "title": "🐾 DEV Pet Corner #8: Show Us Your Pets!",
-      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
-      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0",
-      "meta": "Hemapriya Kanagala · discuss, community, watercooler"
-    },
-    {
-      "id": "hn-50717614",
-      "source": "hn",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "meta": "169 points · 42 comments"
-    },
-    {
-      "id": "devto-5147322",
-      "source": "devto",
-      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
-      "summary": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension with Gemini, the agent made ev",
-      "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
-      "meta": "xbill · webmcp, chrome, ai"
-    },
-    {
-      "id": "hn-50716305",
-      "source": "hn",
-      "title": "Cryptopocalypse",
-      "summary": "",
-      "url": "https://www.argmin.net/p/cryptopocalypse",
-      "meta": "442 points · 250 comments"
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "meta": "377 points · 1099 comments"
     },
     {
       "id": "devto-5148939",
@@ -146,12 +114,20 @@
       "meta": "Chris Jarvis · coding, learning, programming"
     },
     {
-      "id": "hn-50720975",
-      "source": "hn",
-      "title": "GTA 6 and the weaponization of copyright",
+      "id": "gh-vercel/next.js-v16.5.0",
+      "source": "github",
+      "title": "next.js v16.5.0",
       "summary": "",
-      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-      "meta": "157 points · 128 comments"
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
+      "meta": "vercel/next.js"
+    },
+    {
+      "id": "hn-50719276",
+      "source": "hn",
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "summary": "",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "meta": "192 points · 235 comments"
     },
     {
       "id": "devto-5151123",
@@ -160,6 +136,38 @@
       "summary": "A Young Visitor, an Old Story, and a Conversation That Continues. It was a quiet Monday afternoon...",
       "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
       "meta": "xulingfeng · discuss, career, programming"
+    },
+    {
+      "id": "hn-50733624",
+      "source": "hn",
+      "title": "Zig gets improved float parser/formatter",
+      "summary": "",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "meta": "200 points · 49 comments"
+    },
+    {
+      "id": "devto-5147006",
+      "source": "devto",
+      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+      "summary": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs.",
+      "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+      "meta": "𝗝𝗼𝗵𝗻 · ai, security, startup"
+    },
+    {
+      "id": "hn-50733552",
+      "source": "hn",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "summary": "",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "meta": "207 points · 95 comments"
+    },
+    {
+      "id": "devto-5017667",
+      "source": "devto",
+      "title": "Placeholder não é instrução: uma lição de UX no meu MVP",
+      "summary": "Você já ouviu a frase \"o usuário é burro\"? Eu quase pensei isso, mas a verdade é que o erro foi meu....",
+      "url": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
+      "meta": "Evelyn Lacerda · braziliandevs, ux, webdev"
     }
   ]
 }
