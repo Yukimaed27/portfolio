@@ -1,61 +1,13 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
     {
-      "id": "hn-50730738",
+      "id": "hn-50754860",
       "source": "hn",
-      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "title": "I quit big tech to build with AI",
       "summary": "",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "meta": "1833 points · 915 comments"
-    },
-    {
-      "id": "devto-5146876",
-      "source": "devto",
-      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
-      "summary": "There's a lot of talk about how AI is changing the job market and how coding agents can now do things...",
-      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
-      "meta": "Sylwia Laskowska · discuss, career, leadership"
-    },
-    {
-      "id": "gh-nodejs/node-v27.0.0-alpha.0.2.0",
-      "source": "github",
-      "title": "node v27.0.0-alpha.0.2.0",
-      "summary": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
-      "meta": "nodejs/node"
-    },
-    {
-      "id": "hn-50736464",
-      "source": "hn",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary": "",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "meta": "592 points · 140 comments"
-    },
-    {
-      "id": "devto-5153559",
-      "source": "devto",
-      "title": "What to do when users create multiple accounts to abuse your AI",
-      "summary": "Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.",
-      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
-      "meta": "Aliaksei Zelianouski · ai, webdev, security"
-    },
-    {
-      "id": "gh-vitejs/vite-v8.4.1",
-      "source": "github",
-      "title": "vite v8.4.1",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
-      "meta": "vitejs/vite"
-    },
-    {
-      "id": "hn-50734452",
-      "source": "hn",
-      "title": "What to Make of the NSA Advisory",
-      "summary": "",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "meta": "696 points · 207 comments"
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "meta": "345 points · 199 comments"
     },
     {
       "id": "devto-5153695",
@@ -66,84 +18,68 @@
       "meta": "nyaomaru · typescript, opensource, webdev"
     },
     {
-      "id": "gh-pnpm/pnpm-v12.25.1",
+      "id": "gh-nodejs/node-v27.0.0-alpha.0.2.0",
       "source": "github",
-      "title": "pnpm v12.25.1",
-      "summary": "pnpm 12.25.1",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.25.1",
-      "meta": "pnpm/pnpm"
+      "title": "node v27.0.0-alpha.0.2.0",
+      "summary": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
+      "meta": "nodejs/node"
     },
     {
-      "id": "hn-50732864",
+      "id": "hn-50755448",
       "source": "hn",
-      "title": "The end of freelance web development",
+      "title": "Qwen4-35B-A3B",
       "summary": "",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "meta": "427 points · 372 comments"
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "meta": "440 points · 84 comments"
     },
     {
-      "id": "devto-5119621",
+      "id": "devto-5174043",
       "source": "devto",
-      "title": "🗓️ Monthly Dev Report: November 2026",
-      "summary": "Hey everyone! I bring you my development journey on what I have discovered, accomplishments for this...",
-      "url": "https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml",
-      "meta": "FrancisTRᴅᴇᴠ · discuss, community, devjournal"
-    },
-    {
-      "id": "gh-spring-projects/spring-boot-v4.2.0",
-      "source": "github",
-      "title": "spring-boot v4.2.0",
-      "summary": "",
-      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0",
-      "meta": "spring-projects/spring-boot"
-    },
-    {
-      "id": "hn-50730556",
-      "source": "hn",
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "summary": "",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "meta": "377 points · 1099 comments"
-    },
-    {
-      "id": "devto-5148939",
-      "source": "devto",
-      "title": "2026 Developer Advent Calendars.",
-      "summary": "Tomorrow is the first of December. It is time for the advent calendars. In recent years there been...",
-      "url": "https://dev.to/jarvisscript/2026-developer-advent-calendars-djd",
-      "meta": "Chris Jarvis · coding, learning, programming"
-    },
-    {
-      "id": "gh-vercel/next.js-v16.5.0",
-      "source": "github",
-      "title": "next.js v16.5.0",
-      "summary": "",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
-      "meta": "vercel/next.js"
-    },
-    {
-      "id": "hn-50719276",
-      "source": "hn",
-      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
-      "summary": "",
-      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
-      "meta": "192 points · 235 comments"
-    },
-    {
-      "id": "devto-5151123",
-      "source": "devto",
-      "title": "The Third Cup: Still Unfinished Things",
-      "summary": "A Young Visitor, an Old Story, and a Conversation That Continues. It was a quiet Monday afternoon...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
+      "title": "The Third Cup: A Place to Land",
+      "summary": "A quiet afternoon, a delayed release, and a few questions left for another cup. The...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec",
       "meta": "xulingfeng · discuss, career, programming"
     },
     {
-      "id": "hn-50733624",
-      "source": "hn",
-      "title": "Zig gets improved float parser/formatter",
+      "id": "gh-vitejs/vite-v8.4.1",
+      "source": "github",
+      "title": "vite v8.4.1",
       "summary": "",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "meta": "200 points · 49 comments"
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
+      "meta": "vitejs/vite"
+    },
+    {
+      "id": "hn-50748168",
+      "source": "hn",
+      "title": "How far behind are open-weight models?",
+      "summary": "",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "meta": "602 points · 483 comments"
+    },
+    {
+      "id": "devto-5176728",
+      "source": "devto",
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "summary": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
+      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+      "meta": "Patrick Kelly · ai, googlecloud, gemini"
+    },
+    {
+      "id": "gh-pnpm/pnpm-v12.26.0",
+      "source": "github",
+      "title": "pnpm v12.26.0",
+      "summary": "pnpm 12.26",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.26.0",
+      "meta": "pnpm/pnpm"
+    },
+    {
+      "id": "hn-50751970",
+      "source": "hn",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "summary": "",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "meta": "279 points · 58 comments"
     },
     {
       "id": "devto-5147006",
@@ -154,20 +90,84 @@
       "meta": "𝗝𝗼𝗵𝗻 · ai, security, startup"
     },
     {
-      "id": "hn-50733552",
-      "source": "hn",
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "id": "gh-spring-projects/spring-boot-v4.2.0",
+      "source": "github",
+      "title": "spring-boot v4.2.0",
       "summary": "",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "meta": "207 points · 95 comments"
+      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0",
+      "meta": "spring-projects/spring-boot"
     },
     {
-      "id": "devto-5017667",
+      "id": "hn-50749139",
+      "source": "hn",
+      "title": "Rex is now available to everyone",
+      "summary": "",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "meta": "774 points · 268 comments"
+    },
+    {
+      "id": "devto-5147135",
       "source": "devto",
-      "title": "Placeholder não é instrução: uma lição de UX no meu MVP",
-      "summary": "Você já ouviu a frase \"o usuário é burro\"? Eu quase pensei isso, mas a verdade é que o erro foi meu....",
-      "url": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
-      "meta": "Evelyn Lacerda · braziliandevs, ux, webdev"
+      "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
+      "summary": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead.",
+      "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
+      "meta": "𝗝𝗼𝗵𝗻 · productivity, learning, career"
+    },
+    {
+      "id": "gh-vercel/next.js-v16.5.0",
+      "source": "github",
+      "title": "next.js v16.5.0",
+      "summary": "",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
+      "meta": "vercel/next.js"
+    },
+    {
+      "id": "hn-50750276",
+      "source": "hn",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "summary": "",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "meta": "380 points · 66 comments"
+    },
+    {
+      "id": "devto-5171506",
+      "source": "devto",
+      "title": "🛠️🐈 Catbot's Job Hunting Tool",
+      "summary": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job...",
+      "url": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
+      "meta": "Anna Villarreal · ai, webdev, productivity"
+    },
+    {
+      "id": "hn-50744609",
+      "source": "hn",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "summary": "",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "meta": "801 points · 418 comments"
+    },
+    {
+      "id": "devto-5115160",
+      "source": "devto",
+      "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
+      "summary": "I broke SQS, Step Functions and Lambda. A read-only AI agent named each cause in 2 to 6 seconds. Then I found my own code had told it two of them.",
+      "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
+      "meta": "Sarvar Nadaf · ai, aws, devops"
+    },
+    {
+      "id": "hn-50747624",
+      "source": "hn",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "summary": "",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "meta": "462 points · 153 comments"
+    },
+    {
+      "id": "devto-5166354",
+      "source": "devto",
+      "title": "How a Small Team Ships Four Products: Our AI-Assisted Workflow, Start to Finish",
+      "summary": "We're a small team with four products. A Discord bot, a recovery app, a decision-making app, and a quest system for communities. People keep asking us the same question: how?",
+      "url": "https://dev.to/eleftheriabatsou/how-a-small-team-ships-four-products-our-ai-assisted-workflow-start-to-finish-5gmf",
+      "meta": "Eleftheria Batsou · ai, volvox"
     }
   ]
 }
