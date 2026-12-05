@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
     {
-      "id": "hn-50754860",
+      "id": "hn-50772169",
       "source": "hn",
-      "title": "I quit big tech to build with AI",
+      "title": "Attention Costs $100k",
       "summary": "",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "meta": "345 points · 199 comments"
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "meta": "447 points · 204 comments"
     },
     {
-      "id": "devto-5153695",
+      "id": "devto-5185286",
       "source": "devto",
-      "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
-      "summary": "Hoi hoi!👋 YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐ ...",
-      "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
-      "meta": "nyaomaru · typescript, opensource, webdev"
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "summary": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
+      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+      "meta": "Jess Lee · ai, womenintech, arduino"
     },
     {
       "id": "gh-nodejs/node-v27.0.0-alpha.0.2.0",
@@ -26,20 +26,20 @@
       "meta": "nodejs/node"
     },
     {
-      "id": "hn-50755448",
+      "id": "hn-50770970",
       "source": "hn",
-      "title": "Qwen4-35B-A3B",
+      "title": "Google Play Integrity locks out alternative operating systems",
       "summary": "",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "meta": "440 points · 84 comments"
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "meta": "433 points · 187 comments"
     },
     {
-      "id": "devto-5174043",
+      "id": "devto-5077193",
       "source": "devto",
-      "title": "The Third Cup: A Place to Land",
-      "summary": "A quiet afternoon, a delayed release, and a few questions left for another cup. The...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec",
-      "meta": "xulingfeng · discuss, career, programming"
+      "title": "What was your win this week?",
+      "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
+      "meta": "Jess Lee · weeklyretro"
     },
     {
       "id": "gh-vitejs/vite-v8.4.1",
@@ -50,20 +50,20 @@
       "meta": "vitejs/vite"
     },
     {
-      "id": "hn-50748168",
+      "id": "hn-50771319",
       "source": "hn",
-      "title": "How far behind are open-weight models?",
+      "title": "California to require businesses to provide customers with human support",
       "summary": "",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "meta": "602 points · 483 comments"
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "meta": "242 points · 143 comments"
     },
     {
-      "id": "devto-5176728",
+      "id": "devto-5153695",
       "source": "devto",
-      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-      "summary": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
-      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
-      "meta": "Patrick Kelly · ai, googlecloud, gemini"
+      "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+      "summary": "Hoi hoi!👋 YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐ ...",
+      "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+      "meta": "nyaomaru · typescript, opensource, webdev"
     },
     {
       "id": "gh-pnpm/pnpm-v12.26.0",
@@ -74,20 +74,20 @@
       "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-50751970",
+      "id": "hn-50768834",
       "source": "hn",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "title": "My OpenAI Dot made a discovery without me asking",
       "summary": "",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "meta": "279 points · 58 comments"
+      "url": "https://echo.ls/dots-cwc/",
+      "meta": "703 points · 349 comments"
     },
     {
-      "id": "devto-5147006",
+      "id": "devto-5185234",
       "source": "devto",
-      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
-      "summary": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs.",
-      "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
-      "meta": "𝗝𝗼𝗵𝗻 · ai, security, startup"
+      "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+      "summary": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
+      "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+      "meta": "Jem · devchallenge, mlhacks, hackathon"
     },
     {
       "id": "gh-spring-projects/spring-boot-v4.2.0",
@@ -98,20 +98,20 @@
       "meta": "spring-projects/spring-boot"
     },
     {
-      "id": "hn-50749139",
+      "id": "hn-50770393",
       "source": "hn",
-      "title": "Rex is now available to everyone",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
       "summary": "",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "meta": "774 points · 268 comments"
+      "url": "https://bspicesim.com/",
+      "meta": "177 points · 59 comments"
     },
     {
-      "id": "devto-5147135",
+      "id": "devto-5185831",
       "source": "devto",
-      "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
-      "summary": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead.",
-      "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
-      "meta": "𝗝𝗼𝗵𝗻 · productivity, learning, career"
+      "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
+      "summary": "TL;DR Welcome back to Dev Opportunity Radar! 💙 This is a weekly series where I share...",
+      "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+      "meta": "Hemapriya Kanagala · discuss, community, opportunities"
     },
     {
       "id": "gh-vercel/next.js-v16.5.0",
@@ -122,52 +122,52 @@
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-50750276",
+      "id": "hn-50762585",
       "source": "hn",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "summary": "",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "meta": "380 points · 66 comments"
+      "url": "https://an.dywa.ng/ecc.html",
+      "meta": "945 points · 637 comments"
     },
     {
-      "id": "devto-5171506",
+      "id": "devto-5183219",
       "source": "devto",
-      "title": "🛠️🐈 Catbot's Job Hunting Tool",
-      "summary": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job...",
-      "url": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
-      "meta": "Anna Villarreal · ai, webdev, productivity"
+      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+      "summary": "Hi friends! 👋 Raise your hand if an AI agent has ever done something to your data that made your...",
+      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+      "meta": "Lauren Lee👩🏼‍💻 · codenewbie, ai, beginners"
     },
     {
-      "id": "hn-50744609",
+      "id": "hn-50770294",
       "source": "hn",
-      "title": "Cloudflare will be fully post-quantum in 2027",
+      "title": "What broke when I enabled PQC for Git and SSH",
       "summary": "",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "meta": "801 points · 418 comments"
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "meta": "160 points · 63 comments"
     },
     {
-      "id": "devto-5115160",
+      "id": "devto-5160772",
       "source": "devto",
-      "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
-      "summary": "I broke SQS, Step Functions and Lambda. A read-only AI agent named each cause in 2 to 6 seconds. Then I found my own code had told it two of them.",
-      "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
-      "meta": "Sarvar Nadaf · ai, aws, devops"
+      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+      "summary": "Here's a simplified look at what happens behind the scenes when an AI agent works: You type a...",
+      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "meta": "EffessDev · ai, opensource, productivity"
     },
     {
-      "id": "hn-50747624",
+      "id": "hn-50770896",
       "source": "hn",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "title": "NSA, NIST, and post-quantum cryptography",
       "summary": "",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "meta": "462 points · 153 comments"
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "meta": "151 points · 18 comments"
     },
     {
-      "id": "devto-5166354",
+      "id": "devto-5174043",
       "source": "devto",
-      "title": "How a Small Team Ships Four Products: Our AI-Assisted Workflow, Start to Finish",
-      "summary": "We're a small team with four products. A Discord bot, a recovery app, a decision-making app, and a quest system for communities. People keep asking us the same question: how?",
-      "url": "https://dev.to/eleftheriabatsou/how-a-small-team-ships-four-products-our-ai-assisted-workflow-start-to-finish-5gmf",
-      "meta": "Eleftheria Batsou · ai, volvox"
+      "title": "The Third Cup: A Place to Land",
+      "summary": "A quiet afternoon, a delayed release, and a few questions left for another cup. The...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec",
+      "meta": "xulingfeng · discuss, career, programming"
     }
   ]
 }
