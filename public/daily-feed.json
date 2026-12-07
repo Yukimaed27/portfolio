@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
     {
-      "id": "hn-50781297",
+      "id": "hn-50795676",
       "source": "hn",
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
       "summary": "",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "meta": "284 points · 72 comments"
+      "url": "https://www.materia-ui.com/",
+      "meta": "390 points · 81 comments"
     },
     {
-      "id": "devto-5077193",
+      "id": "devto-5198098",
       "source": "devto",
-      "title": "What was your win this week?",
-      "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
-      "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
-      "meta": "Jess Lee · weeklyretro"
+      "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
+      "summary": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026 TL;DR I built DEV Wrapped 2026, a little year-end recap...",
+      "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
+      "meta": "Hemapriya Kanagala · discuss, community, showdev"
     },
     {
       "id": "gh-nodejs/node-v27.0.0-alpha.0.2.0",
@@ -26,12 +26,12 @@
       "meta": "nodejs/node"
     },
     {
-      "id": "hn-50780836",
+      "id": "hn-50793983",
       "source": "hn",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "title": "RCE Exploit in TeamViewer",
       "summary": "",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "meta": "309 points · 95 comments"
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "meta": "395 points · 107 comments"
     },
     {
       "id": "devto-5185286",
@@ -50,12 +50,12 @@
       "meta": "vitejs/vite"
     },
     {
-      "id": "hn-50775641",
+      "id": "hn-50793627",
       "source": "hn",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
       "summary": "",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "meta": "1165 points · 775 comments"
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "meta": "337 points · 113 comments"
     },
     {
       "id": "devto-5185234",
@@ -74,36 +74,12 @@
       "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-50722008",
+      "id": "hn-50792971",
       "source": "hn",
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
       "summary": "",
-      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "meta": "251 points · 50 comments"
-    },
-    {
-      "id": "devto-5160772",
-      "source": "devto",
-      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
-      "summary": "Here's a simplified look at what happens behind the scenes when an AI agent works: You type a...",
-      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-      "meta": "EffessDev · ai, opensource, productivity"
-    },
-    {
-      "id": "gh-spring-projects/spring-boot-v4.2.0",
-      "source": "github",
-      "title": "spring-boot v4.2.0",
-      "summary": "",
-      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0",
-      "meta": "spring-projects/spring-boot"
-    },
-    {
-      "id": "hn-50781892",
-      "source": "hn",
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "summary": "",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "meta": "184 points · 95 comments"
+      "url": "https://wasmdroid.dev/",
+      "meta": "225 points · 46 comments"
     },
     {
       "id": "devto-5185831",
@@ -114,6 +90,30 @@
       "meta": "Hemapriya Kanagala · discuss, community, opportunities"
     },
     {
+      "id": "gh-spring-projects/spring-boot-v4.2.0",
+      "source": "github",
+      "title": "spring-boot v4.2.0",
+      "summary": "",
+      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0",
+      "meta": "spring-projects/spring-boot"
+    },
+    {
+      "id": "hn-50753954",
+      "source": "hn",
+      "title": "Electronic hardware design rules",
+      "summary": "",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "meta": "488 points · 145 comments"
+    },
+    {
+      "id": "devto-5192715",
+      "source": "devto",
+      "title": "Necoz Has 53 Cats and Still No House!! 🐈💥",
+      "summary": "Hoi hoi! 😸 It's Sinterklaas season here in the Netherlands! 🎅🎁 Apparently, Sinterklaas brought us...",
+      "url": "https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b",
+      "meta": "nyaomaru · necoz, opensource, community"
+    },
+    {
       "id": "gh-vercel/next.js-v16.5.0",
       "source": "github",
       "title": "next.js v16.5.0",
@@ -122,52 +122,52 @@
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-50780204",
+      "id": "hn-50792109",
       "source": "hn",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
       "summary": "",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "meta": "238 points · 94 comments"
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "meta": "187 points · 55 comments"
     },
     {
-      "id": "devto-5183219",
+      "id": "devto-5199491",
       "source": "devto",
-      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "summary": "Hi friends! 👋 Raise your hand if an AI agent has ever done something to your data that made your...",
-      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
-      "meta": "Lauren Lee👩🏼‍💻 · codenewbie, ai, beginners"
+      "title": "🐾 DEV Pet Corner #9: Show Us Your Pets!",
+      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
+      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-9-show-us-your-pets-pn9",
+      "meta": "Hemapriya Kanagala · discuss, community, watercooler"
     },
     {
-      "id": "hn-50779419",
+      "id": "hn-50787397",
       "source": "hn",
-      "title": "The bitter lesson for agent memory",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
       "summary": "",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "meta": "415 points · 136 comments"
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "meta": "442 points · 449 comments"
     },
     {
-      "id": "devto-5176728",
+      "id": "devto-5190773",
       "source": "devto",
-      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-      "summary": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
-      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
-      "meta": "Patrick Kelly · ai, googlecloud, gemini"
+      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+      "summary": "Yo Developers!! So, a few days ago, I was thinking about building something using AI. I didn't want...",
+      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+      "meta": "Puneet Kumar Mishra · ai, buildinpublic, opensource"
     },
     {
-      "id": "hn-50778049",
+      "id": "hn-50790663",
       "source": "hn",
-      "title": "OpenBridge, a modern standard for industrial UIs",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
       "summary": "",
-      "url": "https://www.openbridge.no/",
-      "meta": "378 points · 89 comments"
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "meta": "287 points · 184 comments"
     },
     {
-      "id": "devto-5198098",
+      "id": "devto-5206946",
       "source": "devto",
-      "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
-      "summary": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026 TL;DR I built DEV Wrapped 2026, a little year-end recap...",
-      "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
-      "meta": "Hemapriya Kanagala · discuss, community, showdev"
+      "title": "Meme Monday",
+      "summary": "Meme Monday! Today's cover image comes from the last thread. DEV is an inclusive space! Humor in...",
+      "url": "https://dev.to/ben/meme-monday-29ng",
+      "meta": "Ben Halpern · discuss, watercooler, jokes"
     }
   ]
 }
