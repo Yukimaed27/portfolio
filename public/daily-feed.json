@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
     {
-      "id": "hn-50795676",
+      "id": "hn-50807594",
       "source": "hn",
-      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "title": "Security Update Regarding HashiCorp CI Systems",
       "summary": "",
-      "url": "https://www.materia-ui.com/",
-      "meta": "390 points · 81 comments"
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "meta": "606 points · 228 comments"
     },
     {
       "id": "devto-5198098",
@@ -26,44 +26,44 @@
       "meta": "nodejs/node"
     },
     {
-      "id": "hn-50793983",
+      "id": "hn-50809071",
       "source": "hn",
-      "title": "RCE Exploit in TeamViewer",
+      "title": "Donald Knuth, Near the End",
       "summary": "",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "meta": "395 points · 107 comments"
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "meta": "210 points · 131 comments"
     },
     {
-      "id": "devto-5185286",
+      "id": "devto-5199733",
       "source": "devto",
-      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "summary": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
-      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
-      "meta": "Jess Lee · ai, womenintech, arduino"
+      "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
+      "summary": "Hello everyone! Some of you may already seen the message of the status of our...",
+      "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
+      "meta": "FrancisTRᴅᴇᴠ · discuss, community, css"
     },
     {
-      "id": "gh-vitejs/vite-v8.4.1",
+      "id": "gh-vitejs/vite-v8.4.2",
       "source": "github",
-      "title": "vite v8.4.1",
+      "title": "vite v8.4.2",
       "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
       "meta": "vitejs/vite"
     },
     {
-      "id": "hn-50793627",
+      "id": "hn-50807349",
       "source": "hn",
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
       "summary": "",
-      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "meta": "337 points · 113 comments"
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "meta": "209 points · 148 comments"
     },
     {
-      "id": "devto-5185234",
+      "id": "devto-5211477",
       "source": "devto",
-      "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
-      "summary": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
-      "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
-      "meta": "Jem · devchallenge, mlhacks, hackathon"
+      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+      "summary": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...",
+      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+      "meta": "Maame Afua A. P. Fordjour · discuss, ai, career"
     },
     {
       "id": "gh-pnpm/pnpm-v12.26.0",
@@ -74,20 +74,20 @@
       "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-50792971",
+      "id": "hn-50800677",
       "source": "hn",
-      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
       "summary": "",
-      "url": "https://wasmdroid.dev/",
-      "meta": "225 points · 46 comments"
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "meta": "724 points · 167 comments"
     },
     {
-      "id": "devto-5185831",
+      "id": "devto-5206351",
       "source": "devto",
-      "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
-      "summary": "TL;DR Welcome back to Dev Opportunity Radar! 💙 This is a weekly series where I share...",
-      "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
-      "meta": "Hemapriya Kanagala · discuss, community, opportunities"
+      "title": "The latent heat of developer tools",
+      "summary": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
+      "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
+      "meta": "Matthew Revell · devtools, devrel, productivity"
     },
     {
       "id": "gh-spring-projects/spring-boot-v4.2.0",
@@ -98,12 +98,12 @@
       "meta": "spring-projects/spring-boot"
     },
     {
-      "id": "hn-50753954",
+      "id": "hn-50802204",
       "source": "hn",
-      "title": "Electronic hardware design rules",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
       "summary": "",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "meta": "488 points · 145 comments"
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "meta": "577 points · 552 comments"
     },
     {
       "id": "devto-5192715",
@@ -122,12 +122,12 @@
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-50792109",
+      "id": "hn-50803268",
       "source": "hn",
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
       "summary": "",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "meta": "187 points · 55 comments"
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "meta": "333 points · 195 comments"
     },
     {
       "id": "devto-5199491",
@@ -138,36 +138,36 @@
       "meta": "Hemapriya Kanagala · discuss, community, watercooler"
     },
     {
-      "id": "hn-50787397",
+      "id": "hn-50803168",
       "source": "hn",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
       "summary": "",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "meta": "442 points · 449 comments"
+      "url": "https://mrbruh.com/zoom/",
+      "meta": "295 points · 49 comments"
     },
     {
-      "id": "devto-5190773",
+      "id": "devto-5199518",
       "source": "devto",
-      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-      "summary": "Yo Developers!! So, a few days ago, I was thinking about building something using AI. I didn't want...",
-      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-      "meta": "Puneet Kumar Mishra · ai, buildinpublic, opensource"
+      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+      "summary": "Nobody wanted to ban it. Nobody trusted it as written. TL;DR: I ran a free simulation on BULX, a...",
+      "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+      "meta": "Earl Grey · ai, agents, civictech"
     },
     {
-      "id": "hn-50790663",
+      "id": "hn-50797510",
       "source": "hn",
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "title": "They are vibecoding in the field",
       "summary": "",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "meta": "287 points · 184 comments"
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "meta": "656 points · 349 comments"
     },
     {
-      "id": "devto-5206946",
+      "id": "devto-5208629",
       "source": "devto",
-      "title": "Meme Monday",
-      "summary": "Meme Monday! Today's cover image comes from the last thread. DEV is an inclusive space! Humor in...",
-      "url": "https://dev.to/ben/meme-monday-29ng",
-      "meta": "Ben Halpern · discuss, watercooler, jokes"
+      "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
+      "summary": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and...",
+      "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
+      "meta": "Alicia Marianne Gonçalves · testing, opensource, ai"
     }
   ]
 }
