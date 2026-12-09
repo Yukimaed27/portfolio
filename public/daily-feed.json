@@ -1,37 +1,13 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
-      "id": "hn-50807594",
+      "id": "hn-50823377",
       "source": "hn",
-      "title": "Security Update Regarding HashiCorp CI Systems",
+      "title": "Theta – A foundation model trained on neural network weights directly",
       "summary": "",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "meta": "606 points · 228 comments"
-    },
-    {
-      "id": "devto-5198098",
-      "source": "devto",
-      "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
-      "summary": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026 TL;DR I built DEV Wrapped 2026, a little year-end recap...",
-      "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
-      "meta": "Hemapriya Kanagala · discuss, community, showdev"
-    },
-    {
-      "id": "gh-nodejs/node-v27.0.0-alpha.0.2.0",
-      "source": "github",
-      "title": "node v27.0.0-alpha.0.2.0",
-      "summary": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
-      "meta": "nodejs/node"
-    },
-    {
-      "id": "hn-50809071",
-      "source": "hn",
-      "title": "Donald Knuth, Near the End",
-      "summary": "",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "meta": "210 points · 131 comments"
+      "url": "https://weightspacelabs.ai/theta/",
+      "meta": "335 points · 122 comments"
     },
     {
       "id": "devto-5199733",
@@ -42,20 +18,20 @@
       "meta": "FrancisTRᴅᴇᴠ · discuss, community, css"
     },
     {
-      "id": "gh-vitejs/vite-v8.4.2",
+      "id": "gh-nodejs/node-v27.0.0-alpha.0.2.0",
       "source": "github",
-      "title": "vite v8.4.2",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
-      "meta": "vitejs/vite"
+      "title": "node v27.0.0-alpha.0.2.0",
+      "summary": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
+      "meta": "nodejs/node"
     },
     {
-      "id": "hn-50807349",
+      "id": "hn-50818064",
       "source": "hn",
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
       "summary": "",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-      "meta": "209 points · 148 comments"
+      "url": "https://github.com/google/anneal",
+      "meta": "681 points · 198 comments"
     },
     {
       "id": "devto-5211477",
@@ -66,20 +42,20 @@
       "meta": "Maame Afua A. P. Fordjour · discuss, ai, career"
     },
     {
-      "id": "gh-pnpm/pnpm-v12.26.0",
+      "id": "gh-vitejs/vite-v8.4.2",
       "source": "github",
-      "title": "pnpm v12.26.0",
-      "summary": "pnpm 12.26",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.26.0",
-      "meta": "pnpm/pnpm"
+      "title": "vite v8.4.2",
+      "summary": "",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+      "meta": "vitejs/vite"
     },
     {
-      "id": "hn-50800677",
+      "id": "hn-50818663",
       "source": "hn",
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
       "summary": "",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "meta": "724 points · 167 comments"
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "meta": "420 points · 197 comments"
     },
     {
       "id": "devto-5206351",
@@ -90,6 +66,30 @@
       "meta": "Matthew Revell · devtools, devrel, productivity"
     },
     {
+      "id": "gh-pnpm/pnpm-v12.28.0",
+      "source": "github",
+      "title": "pnpm v12.28.0",
+      "summary": "pnpm 12.28",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
+      "meta": "pnpm/pnpm"
+    },
+    {
+      "id": "hn-50810966",
+      "source": "hn",
+      "title": "Nano Banana 3",
+      "summary": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "meta": "1260 points · 575 comments"
+    },
+    {
+      "id": "devto-5202112",
+      "source": "devto",
+      "title": "Every Experiment Led Me Here",
+      "summary": "Hey DEV community! My name is Julien. I post here regularly, sharing my latest experiments and...",
+      "url": "https://dev.to/devengers/every-experiment-led-me-here-54mg",
+      "meta": "Julien Avezou · developers, learning, community"
+    },
+    {
       "id": "gh-spring-projects/spring-boot-v4.2.0",
       "source": "github",
       "title": "spring-boot v4.2.0",
@@ -98,20 +98,20 @@
       "meta": "spring-projects/spring-boot"
     },
     {
-      "id": "hn-50802204",
+      "id": "hn-50780575",
       "source": "hn",
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "title": "The 10 Levels of Shader Math",
       "summary": "",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "meta": "577 points · 552 comments"
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "meta": "303 points · 65 comments"
     },
     {
-      "id": "devto-5192715",
+      "id": "devto-5208629",
       "source": "devto",
-      "title": "Necoz Has 53 Cats and Still No House!! 🐈💥",
-      "summary": "Hoi hoi! 😸 It's Sinterklaas season here in the Netherlands! 🎅🎁 Apparently, Sinterklaas brought us...",
-      "url": "https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b",
-      "meta": "nyaomaru · necoz, opensource, community"
+      "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
+      "summary": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and...",
+      "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
+      "meta": "Alicia Marianne Gonçalves · testing, opensource, ai"
     },
     {
       "id": "gh-vercel/next.js-v16.5.0",
@@ -122,52 +122,60 @@
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-50803268",
+      "id": "hn-50825765",
       "source": "hn",
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
       "summary": "",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "meta": "333 points · 195 comments"
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "meta": "297 points · 190 comments"
     },
     {
-      "id": "devto-5199491",
+      "id": "devto-5218446",
       "source": "devto",
-      "title": "🐾 DEV Pet Corner #9: Show Us Your Pets!",
-      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
-      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-9-show-us-your-pets-pn9",
-      "meta": "Hemapriya Kanagala · discuss, community, watercooler"
+      "title": "The Third Cup: Our Stories, So Far",
+      "summary": "A little look back at the people who stopped by, the stories they shared, and the seats still...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-our-stories-so-far-4nfi",
+      "meta": "xulingfeng · discuss, career, programming"
     },
     {
-      "id": "hn-50803168",
+      "id": "gh-denoland/deno-v2.9.9",
+      "source": "github",
+      "title": "deno v2.9.9",
+      "summary": "",
+      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+      "meta": "denoland/deno"
+    },
+    {
+      "id": "hn-50809071",
       "source": "hn",
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "summary": "",
-      "url": "https://mrbruh.com/zoom/",
-      "meta": "295 points · 49 comments"
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "meta": "1045 points · 662 comments"
     },
     {
-      "id": "devto-5199518",
+      "id": "devto-5213376",
       "source": "devto",
-      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
-      "summary": "Nobody wanted to ban it. Nobody trusted it as written. TL;DR: I ran a free simulation on BULX, a...",
-      "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
-      "meta": "Earl Grey · ai, agents, civictech"
+      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+      "summary": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+      "meta": "CatNight A · discuss, ai, productivity"
     },
     {
-      "id": "hn-50797510",
+      "id": "hn-50813672",
       "source": "hn",
-      "title": "They are vibecoding in the field",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
       "summary": "",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "meta": "656 points · 349 comments"
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "meta": "469 points · 189 comments"
     },
     {
-      "id": "devto-5208629",
+      "id": "devto-5216285",
       "source": "devto",
-      "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
-      "summary": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and...",
-      "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
-      "meta": "Alicia Marianne Gonçalves · testing, opensource, ai"
+      "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
+      "summary": "Hoi hoi! 😸 Let's learn another tiny bit of Rust! 🍻 Last time, we learned who owns the cat and how...",
+      "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i",
+      "meta": "nyaomaru · rust, learning, beginners"
     }
   ]
 }
