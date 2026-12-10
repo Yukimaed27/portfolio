@@ -1,37 +1,13 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
     {
-      "id": "hn-50823377",
+      "id": "hn-50842707",
       "source": "hn",
-      "title": "Theta – A foundation model trained on neural network weights directly",
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
       "summary": "",
-      "url": "https://weightspacelabs.ai/theta/",
-      "meta": "335 points · 122 comments"
-    },
-    {
-      "id": "devto-5199733",
-      "source": "devto",
-      "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
-      "summary": "Hello everyone! Some of you may already seen the message of the status of our...",
-      "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
-      "meta": "FrancisTRᴅᴇᴠ · discuss, community, css"
-    },
-    {
-      "id": "gh-nodejs/node-v27.0.0-alpha.0.2.0",
-      "source": "github",
-      "title": "node v27.0.0-alpha.0.2.0",
-      "summary": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
-      "meta": "nodejs/node"
-    },
-    {
-      "id": "hn-50818064",
-      "source": "hn",
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "summary": "",
-      "url": "https://github.com/google/anneal",
-      "meta": "681 points · 198 comments"
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "meta": "237 points · 125 comments"
     },
     {
       "id": "devto-5211477",
@@ -42,44 +18,20 @@
       "meta": "Maame Afua A. P. Fordjour · discuss, ai, career"
     },
     {
-      "id": "gh-vitejs/vite-v8.4.2",
+      "id": "gh-nodejs/node-v27.0.0-alpha.0.3.0",
       "source": "github",
-      "title": "vite v8.4.2",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
-      "meta": "vitejs/vite"
+      "title": "node v27.0.0-alpha.0.3.0",
+      "summary": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+      "meta": "nodejs/node"
     },
     {
-      "id": "hn-50818663",
+      "id": "hn-50841026",
       "source": "hn",
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "title": "Gemini Transcribe 1",
       "summary": "",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "meta": "420 points · 197 comments"
-    },
-    {
-      "id": "devto-5206351",
-      "source": "devto",
-      "title": "The latent heat of developer tools",
-      "summary": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
-      "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
-      "meta": "Matthew Revell · devtools, devrel, productivity"
-    },
-    {
-      "id": "gh-pnpm/pnpm-v12.28.0",
-      "source": "github",
-      "title": "pnpm v12.28.0",
-      "summary": "pnpm 12.28",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
-      "meta": "pnpm/pnpm"
-    },
-    {
-      "id": "hn-50810966",
-      "source": "hn",
-      "title": "Nano Banana 3",
-      "summary": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "meta": "1260 points · 575 comments"
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "meta": "281 points · 174 comments"
     },
     {
       "id": "devto-5202112",
@@ -90,6 +42,54 @@
       "meta": "Julien Avezou · developers, learning, community"
     },
     {
+      "id": "gh-vitejs/vite-v8.4.2",
+      "source": "github",
+      "title": "vite v8.4.2",
+      "summary": "",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+      "meta": "vitejs/vite"
+    },
+    {
+      "id": "hn-50836606",
+      "source": "hn",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "summary": "",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "meta": "806 points · 359 comments"
+    },
+    {
+      "id": "devto-5206200",
+      "source": "devto",
+      "title": "You don't have to want to be a developer to build something anymore 🛠️",
+      "summary": "Hi friends! A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
+      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+      "meta": "Lauren Lee👩🏼‍💻 · vibecoding, ai, discuss"
+    },
+    {
+      "id": "gh-pnpm/pnpm-v12.28.0",
+      "source": "github",
+      "title": "pnpm v12.28.0",
+      "summary": "pnpm 12.28",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
+      "meta": "pnpm/pnpm"
+    },
+    {
+      "id": "hn-50837516",
+      "source": "hn",
+      "title": "Qwen-SVG",
+      "summary": "",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "meta": "543 points · 80 comments"
+    },
+    {
+      "id": "devto-5230058",
+      "source": "devto",
+      "title": "The 36 Stratagems: Beyond the Final Page",
+      "summary": "The 36 Stratagems: Beyond the Final Page An invitation from The Third Cup to readers who...",
+      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+      "meta": "xulingfeng · discuss, programming, ai"
+    },
+    {
       "id": "gh-spring-projects/spring-boot-v4.2.0",
       "source": "github",
       "title": "spring-boot v4.2.0",
@@ -98,44 +98,44 @@
       "meta": "spring-projects/spring-boot"
     },
     {
-      "id": "hn-50780575",
+      "id": "hn-50836021",
       "source": "hn",
-      "title": "The 10 Levels of Shader Math",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
       "summary": "",
-      "url": "https://fragcoord.xyz/t/tf1bv2g5",
-      "meta": "303 points · 65 comments"
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "meta": "972 points · 595 comments"
     },
     {
-      "id": "devto-5208629",
+      "id": "devto-3851611",
       "source": "devto",
-      "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
-      "summary": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and...",
-      "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
-      "meta": "Alicia Marianne Gonçalves · testing, opensource, ai"
+      "title": "You're a real Technical Writer only if...",
+      "summary": "Recently I've been writing about quite serious topics, and I felt like writing something lighter for...",
+      "url": "https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k",
+      "meta": "Klaudia Grzondziel · technicalwriting, discuss, watercooler"
     },
     {
-      "id": "gh-vercel/next.js-v16.5.0",
+      "id": "gh-vercel/next.js-v16.5.1",
       "source": "github",
-      "title": "next.js v16.5.0",
+      "title": "next.js v16.5.1",
       "summary": "",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-50825765",
+      "id": "hn-50838361",
       "source": "hn",
-      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "summary": "",
-      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-      "meta": "297 points · 190 comments"
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "meta": "225 points · 32 comments"
     },
     {
-      "id": "devto-5218446",
+      "id": "devto-5207716",
       "source": "devto",
-      "title": "The Third Cup: Our Stories, So Far",
-      "summary": "A little look back at the people who stopped by, the stories they shared, and the seats still...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-our-stories-so-far-4nfi",
-      "meta": "xulingfeng · discuss, career, programming"
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several...",
+      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+      "meta": "Daniel Balcarek · ai, testing, programming"
     },
     {
       "id": "gh-denoland/deno-v2.9.9",
@@ -146,28 +146,28 @@
       "meta": "denoland/deno"
     },
     {
-      "id": "hn-50809071",
+      "id": "hn-50837118",
       "source": "hn",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
       "summary": "",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "meta": "1045 points · 662 comments"
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "meta": "2697 points · 732 comments"
     },
     {
-      "id": "devto-5213376",
+      "id": "devto-5218446",
       "source": "devto",
-      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
-      "summary": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
-      "meta": "CatNight A · discuss, ai, productivity"
+      "title": "The Third Cup: Our Stories, So Far",
+      "summary": "A little look back at the people who stopped by, the stories they shared, and the seats still...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-our-stories-so-far-4nfi",
+      "meta": "xulingfeng · discuss, career, programming"
     },
     {
-      "id": "hn-50813672",
+      "id": "hn-50798046",
       "source": "hn",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "title": "Raspberry Pi 5 sees suspend to RAM support",
       "summary": "",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "meta": "469 points · 189 comments"
+      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+      "meta": "220 points · 86 comments"
     },
     {
       "id": "devto-5216285",
