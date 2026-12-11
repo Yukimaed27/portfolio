@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
-      "id": "hn-50842707",
+      "id": "hn-50857431",
       "source": "hn",
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "title": "GPT-6.3 Astra",
       "summary": "",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "meta": "237 points · 125 comments"
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "meta": "770 points · 438 comments"
     },
     {
-      "id": "devto-5211477",
+      "id": "devto-5206200",
       "source": "devto",
-      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
-      "summary": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...",
-      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
-      "meta": "Maame Afua A. P. Fordjour · discuss, ai, career"
+      "title": "You don't have to want to be a developer to build something anymore 🛠️",
+      "summary": "Hi friends! A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
+      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+      "meta": "Lauren Lee👩🏼‍💻 · vibecoding, ai, discuss"
     },
     {
       "id": "gh-nodejs/node-v27.0.0-alpha.0.3.0",
@@ -26,12 +26,12 @@
       "meta": "nodejs/node"
     },
     {
-      "id": "hn-50841026",
+      "id": "hn-50856761",
       "source": "hn",
-      "title": "Gemini Transcribe 1",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
       "summary": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "meta": "281 points · 174 comments"
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "meta": "320 points · 133 comments"
     },
     {
       "id": "devto-5202112",
@@ -50,36 +50,36 @@
       "meta": "vitejs/vite"
     },
     {
-      "id": "hn-50836606",
+      "id": "hn-50857365",
       "source": "hn",
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "title": "Jank is being renamed to ClojureNative",
       "summary": "",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
-      "meta": "806 points · 359 comments"
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "meta": "182 points · 35 comments"
     },
     {
-      "id": "devto-5206200",
+      "id": "devto-5234801",
       "source": "devto",
-      "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "summary": "Hi friends! A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
-      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
-      "meta": "Lauren Lee👩🏼‍💻 · vibecoding, ai, discuss"
+      "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+      "summary": "Is TypeScript really a reliable tool that will protect us from all the evil in the universe? Let's...",
+      "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+      "meta": "Sylwia Laskowska · typescript, javascript, webdev"
     },
     {
-      "id": "gh-pnpm/pnpm-v12.28.0",
+      "id": "gh-pnpm/pnpm-v12.29.0",
       "source": "github",
-      "title": "pnpm v12.28.0",
-      "summary": "pnpm 12.28",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
+      "title": "pnpm v12.29.0",
+      "summary": "pnpm 12.29",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
       "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-50837516",
+      "id": "hn-50850418",
       "source": "hn",
-      "title": "Qwen-SVG",
+      "title": "OpenFace – A permanent archive for open-source AI models",
       "summary": "",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "meta": "543 points · 80 comments"
+      "url": "https://openface.co/",
+      "meta": "794 points · 160 comments"
     },
     {
       "id": "devto-5230058",
@@ -90,20 +90,20 @@
       "meta": "xulingfeng · discuss, programming, ai"
     },
     {
-      "id": "gh-spring-projects/spring-boot-v4.2.0",
+      "id": "gh-vercel/next.js-v16.5.1",
       "source": "github",
-      "title": "spring-boot v4.2.0",
+      "title": "next.js v16.5.1",
       "summary": "",
-      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0",
-      "meta": "spring-projects/spring-boot"
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+      "meta": "vercel/next.js"
     },
     {
-      "id": "hn-50836021",
+      "id": "hn-50852427",
       "source": "hn",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "title": "A Statement from Cryptography Researchers",
       "summary": "",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "meta": "972 points · 595 comments"
+      "url": "https://cryptography-letter.ai/",
+      "meta": "271 points · 75 comments"
     },
     {
       "id": "devto-3851611",
@@ -114,20 +114,36 @@
       "meta": "Klaudia Grzondziel · technicalwriting, discuss, watercooler"
     },
     {
-      "id": "gh-vercel/next.js-v16.5.1",
+      "id": "gh-denoland/deno-v2.9.9",
       "source": "github",
-      "title": "next.js v16.5.1",
+      "title": "deno v2.9.9",
       "summary": "",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
-      "meta": "vercel/next.js"
+      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+      "meta": "denoland/deno"
     },
     {
-      "id": "hn-50838361",
+      "id": "hn-50852005",
       "source": "hn",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "summary": "",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "meta": "225 points · 32 comments"
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "meta": "1660 points · 827 comments"
+    },
+    {
+      "id": "devto-5233223",
+      "source": "devto",
+      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+      "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge! We asked you to...",
+      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+      "meta": "Jem · presagechallenge, devchallenge, ai"
+    },
+    {
+      "id": "hn-50836838",
+      "source": "hn",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "summary": "",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "meta": "435 points · 431 comments"
     },
     {
       "id": "devto-5207716",
@@ -138,44 +154,20 @@
       "meta": "Daniel Balcarek · ai, testing, programming"
     },
     {
-      "id": "gh-denoland/deno-v2.9.9",
-      "source": "github",
-      "title": "deno v2.9.9",
-      "summary": "",
-      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
-      "meta": "denoland/deno"
-    },
-    {
-      "id": "hn-50837118",
+      "id": "hn-50850084",
       "source": "hn",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
       "summary": "",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "meta": "2697 points · 732 comments"
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "meta": "432 points · 158 comments"
     },
     {
-      "id": "devto-5218446",
+      "id": "devto-5077194",
       "source": "devto",
-      "title": "The Third Cup: Our Stories, So Far",
-      "summary": "A little look back at the people who stopped by, the stories they shared, and the seats still...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-our-stories-so-far-4nfi",
-      "meta": "xulingfeng · discuss, career, programming"
-    },
-    {
-      "id": "hn-50798046",
-      "source": "hn",
-      "title": "Raspberry Pi 5 sees suspend to RAM support",
-      "summary": "",
-      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
-      "meta": "220 points · 86 comments"
-    },
-    {
-      "id": "devto-5216285",
-      "source": "devto",
-      "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
-      "summary": "Hoi hoi! 😸 Let's learn another tiny bit of Rust! 🍻 Last time, we learned who owns the cat and how...",
-      "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i",
-      "meta": "nyaomaru · rust, learning, beginners"
+      "title": "What was your win this week??",
+      "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-l95",
+      "meta": "Jess Lee · weeklyretro"
     }
   ]
 }
