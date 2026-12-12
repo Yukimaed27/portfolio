@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
     {
-      "id": "hn-50857431",
+      "id": "hn-50867875",
       "source": "hn",
-      "title": "GPT-6.3 Astra",
+      "title": "The abc conjecture [pdf]",
       "summary": "",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "meta": "770 points · 438 comments"
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "meta": "331 points · 322 comments"
     },
     {
       "id": "devto-5206200",
@@ -26,36 +26,12 @@
       "meta": "nodejs/node"
     },
     {
-      "id": "hn-50856761",
+      "id": "hn-50867196",
       "source": "hn",
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "summary": "",
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "meta": "320 points · 133 comments"
-    },
-    {
-      "id": "devto-5202112",
-      "source": "devto",
-      "title": "Every Experiment Led Me Here",
-      "summary": "Hey DEV community! My name is Julien. I post here regularly, sharing my latest experiments and...",
-      "url": "https://dev.to/devengers/every-experiment-led-me-here-54mg",
-      "meta": "Julien Avezou · developers, learning, community"
-    },
-    {
-      "id": "gh-vitejs/vite-v8.4.2",
-      "source": "github",
-      "title": "vite v8.4.2",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
-      "meta": "vitejs/vite"
-    },
-    {
-      "id": "hn-50857365",
-      "source": "hn",
-      "title": "Jank is being renamed to ClojureNative",
-      "summary": "",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "meta": "182 points · 35 comments"
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "meta": "160 points · 29 comments"
     },
     {
       "id": "devto-5234801",
@@ -66,44 +42,20 @@
       "meta": "Sylwia Laskowska · typescript, javascript, webdev"
     },
     {
-      "id": "gh-pnpm/pnpm-v12.29.0",
+      "id": "gh-vitejs/vite-v8.4.2",
       "source": "github",
-      "title": "pnpm v12.29.0",
-      "summary": "pnpm 12.29",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
-      "meta": "pnpm/pnpm"
+      "title": "vite v8.4.2",
+      "summary": "",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+      "meta": "vitejs/vite"
     },
     {
-      "id": "hn-50850418",
+      "id": "hn-50867581",
       "source": "hn",
-      "title": "OpenFace – A permanent archive for open-source AI models",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "summary": "",
-      "url": "https://openface.co/",
-      "meta": "794 points · 160 comments"
-    },
-    {
-      "id": "devto-5230058",
-      "source": "devto",
-      "title": "The 36 Stratagems: Beyond the Final Page",
-      "summary": "The 36 Stratagems: Beyond the Final Page An invitation from The Third Cup to readers who...",
-      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
-      "meta": "xulingfeng · discuss, programming, ai"
-    },
-    {
-      "id": "gh-vercel/next.js-v16.5.1",
-      "source": "github",
-      "title": "next.js v16.5.1",
-      "summary": "",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
-      "meta": "vercel/next.js"
-    },
-    {
-      "id": "hn-50852427",
-      "source": "hn",
-      "title": "A Statement from Cryptography Researchers",
-      "summary": "",
-      "url": "https://cryptography-letter.ai/",
-      "meta": "271 points · 75 comments"
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "meta": "155 points · 24 comments"
     },
     {
       "id": "devto-3851611",
@@ -114,36 +66,20 @@
       "meta": "Klaudia Grzondziel · technicalwriting, discuss, watercooler"
     },
     {
-      "id": "gh-denoland/deno-v2.9.9",
+      "id": "gh-pnpm/pnpm-v12.29.0",
       "source": "github",
-      "title": "deno v2.9.9",
-      "summary": "",
-      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
-      "meta": "denoland/deno"
+      "title": "pnpm v12.29.0",
+      "summary": "pnpm 12.29",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
+      "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-50852005",
+      "id": "hn-50863065",
       "source": "hn",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "title": "Search smuggling: AI rigs its research to prove its point",
       "summary": "",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "meta": "1660 points · 827 comments"
-    },
-    {
-      "id": "devto-5233223",
-      "source": "devto",
-      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
-      "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge! We asked you to...",
-      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
-      "meta": "Jem · presagechallenge, devchallenge, ai"
-    },
-    {
-      "id": "hn-50836838",
-      "source": "hn",
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "meta": "435 points · 431 comments"
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "meta": "623 points · 182 comments"
     },
     {
       "id": "devto-5207716",
@@ -154,20 +90,84 @@
       "meta": "Daniel Balcarek · ai, testing, programming"
     },
     {
-      "id": "hn-50850084",
-      "source": "hn",
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "id": "gh-vercel/next.js-v16.5.1",
+      "source": "github",
+      "title": "next.js v16.5.1",
       "summary": "",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "meta": "432 points · 158 comments"
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+      "meta": "vercel/next.js"
     },
     {
-      "id": "devto-5077194",
+      "id": "hn-50864434",
+      "source": "hn",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "summary": "",
+      "url": "https://github.com/plainprince/pwb",
+      "meta": "172 points · 102 comments"
+    },
+    {
+      "id": "devto-5230058",
       "source": "devto",
-      "title": "What was your win this week??",
-      "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
-      "url": "https://dev.to/devteam/what-was-your-win-this-week-l95",
-      "meta": "Jess Lee · weeklyretro"
+      "title": "The 36 Stratagems: Beyond the Final Page",
+      "summary": "The 36 Stratagems: Beyond the Final Page An invitation from The Third Cup to readers who...",
+      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+      "meta": "xulingfeng · discuss, programming, ai"
+    },
+    {
+      "id": "gh-denoland/deno-v2.9.9",
+      "source": "github",
+      "title": "deno v2.9.9",
+      "summary": "",
+      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+      "meta": "denoland/deno"
+    },
+    {
+      "id": "hn-50854703",
+      "source": "hn",
+      "title": "Stop the STOP CSAM Act",
+      "summary": "",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "meta": "800 points · 255 comments"
+    },
+    {
+      "id": "devto-5233223",
+      "source": "devto",
+      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+      "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge! We asked you to...",
+      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+      "meta": "Jem · presagechallenge, devchallenge, ai"
+    },
+    {
+      "id": "hn-50861500",
+      "source": "hn",
+      "title": "How Diplomats See the World",
+      "summary": "",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "meta": "557 points · 141 comments"
+    },
+    {
+      "id": "devto-5236300",
+      "source": "devto",
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
+      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+      "meta": "Daniel Nwaneri · hackathon, ai, devjournal"
+    },
+    {
+      "id": "hn-50862859",
+      "source": "hn",
+      "title": "Notes on the TRACE Act",
+      "summary": "",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "meta": "319 points · 134 comments"
+    },
+    {
+      "id": "devto-5240328",
+      "source": "devto",
+      "title": "My two DEV badges won’t stop fighting 🥺 Which one is YOUR favourite?",
+      "summary": "Hiii DEV fam!! 👋✨ I have a very serious problem. My two favourite badges are fighting. 😤 🎨 CSS...",
+      "url": "https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k",
+      "meta": "Akhouri Anmol Kumar · discuss, beginners, python"
     }
   ]
 }
