@@ -1,37 +1,13 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
     {
-      "id": "hn-50867875",
+      "id": "hn-50875702",
       "source": "hn",
-      "title": "The abc conjecture [pdf]",
+      "title": "Apple's password reset is offline with error 503",
       "summary": "",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "meta": "331 points · 322 comments"
-    },
-    {
-      "id": "devto-5206200",
-      "source": "devto",
-      "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "summary": "Hi friends! A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
-      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
-      "meta": "Lauren Lee👩🏼‍💻 · vibecoding, ai, discuss"
-    },
-    {
-      "id": "gh-nodejs/node-v27.0.0-alpha.0.3.0",
-      "source": "github",
-      "title": "node v27.0.0-alpha.0.3.0",
-      "summary": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
-      "meta": "nodejs/node"
-    },
-    {
-      "id": "hn-50867196",
-      "source": "hn",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "summary": "",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "meta": "160 points · 29 comments"
+      "url": "https://iforgot.apple.com/",
+      "meta": "335 points · 184 comments"
     },
     {
       "id": "devto-5234801",
@@ -42,6 +18,30 @@
       "meta": "Sylwia Laskowska · typescript, javascript, webdev"
     },
     {
+      "id": "gh-nodejs/node-v27.0.0-alpha.0.3.0",
+      "source": "github",
+      "title": "node v27.0.0-alpha.0.3.0",
+      "summary": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+      "meta": "nodejs/node"
+    },
+    {
+      "id": "hn-50876644",
+      "source": "hn",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "summary": "",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "meta": "223 points · 107 comments"
+    },
+    {
+      "id": "devto-5243466",
+      "source": "devto",
+      "title": "Littlewick: the pixel town that lives behind my windows",
+      "summary": "Littlewick is one of the pieces of CLOUDWERX OS, the desktop I built for myself. There's a town...",
+      "url": "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp",
+      "meta": "CLOUDWERX LAB · linux, javascript, shaders"
+    },
+    {
       "id": "gh-vitejs/vite-v8.4.2",
       "source": "github",
       "title": "vite v8.4.2",
@@ -50,20 +50,20 @@
       "meta": "vitejs/vite"
     },
     {
-      "id": "hn-50867581",
+      "id": "hn-50876782",
       "source": "hn",
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
       "summary": "",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "meta": "155 points · 24 comments"
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "meta": "165 points · 30 comments"
     },
     {
-      "id": "devto-3851611",
+      "id": "devto-5255277",
       "source": "devto",
-      "title": "You're a real Technical Writer only if...",
-      "summary": "Recently I've been writing about quite serious topics, and I felt like writing something lighter for...",
-      "url": "https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k",
-      "meta": "Klaudia Grzondziel · technicalwriting, discuss, watercooler"
+      "title": "🐾 DEV Pet Corner #10: Show Us Your Pets!",
+      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
+      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-10-show-us-your-pets-2l1g",
+      "meta": "Hemapriya Kanagala · discuss, community, watercooler"
     },
     {
       "id": "gh-pnpm/pnpm-v12.29.0",
@@ -74,76 +74,12 @@
       "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-50863065",
+      "id": "hn-50876802",
       "source": "hn",
-      "title": "Search smuggling: AI rigs its research to prove its point",
+      "title": "First Steps on a New Server",
       "summary": "",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "meta": "623 points · 182 comments"
-    },
-    {
-      "id": "devto-5207716",
-      "source": "devto",
-      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
-      "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several...",
-      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
-      "meta": "Daniel Balcarek · ai, testing, programming"
-    },
-    {
-      "id": "gh-vercel/next.js-v16.5.1",
-      "source": "github",
-      "title": "next.js v16.5.1",
-      "summary": "",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
-      "meta": "vercel/next.js"
-    },
-    {
-      "id": "hn-50864434",
-      "source": "hn",
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "summary": "",
-      "url": "https://github.com/plainprince/pwb",
-      "meta": "172 points · 102 comments"
-    },
-    {
-      "id": "devto-5230058",
-      "source": "devto",
-      "title": "The 36 Stratagems: Beyond the Final Page",
-      "summary": "The 36 Stratagems: Beyond the Final Page An invitation from The Third Cup to readers who...",
-      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
-      "meta": "xulingfeng · discuss, programming, ai"
-    },
-    {
-      "id": "gh-denoland/deno-v2.9.9",
-      "source": "github",
-      "title": "deno v2.9.9",
-      "summary": "",
-      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
-      "meta": "denoland/deno"
-    },
-    {
-      "id": "hn-50854703",
-      "source": "hn",
-      "title": "Stop the STOP CSAM Act",
-      "summary": "",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "meta": "800 points · 255 comments"
-    },
-    {
-      "id": "devto-5233223",
-      "source": "devto",
-      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
-      "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge! We asked you to...",
-      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
-      "meta": "Jem · presagechallenge, devchallenge, ai"
-    },
-    {
-      "id": "hn-50861500",
-      "source": "hn",
-      "title": "How Diplomats See the World",
-      "summary": "",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "meta": "557 points · 141 comments"
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "meta": "249 points · 128 comments"
     },
     {
       "id": "devto-5236300",
@@ -154,12 +90,20 @@
       "meta": "Daniel Nwaneri · hackathon, ai, devjournal"
     },
     {
-      "id": "hn-50862859",
-      "source": "hn",
-      "title": "Notes on the TRACE Act",
+      "id": "gh-vercel/next.js-v16.5.1",
+      "source": "github",
+      "title": "next.js v16.5.1",
       "summary": "",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "meta": "319 points · 134 comments"
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+      "meta": "vercel/next.js"
+    },
+    {
+      "id": "hn-50875205",
+      "source": "hn",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "summary": "",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "meta": "195 points · 91 comments"
     },
     {
       "id": "devto-5240328",
@@ -168,6 +112,62 @@
       "summary": "Hiii DEV fam!! 👋✨ I have a very serious problem. My two favourite badges are fighting. 😤 🎨 CSS...",
       "url": "https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k",
       "meta": "Akhouri Anmol Kumar · discuss, beginners, python"
+    },
+    {
+      "id": "gh-denoland/deno-v2.9.9",
+      "source": "github",
+      "title": "deno v2.9.9",
+      "summary": "",
+      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+      "meta": "denoland/deno"
+    },
+    {
+      "id": "hn-50874752",
+      "source": "hn",
+      "title": "Disappearing White Christmas",
+      "summary": "",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "meta": "314 points · 176 comments"
+    },
+    {
+      "id": "devto-5246315",
+      "source": "devto",
+      "title": "OSS Potluck Party Winner Is... 🏆🐈",
+      "summary": "Hoi hoi! 😸 Two weeks ago, we held our very first OSS Potluck Party! 🍲🎉 🍲 Welcome to the OSS...",
+      "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
+      "meta": "nyaomaru · necoz, opensource, community"
+    },
+    {
+      "id": "hn-50870018",
+      "source": "hn",
+      "title": "I found re-used images in Alzheimer's papers",
+      "summary": "",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "meta": "677 points · 310 comments"
+    },
+    {
+      "id": "devto-5244074",
+      "source": "devto",
+      "title": "When Life Happens and the Creativity Stops",
+      "summary": "If you follow me here, you might have noticed that usually I'm almost always working on something. I...",
+      "url": "https://dev.to/sizzlebop/when-life-happens-and-the-creativity-stops-1k7",
+      "meta": "Jessica Doering · devjournal, mentalhealth, motivation"
+    },
+    {
+      "id": "hn-50870672",
+      "source": "hn",
+      "title": "The extended Riemann hypothesis",
+      "summary": "",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "meta": "457 points · 269 comments"
+    },
+    {
+      "id": "devto-5231929",
+      "source": "devto",
+      "title": "What if a zombie apocalypse started? (a 13-year-old's guide)",
+      "summary": "Hi everyone, it's me, the 13-year-old who should be doing homework but is instead planning for the...",
+      "url": "https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i",
+      "meta": "Akhouri Anmol Kumar · jokes, showdev, security"
     }
   ]
 }
