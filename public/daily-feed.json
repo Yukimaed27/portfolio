@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
-      "id": "hn-50875702",
+      "id": "hn-50895017",
       "source": "hn",
-      "title": "Apple's password reset is offline with error 503",
+      "title": "Skydive",
       "summary": "",
-      "url": "https://iforgot.apple.com/",
-      "meta": "335 points · 184 comments"
+      "url": "https://openai.com/index/meet-skydive/",
+      "meta": "803 points · 771 comments"
     },
     {
-      "id": "devto-5234801",
+      "id": "devto-5261657",
       "source": "devto",
-      "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
-      "summary": "Is TypeScript really a reliable tool that will protect us from all the evil in the universe? Let's...",
-      "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
-      "meta": "Sylwia Laskowska · typescript, javascript, webdev"
+      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+      "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
+      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "meta": "xulingfeng · discuss, ai, programming"
     },
     {
       "id": "gh-nodejs/node-v27.0.0-alpha.0.3.0",
@@ -26,36 +26,36 @@
       "meta": "nodejs/node"
     },
     {
-      "id": "hn-50876644",
+      "id": "hn-50889013",
       "source": "hn",
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "title": "DeepSeek-v4.1-Flash-1214",
       "summary": "",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "meta": "223 points · 107 comments"
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "meta": "1741 points · 754 comments"
     },
     {
-      "id": "devto-5243466",
+      "id": "devto-5246315",
       "source": "devto",
-      "title": "Littlewick: the pixel town that lives behind my windows",
-      "summary": "Littlewick is one of the pieces of CLOUDWERX OS, the desktop I built for myself. There's a town...",
-      "url": "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp",
-      "meta": "CLOUDWERX LAB · linux, javascript, shaders"
+      "title": "OSS Potluck Party Winner Is... 🏆🐈",
+      "summary": "Hoi hoi! 😸 Two weeks ago, we held our very first OSS Potluck Party! 🍲🎉 🍲 Welcome to the OSS...",
+      "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
+      "meta": "nyaomaru · necoz, opensource, community"
     },
     {
-      "id": "gh-vitejs/vite-v8.4.2",
+      "id": "gh-vitejs/vite-v8.4.3",
       "source": "github",
-      "title": "vite v8.4.2",
+      "title": "vite v8.4.3",
       "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3",
       "meta": "vitejs/vite"
     },
     {
-      "id": "hn-50876782",
+      "id": "hn-50894248",
       "source": "hn",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "title": "No home",
       "summary": "",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "meta": "165 points · 30 comments"
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "meta": "248 points · 87 comments"
     },
     {
       "id": "devto-5255277",
@@ -74,20 +74,20 @@
       "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-50876802",
+      "id": "hn-50893169",
       "source": "hn",
-      "title": "First Steps on a New Server",
+      "title": "Gemini Agent",
       "summary": "",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "meta": "249 points · 128 comments"
+      "url": "https://gemini.google/overview/agent/",
+      "meta": "337 points · 177 comments"
     },
     {
-      "id": "devto-5236300",
+      "id": "devto-5244576",
       "source": "devto",
-      "title": "Losing a Hackathon Is Cheap: Study the Winners",
-      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
-      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
-      "meta": "Daniel Nwaneri · hackathon, ai, devjournal"
+      "title": "The DEV Gift Exchange",
+      "summary": "At the office we are doing Secret Santa this year with my colleagues! Secret Santa is a holiday...",
+      "url": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
+      "meta": "Julien Avezou · community, showdev, discuss"
     },
     {
       "id": "gh-vercel/next.js-v16.5.1",
@@ -98,12 +98,12 @@
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-50875205",
+      "id": "hn-50893962",
       "source": "hn",
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "title": "I cut GTA Online loading times by 70% (2021)",
       "summary": "",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "meta": "195 points · 91 comments"
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "meta": "204 points · 76 comments"
     },
     {
       "id": "devto-5240328",
@@ -122,52 +122,52 @@
       "meta": "denoland/deno"
     },
     {
-      "id": "hn-50874752",
+      "id": "hn-50893491",
       "source": "hn",
-      "title": "Disappearing White Christmas",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
       "summary": "",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "meta": "314 points · 176 comments"
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "meta": "178 points · 19 comments"
     },
     {
-      "id": "devto-5246315",
+      "id": "devto-5262922",
       "source": "devto",
-      "title": "OSS Potluck Party Winner Is... 🏆🐈",
-      "summary": "Hoi hoi! 😸 Two weeks ago, we held our very first OSS Potluck Party! 🍲🎉 🍲 Welcome to the OSS...",
-      "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
-      "meta": "nyaomaru · necoz, opensource, community"
+      "title": "music monday",
+      "summary": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,...",
+      "url": "https://dev.to/necoz/music-monday-3ifp",
+      "meta": "Sᴛᴀʀ⭐ · music, neocz"
     },
     {
-      "id": "hn-50870018",
+      "id": "hn-50894458",
       "source": "hn",
-      "title": "I found re-used images in Alzheimer's papers",
+      "title": "Permission received from Arm to keep running this site",
       "summary": "",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "meta": "677 points · 310 comments"
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "meta": "594 points · 76 comments"
     },
     {
-      "id": "devto-5244074",
+      "id": "devto-5243466",
       "source": "devto",
-      "title": "When Life Happens and the Creativity Stops",
-      "summary": "If you follow me here, you might have noticed that usually I'm almost always working on something. I...",
-      "url": "https://dev.to/sizzlebop/when-life-happens-and-the-creativity-stops-1k7",
-      "meta": "Jessica Doering · devjournal, mentalhealth, motivation"
+      "title": "Littlewick: the pixel town that lives behind my windows",
+      "summary": "Littlewick is one of the pieces of CLOUDWERX OS, the desktop I built for myself. There's a town...",
+      "url": "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp",
+      "meta": "CLOUDWERX LAB · linux, javascript, shaders"
     },
     {
-      "id": "hn-50870672",
+      "id": "hn-50891222",
       "source": "hn",
-      "title": "The extended Riemann hypothesis",
+      "title": "Service Degradation on Microsoft 365",
       "summary": "",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "meta": "457 points · 269 comments"
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "meta": "238 points · 100 comments"
     },
     {
-      "id": "devto-5231929",
+      "id": "devto-5252799",
       "source": "devto",
-      "title": "What if a zombie apocalypse started? (a 13-year-old's guide)",
-      "summary": "Hi everyone, it's me, the 13-year-old who should be doing homework but is instead planning for the...",
-      "url": "https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i",
-      "meta": "Akhouri Anmol Kumar · jokes, showdev, security"
+      "title": "The Keynote Had Me at Hello",
+      "summary": "DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds. TL;DR: At DevFest...",
+      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "meta": "Earl Grey · ai, google, agents"
     }
   ]
 }
