@@ -2,132 +2,12 @@
   "updated": "2026-12-16",
   "items": [
     {
-      "id": "hn-50906571",
+      "id": "hn-50917360",
       "source": "hn",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
       "summary": "",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "meta": "1769 points · 904 comments"
-    },
-    {
-      "id": "devto-5261657",
-      "source": "devto",
-      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
-      "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
-      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
-      "meta": "xulingfeng · discuss, ai, programming"
-    },
-    {
-      "id": "gh-nodejs/node-v27.0.0-alpha.0.3.0",
-      "source": "github",
-      "title": "node v27.0.0-alpha.0.3.0",
-      "summary": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
-      "meta": "nodejs/node"
-    },
-    {
-      "id": "hn-50910525",
-      "source": "hn",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "summary": "",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "meta": "331 points · 98 comments"
-    },
-    {
-      "id": "devto-5244576",
-      "source": "devto",
-      "title": "The DEV Gift Exchange",
-      "summary": "At the office we are doing Secret Santa this year with my colleagues! Secret Santa is a holiday...",
-      "url": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
-      "meta": "Julien Avezou · community, showdev, discuss"
-    },
-    {
-      "id": "gh-vitejs/vite-v8.4.4",
-      "source": "github",
-      "title": "vite v8.4.4",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
-      "meta": "vitejs/vite"
-    },
-    {
-      "id": "hn-50909348",
-      "source": "hn",
-      "title": "OpenPilot 1.0",
-      "summary": "",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "meta": "571 points · 221 comments"
-    },
-    {
-      "id": "devto-5243454",
-      "source": "devto",
-      "title": "Nobody Talks About the Boring Parts of Being a Developer",
-      "summary": "We talk a lot about the exciting parts of software development. Building applications, solving...",
-      "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
-      "meta": "Hadil Ben Abdallah · programming, discuss, webdev"
-    },
-    {
-      "id": "gh-pnpm/pnpm-v12.29.0",
-      "source": "github",
-      "title": "pnpm v12.29.0",
-      "summary": "pnpm 12.29",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
-      "meta": "pnpm/pnpm"
-    },
-    {
-      "id": "hn-50911482",
-      "source": "hn",
-      "title": "Gemini Decision 2",
-      "summary": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "meta": "160 points · 59 comments"
-    },
-    {
-      "id": "devto-5264967",
-      "source": "devto",
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "summary": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
-      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
-      "meta": "Jem · top7, discuss"
-    },
-    {
-      "id": "gh-vercel/next.js-v16.5.2",
-      "source": "github",
-      "title": "next.js v16.5.2",
-      "summary": "",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
-      "meta": "vercel/next.js"
-    },
-    {
-      "id": "hn-50905666",
-      "source": "hn",
-      "title": "Go Contributions in the LLM Era",
-      "summary": "",
-      "url": "https://go.dev/blog/llm-era",
-      "meta": "323 points · 109 comments"
-    },
-    {
-      "id": "devto-5246315",
-      "source": "devto",
-      "title": "OSS Potluck Party Winner Is... 🏆🐈",
-      "summary": "Hoi hoi! 😸 Two weeks ago, we held our very first OSS Potluck Party! 🍲🎉 🍲 Welcome to the OSS...",
-      "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
-      "meta": "nyaomaru · necoz, opensource, community"
-    },
-    {
-      "id": "gh-denoland/deno-v2.9.9",
-      "source": "github",
-      "title": "deno v2.9.9",
-      "summary": "",
-      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
-      "meta": "denoland/deno"
-    },
-    {
-      "id": "hn-50903585",
-      "source": "hn",
-      "title": "Principles of Loop Engineering",
-      "summary": "",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "meta": "524 points · 339 comments"
+      "url": "https://cloud-lab-lovis.vercel.app/",
+      "meta": "321 points · 59 comments"
     },
     {
       "id": "devto-5273962",
@@ -138,36 +18,156 @@
       "meta": "Hemapriya Kanagala · discuss, community, watercooler"
     },
     {
-      "id": "hn-50906767",
+      "id": "gh-nodejs/node-v27.0.0-alpha.0.3.0",
+      "source": "github",
+      "title": "node v27.0.0-alpha.0.3.0",
+      "summary": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+      "meta": "nodejs/node"
+    },
+    {
+      "id": "hn-50912948",
       "source": "hn",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "summary": "",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "meta": "165 points · 100 comments"
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "meta": "904 points · 275 comments"
     },
     {
-      "id": "devto-5255277",
+      "id": "devto-5261657",
       "source": "devto",
-      "title": "🐾 DEV Pet Corner #10: Show Us Your Pets!",
-      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
-      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-10-show-us-your-pets-2l1g",
-      "meta": "Hemapriya Kanagala · discuss, community, watercooler"
+      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+      "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
+      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "meta": "xulingfeng · discuss, ai, programming"
     },
     {
-      "id": "hn-50906148",
+      "id": "gh-vitejs/vite-v8.4.4",
+      "source": "github",
+      "title": "vite v8.4.4",
+      "summary": "",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
+      "meta": "vitejs/vite"
+    },
+    {
+      "id": "hn-50906571",
       "source": "hn",
-      "title": "ZRuby: A Ruby Implementation in Zig",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
       "summary": "",
-      "url": "https://github.com/tenderlove/zruby",
-      "meta": "198 points · 37 comments"
+      "url": "https://github.com/lostfnm/hotd0g",
+      "meta": "2407 points · 1203 comments"
     },
     {
-      "id": "devto-5262922",
+      "id": "devto-5264967",
       "source": "devto",
-      "title": "music monday",
-      "summary": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,...",
-      "url": "https://dev.to/necoz/music-monday-3ifp",
-      "meta": "Sᴛᴀʀ⭐ · music, neocz"
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "summary": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+      "meta": "Jem · top7, discuss"
+    },
+    {
+      "id": "gh-pnpm/pnpm-v12.29.0",
+      "source": "github",
+      "title": "pnpm v12.29.0",
+      "summary": "pnpm 12.29",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
+      "meta": "pnpm/pnpm"
+    },
+    {
+      "id": "hn-50914441",
+      "source": "hn",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "summary": "",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "meta": "385 points · 238 comments"
+    },
+    {
+      "id": "devto-5243454",
+      "source": "devto",
+      "title": "Nobody Talks About the Boring Parts of Being a Developer",
+      "summary": "We talk a lot about the exciting parts of software development. Building applications, solving...",
+      "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
+      "meta": "Hadil Ben Abdallah · programming, discuss, webdev"
+    },
+    {
+      "id": "gh-vercel/next.js-v16.5.2",
+      "source": "github",
+      "title": "next.js v16.5.2",
+      "summary": "",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
+      "meta": "vercel/next.js"
+    },
+    {
+      "id": "hn-50873515",
+      "source": "hn",
+      "title": "Myths of Maths: The Golden Ratio",
+      "summary": "",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "meta": "150 points · 39 comments"
+    },
+    {
+      "id": "devto-5244576",
+      "source": "devto",
+      "title": "The DEV Gift Exchange",
+      "summary": "At the office we are doing Secret Santa this year with my colleagues! Secret Santa is a holiday...",
+      "url": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
+      "meta": "Julien Avezou · community, showdev, discuss"
+    },
+    {
+      "id": "gh-denoland/deno-v2.9.9",
+      "source": "github",
+      "title": "deno v2.9.9",
+      "summary": "",
+      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+      "meta": "denoland/deno"
+    },
+    {
+      "id": "hn-50909348",
+      "source": "hn",
+      "title": "OpenPilot 1.0",
+      "summary": "",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "meta": "1028 points · 361 comments"
+    },
+    {
+      "id": "devto-5262294",
+      "source": "devto",
+      "title": "What Happens When 1,000 People Show Up?",
+      "summary": "Hi friends! 👋 Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
+      "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
+      "meta": "Lauren Lee👩🏼‍💻 · codenewbie, webperf, podcast"
+    },
+    {
+      "id": "hn-50911482",
+      "source": "hn",
+      "title": "Gemini Decision 2",
+      "summary": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "meta": "542 points · 158 comments"
+    },
+    {
+      "id": "devto-5269716",
+      "source": "devto",
+      "title": "The Third Cup Has a New Door: Now on GitHub ☕",
+      "summary": "Some cafés have only one door. You walk in, order a coffee, find a seat, listen to someone else's...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he",
+      "meta": "xulingfeng · discuss, programming, community"
+    },
+    {
+      "id": "hn-50914594",
+      "source": "hn",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "summary": "",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "meta": "197 points · 72 comments"
+    },
+    {
+      "id": "devto-5276404",
+      "source": "devto",
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "summary": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "meta": "Sylwia Laskowska · ai, mcp, agents"
     }
   ]
 }
