@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "items": [
     {
-      "id": "hn-50895017",
+      "id": "hn-50906571",
       "source": "hn",
-      "title": "Skydive",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
       "summary": "",
-      "url": "https://openai.com/index/meet-skydive/",
-      "meta": "803 points · 771 comments"
+      "url": "https://github.com/lostfnm/hotd0g",
+      "meta": "1769 points · 904 comments"
     },
     {
       "id": "devto-5261657",
@@ -26,60 +26,12 @@
       "meta": "nodejs/node"
     },
     {
-      "id": "hn-50889013",
+      "id": "hn-50910525",
       "source": "hn",
-      "title": "DeepSeek-v4.1-Flash-1214",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
       "summary": "",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "meta": "1741 points · 754 comments"
-    },
-    {
-      "id": "devto-5246315",
-      "source": "devto",
-      "title": "OSS Potluck Party Winner Is... 🏆🐈",
-      "summary": "Hoi hoi! 😸 Two weeks ago, we held our very first OSS Potluck Party! 🍲🎉 🍲 Welcome to the OSS...",
-      "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
-      "meta": "nyaomaru · necoz, opensource, community"
-    },
-    {
-      "id": "gh-vitejs/vite-v8.4.3",
-      "source": "github",
-      "title": "vite v8.4.3",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3",
-      "meta": "vitejs/vite"
-    },
-    {
-      "id": "hn-50894248",
-      "source": "hn",
-      "title": "No home",
-      "summary": "",
-      "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "meta": "248 points · 87 comments"
-    },
-    {
-      "id": "devto-5255277",
-      "source": "devto",
-      "title": "🐾 DEV Pet Corner #10: Show Us Your Pets!",
-      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
-      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-10-show-us-your-pets-2l1g",
-      "meta": "Hemapriya Kanagala · discuss, community, watercooler"
-    },
-    {
-      "id": "gh-pnpm/pnpm-v12.29.0",
-      "source": "github",
-      "title": "pnpm v12.29.0",
-      "summary": "pnpm 12.29",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
-      "meta": "pnpm/pnpm"
-    },
-    {
-      "id": "hn-50893169",
-      "source": "hn",
-      "title": "Gemini Agent",
-      "summary": "",
-      "url": "https://gemini.google/overview/agent/",
-      "meta": "337 points · 177 comments"
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "meta": "331 points · 98 comments"
     },
     {
       "id": "devto-5244576",
@@ -90,28 +42,76 @@
       "meta": "Julien Avezou · community, showdev, discuss"
     },
     {
-      "id": "gh-vercel/next.js-v16.5.1",
+      "id": "gh-vitejs/vite-v8.4.4",
       "source": "github",
-      "title": "next.js v16.5.1",
+      "title": "vite v8.4.4",
       "summary": "",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
+      "meta": "vitejs/vite"
+    },
+    {
+      "id": "hn-50909348",
+      "source": "hn",
+      "title": "OpenPilot 1.0",
+      "summary": "",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "meta": "571 points · 221 comments"
+    },
+    {
+      "id": "devto-5243454",
+      "source": "devto",
+      "title": "Nobody Talks About the Boring Parts of Being a Developer",
+      "summary": "We talk a lot about the exciting parts of software development. Building applications, solving...",
+      "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
+      "meta": "Hadil Ben Abdallah · programming, discuss, webdev"
+    },
+    {
+      "id": "gh-pnpm/pnpm-v12.29.0",
+      "source": "github",
+      "title": "pnpm v12.29.0",
+      "summary": "pnpm 12.29",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
+      "meta": "pnpm/pnpm"
+    },
+    {
+      "id": "hn-50911482",
+      "source": "hn",
+      "title": "Gemini Decision 2",
+      "summary": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "meta": "160 points · 59 comments"
+    },
+    {
+      "id": "devto-5264967",
+      "source": "devto",
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "summary": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+      "meta": "Jem · top7, discuss"
+    },
+    {
+      "id": "gh-vercel/next.js-v16.5.2",
+      "source": "github",
+      "title": "next.js v16.5.2",
+      "summary": "",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-50893962",
+      "id": "hn-50905666",
       "source": "hn",
-      "title": "I cut GTA Online loading times by 70% (2021)",
+      "title": "Go Contributions in the LLM Era",
       "summary": "",
-      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "meta": "204 points · 76 comments"
+      "url": "https://go.dev/blog/llm-era",
+      "meta": "323 points · 109 comments"
     },
     {
-      "id": "devto-5240328",
+      "id": "devto-5246315",
       "source": "devto",
-      "title": "My two DEV badges won’t stop fighting 🥺 Which one is YOUR favourite?",
-      "summary": "Hiii DEV fam!! 👋✨ I have a very serious problem. My two favourite badges are fighting. 😤 🎨 CSS...",
-      "url": "https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k",
-      "meta": "Akhouri Anmol Kumar · discuss, beginners, python"
+      "title": "OSS Potluck Party Winner Is... 🏆🐈",
+      "summary": "Hoi hoi! 😸 Two weeks ago, we held our very first OSS Potluck Party! 🍲🎉 🍲 Welcome to the OSS...",
+      "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
+      "meta": "nyaomaru · necoz, opensource, community"
     },
     {
       "id": "gh-denoland/deno-v2.9.9",
@@ -122,12 +122,44 @@
       "meta": "denoland/deno"
     },
     {
-      "id": "hn-50893491",
+      "id": "hn-50903585",
       "source": "hn",
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "title": "Principles of Loop Engineering",
       "summary": "",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "meta": "178 points · 19 comments"
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "meta": "524 points · 339 comments"
+    },
+    {
+      "id": "devto-5273962",
+      "source": "devto",
+      "title": "📚 Year-End Book Exchange: Share the Books You Love!",
+      "summary": "TL;DR With the year coming to an end, let's exchange some book recommendations ❤️ What's ONE book...",
+      "url": "https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d",
+      "meta": "Hemapriya Kanagala · discuss, community, watercooler"
+    },
+    {
+      "id": "hn-50906767",
+      "source": "hn",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "summary": "",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "meta": "165 points · 100 comments"
+    },
+    {
+      "id": "devto-5255277",
+      "source": "devto",
+      "title": "🐾 DEV Pet Corner #10: Show Us Your Pets!",
+      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
+      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-10-show-us-your-pets-2l1g",
+      "meta": "Hemapriya Kanagala · discuss, community, watercooler"
+    },
+    {
+      "id": "hn-50906148",
+      "source": "hn",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "summary": "",
+      "url": "https://github.com/tenderlove/zruby",
+      "meta": "198 points · 37 comments"
     },
     {
       "id": "devto-5262922",
@@ -136,38 +168,6 @@
       "summary": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,...",
       "url": "https://dev.to/necoz/music-monday-3ifp",
       "meta": "Sᴛᴀʀ⭐ · music, neocz"
-    },
-    {
-      "id": "hn-50894458",
-      "source": "hn",
-      "title": "Permission received from Arm to keep running this site",
-      "summary": "",
-      "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "meta": "594 points · 76 comments"
-    },
-    {
-      "id": "devto-5243466",
-      "source": "devto",
-      "title": "Littlewick: the pixel town that lives behind my windows",
-      "summary": "Littlewick is one of the pieces of CLOUDWERX OS, the desktop I built for myself. There's a town...",
-      "url": "https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp",
-      "meta": "CLOUDWERX LAB · linux, javascript, shaders"
-    },
-    {
-      "id": "hn-50891222",
-      "source": "hn",
-      "title": "Service Degradation on Microsoft 365",
-      "summary": "",
-      "url": "https://status.cloud.microsoft/#2026-12-14",
-      "meta": "238 points · 100 comments"
-    },
-    {
-      "id": "devto-5252799",
-      "source": "devto",
-      "title": "The Keynote Had Me at Hello",
-      "summary": "DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds. TL;DR: At DevFest...",
-      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
-      "meta": "Earl Grey · ai, google, agents"
     }
   ]
 }
