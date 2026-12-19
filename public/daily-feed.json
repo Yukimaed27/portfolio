@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
-      "id": "hn-50947153",
+      "id": "hn-50955002",
       "source": "hn",
-      "title": "The Hacker News community in your city",
+      "title": "Anna's Archive Torrent Swarm Triage",
       "summary": "",
-      "url": "https://meet.hn/",
-      "meta": "455 points · 146 comments"
+      "url": "https://project-elyx.github.io/ATor/",
+      "meta": "1186 points · 326 comments"
     },
     {
-      "id": "devto-5273962",
+      "id": "devto-5077195",
       "source": "devto",
-      "title": "📚 Year-End Book Exchange: Share the Books You Love!",
-      "summary": "TL;DR With the year coming to an end, let's exchange some book recommendations ❤️ What's ONE book...",
-      "url": "https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d",
-      "meta": "Hemapriya Kanagala · discuss, community, watercooler"
+      "title": "What was your win this week?!",
+      "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
+      "meta": "Jess Lee · weeklyretro"
     },
     {
       "id": "gh-microsoft/TypeScript-v7.1.2",
@@ -26,108 +26,12 @@
       "meta": "microsoft/TypeScript"
     },
     {
-      "id": "hn-50947421",
+      "id": "hn-50957517",
       "source": "hn",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "title": "Muse Glimmer 1.5",
       "summary": "",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "meta": "287 points · 75 comments"
-    },
-    {
-      "id": "devto-5276404",
-      "source": "devto",
-      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
-      "summary": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
-      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
-      "meta": "Sylwia Laskowska · ai, mcp, agents"
-    },
-    {
-      "id": "gh-nodejs/node-v27.0.0-alpha.0.4.0",
-      "source": "github",
-      "title": "node v27.0.0-alpha.0.4.0",
-      "summary": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
-      "meta": "nodejs/node"
-    },
-    {
-      "id": "hn-50940325",
-      "source": "hn",
-      "title": "Mistral 5 Nano and Flash",
-      "summary": "",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "meta": "1418 points · 350 comments"
-    },
-    {
-      "id": "devto-5269716",
-      "source": "devto",
-      "title": "The Third Cup Has a New Door: Now on GitHub ☕",
-      "summary": "Some cafés have only one door. You walk in, order a coffee, find a seat, listen to someone else's...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he",
-      "meta": "xulingfeng · discuss, programming, community"
-    },
-    {
-      "id": "gh-vitejs/vite-v8.4.4",
-      "source": "github",
-      "title": "vite v8.4.4",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
-      "meta": "vitejs/vite"
-    },
-    {
-      "id": "hn-50936183",
-      "source": "hn",
-      "title": "Bill C-22's passage is a generational mistake",
-      "summary": "",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "meta": "1519 points · 423 comments"
-    },
-    {
-      "id": "devto-5264967",
-      "source": "devto",
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "summary": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
-      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
-      "meta": "Jem · top7, discuss"
-    },
-    {
-      "id": "gh-pnpm/pnpm-v12.30.1",
-      "source": "github",
-      "title": "pnpm v12.30.1",
-      "summary": "pnpm 12.30.1",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.1",
-      "meta": "pnpm/pnpm"
-    },
-    {
-      "id": "hn-50931799",
-      "source": "hn",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "summary": "",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "meta": "332 points · 143 comments"
-    },
-    {
-      "id": "devto-5262294",
-      "source": "devto",
-      "title": "What Happens When 1,000 People Show Up?",
-      "summary": "Hi friends! 👋 Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
-      "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
-      "meta": "Lauren Lee👩🏼‍💻 · codenewbie, webperf, podcast"
-    },
-    {
-      "id": "gh-spring-projects/spring-boot-v4.2.1",
-      "source": "github",
-      "title": "spring-boot v4.2.1",
-      "summary": "",
-      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1",
-      "meta": "spring-projects/spring-boot"
-    },
-    {
-      "id": "hn-50936753",
-      "source": "hn",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "summary": "",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "meta": "946 points · 553 comments"
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "meta": "557 points · 173 comments"
     },
     {
       "id": "devto-5296088",
@@ -138,20 +42,68 @@
       "meta": "Dhruv Jani · devengers, devjournal, community"
     },
     {
-      "id": "gh-vercel/next.js-v16.5.3",
+      "id": "gh-nodejs/node-v27.0.0-alpha.0.4.0",
       "source": "github",
-      "title": "next.js v16.5.3",
-      "summary": "",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
-      "meta": "vercel/next.js"
+      "title": "node v27.0.0-alpha.0.4.0",
+      "summary": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
+      "meta": "nodejs/node"
     },
     {
-      "id": "hn-50942394",
+      "id": "hn-50960211",
       "source": "hn",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "summary": "",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "meta": "390 points · 115 comments"
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "meta": "252 points · 135 comments"
+    },
+    {
+      "id": "devto-5262294",
+      "source": "devto",
+      "title": "What Happens When 1,000 People Show Up?",
+      "summary": "Hi friends! 👋 Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
+      "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
+      "meta": "Lauren Lee👩🏼‍💻 · codenewbie, webperf, podcast"
+    },
+    {
+      "id": "gh-vitejs/vite-v8.4.4",
+      "source": "github",
+      "title": "vite v8.4.4",
+      "summary": "",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
+      "meta": "vitejs/vite"
+    },
+    {
+      "id": "hn-50953587",
+      "source": "hn",
+      "title": "Gemini Helium",
+      "summary": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "meta": "708 points · 578 comments"
+    },
+    {
+      "id": "devto-5009344",
+      "source": "devto",
+      "title": "A Year in a Galaxy Far, Far Away...",
+      "summary": "A long time ago, in a codebase far, far away... For fifteen years, a Jedi Knight had protected the...",
+      "url": "https://dev.to/gramli/a-year-in-a-galaxy-far-far-away-3cdj",
+      "meta": "Daniel Balcarek · community, watercooler"
+    },
+    {
+      "id": "gh-pnpm/pnpm-v12.30.1",
+      "source": "github",
+      "title": "pnpm v12.30.1",
+      "summary": "pnpm 12.30.1",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.1",
+      "meta": "pnpm/pnpm"
+    },
+    {
+      "id": "hn-50957790",
+      "source": "hn",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "summary": "",
+      "url": "https://portwatch-vi.xyz/",
+      "meta": "448 points · 404 comments"
     },
     {
       "id": "devto-5282331",
@@ -162,20 +114,20 @@
       "meta": "Akhouri Anmol Kumar · community, motivation, beginners"
     },
     {
-      "id": "gh-denoland/deno-v2.9.9",
+      "id": "gh-spring-projects/spring-boot-v4.2.1",
       "source": "github",
-      "title": "deno v2.9.9",
+      "title": "spring-boot v4.2.1",
       "summary": "",
-      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
-      "meta": "denoland/deno"
+      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1",
+      "meta": "spring-projects/spring-boot"
     },
     {
-      "id": "hn-50942178",
+      "id": "hn-50957204",
       "source": "hn",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "summary": "",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "meta": "381 points · 48 comments"
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "meta": "280 points · 110 comments"
     },
     {
       "id": "devto-5256371",
@@ -184,6 +136,54 @@
       "summary": "Hoi hoi! 😸 YAY!!! 🎉🎉🎉 is-kit is now listed on the official Standard Schema website!!! ...",
       "url": "https://dev.to/necoz/is-kit-joins-standard-schema-5o4",
       "meta": "nyaomaru · typescript, opensource, webdev"
+    },
+    {
+      "id": "gh-vercel/next.js-v16.5.3",
+      "source": "github",
+      "title": "next.js v16.5.3",
+      "summary": "",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+      "meta": "vercel/next.js"
+    },
+    {
+      "id": "hn-50956530",
+      "source": "hn",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "summary": "",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "meta": "312 points · 94 comments"
+    },
+    {
+      "id": "devto-5296922",
+      "source": "devto",
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "summary": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+      "meta": "Tilde A. Thurium · ai, gemini, machinelearning"
+    },
+    {
+      "id": "gh-denoland/deno-v2.9.9",
+      "source": "github",
+      "title": "deno v2.9.9",
+      "summary": "",
+      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+      "meta": "denoland/deno"
+    },
+    {
+      "id": "hn-50957123",
+      "source": "hn",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "summary": "",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "meta": "361 points · 220 comments"
+    },
+    {
+      "id": "devto-5305907",
+      "source": "devto",
+      "title": "Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Program",
+      "summary": "TL;DR Welcome back to Dev Opportunity Radar 💙 This is a weekly series where I share opportunities,...",
+      "url": "https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7",
+      "meta": "Hemapriya Kanagala · discuss, community, opportunities"
     }
   ]
 }
