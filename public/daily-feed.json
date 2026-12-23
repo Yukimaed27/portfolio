@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
     {
-      "id": "hn-51002442",
+      "id": "hn-51019176",
       "source": "hn",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "title": "Moonshot Kimi 3.2 Flash",
       "summary": "",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "meta": "878 points · 231 comments"
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "meta": "224 points · 58 comments"
     },
     {
       "id": "devto-5331622",
@@ -26,12 +26,12 @@
       "meta": "microsoft/TypeScript"
     },
     {
-      "id": "hn-50999227",
+      "id": "hn-51018472",
       "source": "hn",
-      "title": "\"I can't give you that tokenizer\"",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "summary": "",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "meta": "2325 points · 659 comments"
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "meta": "235 points · 19 comments"
     },
     {
       "id": "devto-5335537",
@@ -50,36 +50,12 @@
       "meta": "nodejs/node"
     },
     {
-      "id": "hn-51000839",
+      "id": "hn-51012951",
       "source": "hn",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "title": "Verified ZDR",
       "summary": "",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "meta": "808 points · 375 comments"
-    },
-    {
-      "id": "devto-5314049",
-      "source": "devto",
-      "title": "Can you prove why your AI declined a customer?",
-      "summary": "If your product uses AI to make a decision about a person, write down why it made that decision at...",
-      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
-      "meta": "Nnamdi Felix Ibe · discuss, ai, programming"
-    },
-    {
-      "id": "gh-vitejs/vite-v8.4.5",
-      "source": "github",
-      "title": "vite v8.4.5",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
-      "meta": "vitejs/vite"
-    },
-    {
-      "id": "hn-51000756",
-      "source": "hn",
-      "title": "Kimi K3.2 Flash",
-      "summary": "",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "meta": "705 points · 133 comments"
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "meta": "494 points · 216 comments"
     },
     {
       "id": "devto-5333449",
@@ -90,6 +66,30 @@
       "meta": "Maame Afua A. P. Fordjour · discuss, beginners, career"
     },
     {
+      "id": "gh-vitejs/vite-v8.4.5",
+      "source": "github",
+      "title": "vite v8.4.5",
+      "summary": "",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
+      "meta": "vitejs/vite"
+    },
+    {
+      "id": "hn-51014479",
+      "source": "hn",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "summary": "",
+      "url": "https://mistral.ai/pricing/",
+      "meta": "359 points · 98 comments"
+    },
+    {
+      "id": "devto-5328394",
+      "source": "devto",
+      "title": "DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org & 200-Star Open Source",
+      "summary": "DEVengers, Deploy! 🚀 Welcome to Issue #2 of DEVengers Weekly — our community-run digest spotlighting...",
+      "url": "https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1",
+      "meta": "Dhruv Jani · devengers, opensource, discuss"
+    },
+    {
       "id": "gh-pnpm/pnpm-v12.30.1",
       "source": "github",
       "title": "pnpm v12.30.1",
@@ -98,12 +98,12 @@
       "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-50995718",
+      "id": "hn-51012173",
       "source": "hn",
-      "title": "Opus 5.6 and Sonnet 5.6",
+      "title": "Google got Gemini back to the frontier",
       "summary": "",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "meta": "1213 points · 1305 comments"
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "meta": "448 points · 225 comments"
     },
     {
       "id": "devto-5321137",
@@ -122,12 +122,12 @@
       "meta": "spring-projects/spring-boot"
     },
     {
-      "id": "hn-50999634",
+      "id": "hn-51012156",
       "source": "hn",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "title": "Starship Caught",
       "summary": "",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "meta": "539 points · 83 comments"
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "meta": "1552 points · 820 comments"
     },
     {
       "id": "devto-5325494",
@@ -146,12 +146,36 @@
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-50996047",
+      "id": "hn-51008586",
       "source": "hn",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "summary": "",
-      "url": "https://commontraces.org/",
-      "meta": "818 points · 254 comments"
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "meta": "1518 points · 311 comments"
+    },
+    {
+      "id": "devto-5338148",
+      "source": "devto",
+      "title": "c-bytes - Fail Fast On Allocation Failure",
+      "summary": "In C, we use malloc() function from stdlib.h header file, for heap memory allocation. #include...",
+      "url": "https://dev.to/necoz/c-bytes-fail-fast-on-allocation-failure-250n",
+      "meta": "csm · beginners, c, tutorial"
+    },
+    {
+      "id": "gh-denoland/deno-v2.9.10",
+      "source": "github",
+      "title": "deno v2.9.10",
+      "summary": "",
+      "url": "https://github.com/denoland/deno/releases/tag/v2.9.10",
+      "meta": "denoland/deno"
+    },
+    {
+      "id": "hn-51017768",
+      "source": "hn",
+      "title": "The bitter lesson is still upon us",
+      "summary": "",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "meta": "221 points · 119 comments"
     },
     {
       "id": "devto-5321289",
@@ -160,30 +184,6 @@
       "summary": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,...",
       "url": "https://dev.to/star123/music-monday-7be",
       "meta": "Sᴛᴀʀ⭐ · music, necoz"
-    },
-    {
-      "id": "gh-denoland/deno-v2.9.9",
-      "source": "github",
-      "title": "deno v2.9.9",
-      "summary": "",
-      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
-      "meta": "denoland/deno"
-    },
-    {
-      "id": "hn-50987780",
-      "source": "hn",
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "summary": "",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-      "meta": "227 points · 37 comments"
-    },
-    {
-      "id": "devto-5310272",
-      "source": "devto",
-      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
-      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
-      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
-      "meta": "EffessDev · ai, productivity, programming"
     }
   ]
 }
