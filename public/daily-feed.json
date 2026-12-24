@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
     {
-      "id": "hn-51019176",
+      "id": "hn-51033885",
       "source": "hn",
-      "title": "Moonshot Kimi 3.2 Flash",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
       "summary": "",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "meta": "224 points · 58 comments"
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "meta": "445 points · 203 comments"
     },
     {
       "id": "devto-5331622",
@@ -26,12 +26,12 @@
       "meta": "microsoft/TypeScript"
     },
     {
-      "id": "hn-51018472",
+      "id": "hn-51025885",
       "source": "hn",
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "title": "Shellvetica",
       "summary": "",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "meta": "235 points · 19 comments"
+      "url": "https://eieio.games/shellvetica/",
+      "meta": "1179 points · 155 comments"
     },
     {
       "id": "devto-5335537",
@@ -42,20 +42,20 @@
       "meta": "xulingfeng · community, discuss, showdev"
     },
     {
-      "id": "gh-nodejs/node-v27.0.0-alpha.0.4.0",
+      "id": "gh-nodejs/node-v27.0.0-alpha.0.5.0",
       "source": "github",
-      "title": "node v27.0.0-alpha.0.4.0",
-      "summary": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
+      "title": "node v27.0.0-alpha.0.5.0",
+      "summary": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
       "meta": "nodejs/node"
     },
     {
-      "id": "hn-51012951",
+      "id": "hn-50999769",
       "source": "hn",
-      "title": "Verified ZDR",
+      "title": "We are entering the software singularity",
       "summary": "",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "meta": "494 points · 216 comments"
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "meta": "761 points · 1101 comments"
     },
     {
       "id": "devto-5333449",
@@ -66,20 +66,20 @@
       "meta": "Maame Afua A. P. Fordjour · discuss, beginners, career"
     },
     {
-      "id": "gh-vitejs/vite-v8.4.5",
+      "id": "gh-vitejs/vite-v8.4.6",
       "source": "github",
-      "title": "vite v8.4.5",
+      "title": "vite v8.4.6",
       "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
       "meta": "vitejs/vite"
     },
     {
-      "id": "hn-51014479",
+      "id": "hn-51010247",
       "source": "hn",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "title": "The PalmPilot was a software wonderland–no app store required",
       "summary": "",
-      "url": "https://mistral.ai/pricing/",
-      "meta": "359 points · 98 comments"
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "meta": "184 points · 122 comments"
     },
     {
       "id": "devto-5328394",
@@ -98,20 +98,20 @@
       "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-51012173",
+      "id": "hn-51030851",
       "source": "hn",
-      "title": "Google got Gemini back to the frontier",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "summary": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "meta": "448 points · 225 comments"
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "meta": "394 points · 139 comments"
     },
     {
-      "id": "devto-5321137",
+      "id": "devto-5337664",
       "source": "devto",
-      "title": "🐾 DEV Pet Corner #11: Show Us Your Pets!",
-      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
-      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5",
-      "meta": "Hemapriya Kanagala · discuss, community, watercooler"
+      "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+      "summary": "Hoi hoi! 👋 Marry Christmas in advance! 🎄🎅 YAY!!! 😸🎉🎉🎉 is-kit has reached 300 GitHub stars!!!...",
+      "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
+      "meta": "nyaomaru · typescript, opensource, webdev"
     },
     {
       "id": "gh-spring-projects/spring-boot-v4.2.1",
@@ -122,20 +122,20 @@
       "meta": "spring-projects/spring-boot"
     },
     {
-      "id": "hn-51012156",
+      "id": "hn-51026332",
       "source": "hn",
-      "title": "Starship Caught",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "summary": "",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "meta": "1552 points · 820 comments"
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "meta": "453 points · 212 comments"
     },
     {
-      "id": "devto-5325494",
+      "id": "devto-5351267",
       "source": "devto",
-      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
-      "summary": "59,151 files. 13,271,239 lines. All deleted, zero added. That is pull request #27 on Anthropic's...",
-      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
-      "meta": "Varshith V Hegde · ai, webdev, programming"
+      "title": "I Built an Agentic Video Editor Without Reading the Code",
+      "summary": "This is a submission for the OpenClaw Challenge: Round 2. I built a desktop video editor and used it...",
+      "url": "https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
+      "meta": "Nick Taylor · openclawchallenge, openclaw, openshell"
     },
     {
       "id": "gh-vercel/next.js-v16.5.3",
@@ -146,12 +146,12 @@
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-51008586",
+      "id": "hn-51030873",
       "source": "hn",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
       "summary": "",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "meta": "1518 points · 311 comments"
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "meta": "526 points · 253 comments"
     },
     {
       "id": "devto-5338148",
@@ -170,20 +170,20 @@
       "meta": "denoland/deno"
     },
     {
-      "id": "hn-51017768",
+      "id": "hn-51025260",
       "source": "hn",
-      "title": "The bitter lesson is still upon us",
+      "title": "Beating optimized CUDA with ordinary Rust",
       "summary": "",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "meta": "221 points · 119 comments"
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "meta": "378 points · 144 comments"
     },
     {
-      "id": "devto-5321289",
+      "id": "devto-5325484",
       "source": "devto",
-      "title": "music monday",
-      "summary": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,...",
-      "url": "https://dev.to/star123/music-monday-7be",
-      "meta": "Sᴛᴀʀ⭐ · music, necoz"
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
+      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "meta": "Sarvar Nadaf · devchallenge, sentrychallenge, ai"
     }
   ]
 }
