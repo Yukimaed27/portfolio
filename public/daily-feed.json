@@ -1,85 +1,13 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
     {
-      "id": "hn-51033885",
+      "id": "hn-51027595",
       "source": "hn",
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "title": "Open-source AI backers are organizing for a Washington fight",
       "summary": "",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "meta": "445 points · 203 comments"
-    },
-    {
-      "id": "devto-5331622",
-      "source": "devto",
-      "title": "I'm going on parental leave",
-      "summary": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
-      "url": "https://dev.to/ben/im-going-on-parental-leave-41kg",
-      "meta": "Ben Halpern · devjournal, news, watercooler"
-    },
-    {
-      "id": "gh-microsoft/TypeScript-v7.1.2",
-      "source": "github",
-      "title": "TypeScript v7.1.2",
-      "summary": "TypeScript 7.1.2",
-      "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
-      "meta": "microsoft/TypeScript"
-    },
-    {
-      "id": "hn-51025885",
-      "source": "hn",
-      "title": "Shellvetica",
-      "summary": "",
-      "url": "https://eieio.games/shellvetica/",
-      "meta": "1179 points · 155 comments"
-    },
-    {
-      "id": "devto-5335537",
-      "source": "devto",
-      "title": "What's Your Chinese Zodiac Animal? Join The Third Cup's New Year Postcard Event",
-      "summary": "Find your Chinese zodiac animal and make a bilingual Lunar New Year postcard at The Third Cup’s first...",
-      "url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94",
-      "meta": "xulingfeng · community, discuss, showdev"
-    },
-    {
-      "id": "gh-nodejs/node-v27.0.0-alpha.0.5.0",
-      "source": "github",
-      "title": "node v27.0.0-alpha.0.5.0",
-      "summary": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
-      "meta": "nodejs/node"
-    },
-    {
-      "id": "hn-50999769",
-      "source": "hn",
-      "title": "We are entering the software singularity",
-      "summary": "",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "meta": "761 points · 1101 comments"
-    },
-    {
-      "id": "devto-5333449",
-      "source": "devto",
-      "title": "The worst advice juniors get is \"just build something\"",
-      "summary": "Every thread about getting into tech ends the same way. Build something. Put it on GitHub. Employers...",
-      "url": "https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m",
-      "meta": "Maame Afua A. P. Fordjour · discuss, beginners, career"
-    },
-    {
-      "id": "gh-vitejs/vite-v8.4.6",
-      "source": "github",
-      "title": "vite v8.4.6",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
-      "meta": "vitejs/vite"
-    },
-    {
-      "id": "hn-51010247",
-      "source": "hn",
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "summary": "",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "meta": "184 points · 122 comments"
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "meta": "1665 points · 593 comments"
     },
     {
       "id": "devto-5328394",
@@ -90,44 +18,44 @@
       "meta": "Dhruv Jani · devengers, opensource, discuss"
     },
     {
-      "id": "gh-pnpm/pnpm-v12.30.1",
+      "id": "gh-microsoft/TypeScript-v7.1.2",
       "source": "github",
-      "title": "pnpm v12.30.1",
-      "summary": "pnpm 12.30.1",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.1",
-      "meta": "pnpm/pnpm"
+      "title": "TypeScript v7.1.2",
+      "summary": "TypeScript 7.1.2",
+      "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+      "meta": "microsoft/TypeScript"
     },
     {
-      "id": "hn-51030851",
+      "id": "hn-51046440",
       "source": "hn",
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
       "summary": "",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "meta": "394 points · 139 comments"
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "meta": "827 points · 275 comments"
     },
     {
       "id": "devto-5337664",
       "source": "devto",
       "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
-      "summary": "Hoi hoi! 👋 Marry Christmas in advance! 🎄🎅 YAY!!! 😸🎉🎉🎉 is-kit has reached 300 GitHub stars!!!...",
+      "summary": "Hoi hoi! 👋 Merry Christmas in advance! 🎄🎅 YAY!!! 😸🎉🎉🎉 is-kit has reached 300 GitHub stars!!!...",
       "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
       "meta": "nyaomaru · typescript, opensource, webdev"
     },
     {
-      "id": "gh-spring-projects/spring-boot-v4.2.1",
+      "id": "gh-nodejs/node-v27.0.0-alpha.0.5.0",
       "source": "github",
-      "title": "spring-boot v4.2.1",
-      "summary": "",
-      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1",
-      "meta": "spring-projects/spring-boot"
+      "title": "node v27.0.0-alpha.0.5.0",
+      "summary": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
+      "meta": "nodejs/node"
     },
     {
-      "id": "hn-51026332",
+      "id": "hn-50991550",
       "source": "hn",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "title": "Getting Started with Open Models",
       "summary": "",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "meta": "453 points · 212 comments"
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "meta": "1179 points · 158 comments"
     },
     {
       "id": "devto-5351267",
@@ -138,6 +66,78 @@
       "meta": "Nick Taylor · openclawchallenge, openclaw, openshell"
     },
     {
+      "id": "gh-vitejs/vite-v8.4.6",
+      "source": "github",
+      "title": "vite v8.4.6",
+      "summary": "",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
+      "meta": "vitejs/vite"
+    },
+    {
+      "id": "hn-51045612",
+      "source": "hn",
+      "title": "What's New in Ruby 4.1",
+      "summary": "",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "meta": "192 points · 70 comments"
+    },
+    {
+      "id": "devto-5353164",
+      "source": "devto",
+      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
+      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+      "meta": "Earl Grey · ai, showdev, githubcopilot"
+    },
+    {
+      "id": "gh-pnpm/pnpm-v12.30.1",
+      "source": "github",
+      "title": "pnpm v12.30.1",
+      "summary": "pnpm 12.30.1",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.1",
+      "meta": "pnpm/pnpm"
+    },
+    {
+      "id": "hn-51041924",
+      "source": "hn",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "summary": "",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "meta": "592 points · 212 comments"
+    },
+    {
+      "id": "devto-5325484",
+      "source": "devto",
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
+      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "meta": "Sarvar Nadaf · devchallenge, sentrychallenge, ai"
+    },
+    {
+      "id": "gh-spring-projects/spring-boot-v4.2.1",
+      "source": "github",
+      "title": "spring-boot v4.2.1",
+      "summary": "",
+      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1",
+      "meta": "spring-projects/spring-boot"
+    },
+    {
+      "id": "hn-51043148",
+      "source": "hn",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "summary": "",
+      "url": "https://calif.io/research/airdrop",
+      "meta": "349 points · 105 comments"
+    },
+    {
+      "id": "devto-5345774",
+      "source": "devto",
+      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
+      "summary": "Three years of trust in a working relationship between an imperfect human and AI. Just the...",
+      "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
+      "meta": "Peter Vivo · discuss, ai, mentalhealth"
+    },
+    {
       "id": "gh-vercel/next.js-v16.5.3",
       "source": "github",
       "title": "next.js v16.5.3",
@@ -146,20 +146,20 @@
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-51030873",
+      "id": "hn-51036098",
       "source": "hn",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "summary": "",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "meta": "526 points · 253 comments"
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "meta": "885 points · 1095 comments"
     },
     {
-      "id": "devto-5338148",
+      "id": "devto-5356216",
       "source": "devto",
-      "title": "c-bytes - Fail Fast On Allocation Failure",
-      "summary": "In C, we use malloc() function from stdlib.h header file, for heap memory allocation. #include...",
-      "url": "https://dev.to/necoz/c-bytes-fail-fast-on-allocation-failure-250n",
-      "meta": "csm · beginners, c, tutorial"
+      "title": "My account got suspended, because of my own tool 😢",
+      "summary": "I wasn't serious yesterday. But it happened again today. I had built a small VS Code extension...",
+      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+      "meta": "EffessDev · productivity, tools, ai"
     },
     {
       "id": "gh-denoland/deno-v2.9.10",
@@ -170,20 +170,20 @@
       "meta": "denoland/deno"
     },
     {
-      "id": "hn-51025260",
+      "id": "hn-51039008",
       "source": "hn",
-      "title": "Beating optimized CUDA with ordinary Rust",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "summary": "",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "meta": "378 points · 144 comments"
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "meta": "509 points · 233 comments"
     },
     {
-      "id": "devto-5325484",
+      "id": "devto-5322017",
       "source": "devto",
-      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
-      "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
-      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
-      "meta": "Sarvar Nadaf · devchallenge, sentrychallenge, ai"
+      "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
+      "summary": "A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions.",
+      "url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+      "meta": "𝗝𝗼𝗵𝗻 · ai, security, llm"
     }
   ]
 }
