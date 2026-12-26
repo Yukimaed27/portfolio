@@ -1,37 +1,13 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
     {
-      "id": "hn-51027595",
+      "id": "hn-51052051",
       "source": "hn",
-      "title": "Open-source AI backers are organizing for a Washington fight",
+      "title": "Freenet 1.0",
       "summary": "",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "meta": "1665 points · 593 comments"
-    },
-    {
-      "id": "devto-5328394",
-      "source": "devto",
-      "title": "DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org & 200-Star Open Source",
-      "summary": "DEVengers, Deploy! 🚀 Welcome to Issue #2 of DEVengers Weekly — our community-run digest spotlighting...",
-      "url": "https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1",
-      "meta": "Dhruv Jani · devengers, opensource, discuss"
-    },
-    {
-      "id": "gh-microsoft/TypeScript-v7.1.2",
-      "source": "github",
-      "title": "TypeScript v7.1.2",
-      "summary": "TypeScript 7.1.2",
-      "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
-      "meta": "microsoft/TypeScript"
-    },
-    {
-      "id": "hn-51046440",
-      "source": "hn",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "summary": "",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "meta": "827 points · 275 comments"
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "meta": "1200 points · 414 comments"
     },
     {
       "id": "devto-5337664",
@@ -42,20 +18,20 @@
       "meta": "nyaomaru · typescript, opensource, webdev"
     },
     {
-      "id": "gh-nodejs/node-v27.0.0-alpha.0.5.0",
+      "id": "gh-microsoft/TypeScript-v7.1.2",
       "source": "github",
-      "title": "node v27.0.0-alpha.0.5.0",
-      "summary": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
-      "meta": "nodejs/node"
+      "title": "TypeScript v7.1.2",
+      "summary": "TypeScript 7.1.2",
+      "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+      "meta": "microsoft/TypeScript"
     },
     {
-      "id": "hn-50991550",
+      "id": "hn-51054158",
       "source": "hn",
-      "title": "Getting Started with Open Models",
+      "title": "End of an Era",
       "summary": "",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "meta": "1179 points · 158 comments"
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "meta": "488 points · 438 comments"
     },
     {
       "id": "devto-5351267",
@@ -66,20 +42,20 @@
       "meta": "Nick Taylor · openclawchallenge, openclaw, openshell"
     },
     {
-      "id": "gh-vitejs/vite-v8.4.6",
+      "id": "gh-nodejs/node-v27.0.0-alpha.0.5.0",
       "source": "github",
-      "title": "vite v8.4.6",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
-      "meta": "vitejs/vite"
+      "title": "node v27.0.0-alpha.0.5.0",
+      "summary": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
+      "meta": "nodejs/node"
     },
     {
-      "id": "hn-51045612",
+      "id": "hn-51050669",
       "source": "hn",
-      "title": "What's New in Ruby 4.1",
+      "title": "Inference Cooperative",
       "summary": "",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "meta": "192 points · 70 comments"
+      "url": "https://docs.inference.coop/",
+      "meta": "382 points · 129 comments"
     },
     {
       "id": "devto-5353164",
@@ -90,44 +66,44 @@
       "meta": "Earl Grey · ai, showdev, githubcopilot"
     },
     {
-      "id": "gh-pnpm/pnpm-v12.30.1",
+      "id": "gh-vitejs/vite-v8.4.6",
       "source": "github",
-      "title": "pnpm v12.30.1",
-      "summary": "pnpm 12.30.1",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.1",
+      "title": "vite v8.4.6",
+      "summary": "",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
+      "meta": "vitejs/vite"
+    },
+    {
+      "id": "hn-51052363",
+      "source": "hn",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "summary": "",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "meta": "188 points · 22 comments"
+    },
+    {
+      "id": "devto-5077196",
+      "source": "devto",
+      "title": "What was your win this week!?",
+      "summary": "👋👋👋👋 For some of you this is a holiday week, and for plenty of others it's a regular work week....",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-550e",
+      "meta": "Jess Lee · weeklyretro"
+    },
+    {
+      "id": "gh-pnpm/pnpm-v12.31.0",
+      "source": "github",
+      "title": "pnpm v12.31.0",
+      "summary": "pnpm 12.31",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.31.0",
       "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-51041924",
+      "id": "hn-51046184",
       "source": "hn",
-      "title": "Backdoor in upstream anacron since Dec 2025",
+      "title": "A proposal for a new KDE design system",
       "summary": "",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "meta": "592 points · 212 comments"
-    },
-    {
-      "id": "devto-5325484",
-      "source": "devto",
-      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
-      "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
-      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
-      "meta": "Sarvar Nadaf · devchallenge, sentrychallenge, ai"
-    },
-    {
-      "id": "gh-spring-projects/spring-boot-v4.2.1",
-      "source": "github",
-      "title": "spring-boot v4.2.1",
-      "summary": "",
-      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1",
-      "meta": "spring-projects/spring-boot"
-    },
-    {
-      "id": "hn-51043148",
-      "source": "hn",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "summary": "",
-      "url": "https://calif.io/research/airdrop",
-      "meta": "349 points · 105 comments"
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "meta": "245 points · 119 comments"
     },
     {
       "id": "devto-5345774",
@@ -138,6 +114,30 @@
       "meta": "Peter Vivo · discuss, ai, mentalhealth"
     },
     {
+      "id": "gh-spring-projects/spring-boot-v4.2.1",
+      "source": "github",
+      "title": "spring-boot v4.2.1",
+      "summary": "",
+      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1",
+      "meta": "spring-projects/spring-boot"
+    },
+    {
+      "id": "hn-51049398",
+      "source": "hn",
+      "title": "The Grug Brained Developer (2022)",
+      "summary": "",
+      "url": "https://grugbrain.dev/",
+      "meta": "675 points · 209 comments"
+    },
+    {
+      "id": "devto-5356216",
+      "source": "devto",
+      "title": "My account got suspended, because of my own tool 😢",
+      "summary": "I wasn't serious yesterday. But it happened again today. 🤯 I had built a small VS Code extension...",
+      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+      "meta": "EffessDev · productivity, tools, ai"
+    },
+    {
       "id": "gh-vercel/next.js-v16.5.3",
       "source": "github",
       "title": "next.js v16.5.3",
@@ -146,20 +146,20 @@
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-51036098",
+      "id": "hn-51053272",
       "source": "hn",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "title": "I Built a Ruby Compiler",
       "summary": "",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "meta": "885 points · 1095 comments"
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "meta": "160 points · 95 comments"
     },
     {
-      "id": "devto-5356216",
+      "id": "devto-5363632",
       "source": "devto",
-      "title": "My account got suspended, because of my own tool 😢",
-      "summary": "I wasn't serious yesterday. But it happened again today. I had built a small VS Code extension...",
-      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
-      "meta": "EffessDev · productivity, tools, ai"
+      "title": "Replying to a comment is much harder now 😖",
+      "summary": "Previously, replying to a comment was just: Read the comment Write the reply Press...",
+      "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
+      "meta": "EffessDev · discuss, ai, llm"
     },
     {
       "id": "gh-denoland/deno-v2.9.10",
@@ -170,20 +170,20 @@
       "meta": "denoland/deno"
     },
     {
-      "id": "hn-51039008",
+      "id": "hn-51047663",
       "source": "hn",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
       "summary": "",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "meta": "509 points · 233 comments"
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "meta": "226 points · 69 comments"
     },
     {
-      "id": "devto-5322017",
+      "id": "devto-5368741",
       "source": "devto",
-      "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
-      "summary": "A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions.",
-      "url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
-      "meta": "𝗝𝗼𝗵𝗻 · ai, security, llm"
+      "title": "The Third Cup: Stop-Motion All-Nighters vs. Chapter 3",
+      "summary": "In one tab, I'm pulling all-nighters tuning a 2.5D stop-motion forest animation frame by frame. In...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj",
+      "meta": "CatNight A · programming, discuss, beginners"
     }
   ]
 }
