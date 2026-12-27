@@ -1,85 +1,13 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
     {
-      "id": "hn-51052051",
+      "id": "hn-51071146",
       "source": "hn",
-      "title": "Freenet 1.0",
+      "title": "Dav1d 1.6.0 Concorde",
       "summary": "",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "meta": "1200 points · 414 comments"
-    },
-    {
-      "id": "devto-5337664",
-      "source": "devto",
-      "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
-      "summary": "Hoi hoi! 👋 Merry Christmas in advance! 🎄🎅 YAY!!! 😸🎉🎉🎉 is-kit has reached 300 GitHub stars!!!...",
-      "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
-      "meta": "nyaomaru · typescript, opensource, webdev"
-    },
-    {
-      "id": "gh-microsoft/TypeScript-v7.1.2",
-      "source": "github",
-      "title": "TypeScript v7.1.2",
-      "summary": "TypeScript 7.1.2",
-      "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
-      "meta": "microsoft/TypeScript"
-    },
-    {
-      "id": "hn-51054158",
-      "source": "hn",
-      "title": "End of an Era",
-      "summary": "",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "meta": "488 points · 438 comments"
-    },
-    {
-      "id": "devto-5351267",
-      "source": "devto",
-      "title": "I Built an Agentic Video Editor Without Reading the Code",
-      "summary": "This is a submission for the OpenClaw Challenge: Round 2. I built a desktop video editor and used it...",
-      "url": "https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
-      "meta": "Nick Taylor · openclawchallenge, openclaw, openshell"
-    },
-    {
-      "id": "gh-nodejs/node-v27.0.0-alpha.0.5.0",
-      "source": "github",
-      "title": "node v27.0.0-alpha.0.5.0",
-      "summary": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
-      "meta": "nodejs/node"
-    },
-    {
-      "id": "hn-51050669",
-      "source": "hn",
-      "title": "Inference Cooperative",
-      "summary": "",
-      "url": "https://docs.inference.coop/",
-      "meta": "382 points · 129 comments"
-    },
-    {
-      "id": "devto-5353164",
-      "source": "devto",
-      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
-      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
-      "meta": "Earl Grey · ai, showdev, githubcopilot"
-    },
-    {
-      "id": "gh-vitejs/vite-v8.4.6",
-      "source": "github",
-      "title": "vite v8.4.6",
-      "summary": "",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
-      "meta": "vitejs/vite"
-    },
-    {
-      "id": "hn-51052363",
-      "source": "hn",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "summary": "",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "meta": "188 points · 22 comments"
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "meta": "151 points · 31 comments"
     },
     {
       "id": "devto-5077196",
@@ -90,44 +18,20 @@
       "meta": "Jess Lee · weeklyretro"
     },
     {
-      "id": "gh-pnpm/pnpm-v12.31.0",
+      "id": "gh-microsoft/TypeScript-v7.1.2",
       "source": "github",
-      "title": "pnpm v12.31.0",
-      "summary": "pnpm 12.31",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.31.0",
-      "meta": "pnpm/pnpm"
+      "title": "TypeScript v7.1.2",
+      "summary": "TypeScript 7.1.2",
+      "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+      "meta": "microsoft/TypeScript"
     },
     {
-      "id": "hn-51046184",
+      "id": "hn-51062875",
       "source": "hn",
-      "title": "A proposal for a new KDE design system",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "summary": "",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "meta": "245 points · 119 comments"
-    },
-    {
-      "id": "devto-5345774",
-      "source": "devto",
-      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
-      "summary": "Three years of trust in a working relationship between an imperfect human and AI. Just the...",
-      "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
-      "meta": "Peter Vivo · discuss, ai, mentalhealth"
-    },
-    {
-      "id": "gh-spring-projects/spring-boot-v4.2.1",
-      "source": "github",
-      "title": "spring-boot v4.2.1",
-      "summary": "",
-      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1",
-      "meta": "spring-projects/spring-boot"
-    },
-    {
-      "id": "hn-51049398",
-      "source": "hn",
-      "title": "The Grug Brained Developer (2022)",
-      "summary": "",
-      "url": "https://grugbrain.dev/",
-      "meta": "675 points · 209 comments"
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "meta": "1065 points · 413 comments"
     },
     {
       "id": "devto-5356216",
@@ -138,20 +42,20 @@
       "meta": "EffessDev · productivity, tools, ai"
     },
     {
-      "id": "gh-vercel/next.js-v16.5.3",
+      "id": "gh-nodejs/node-v27.0.0-alpha.0.5.0",
       "source": "github",
-      "title": "next.js v16.5.3",
-      "summary": "",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
-      "meta": "vercel/next.js"
+      "title": "node v27.0.0-alpha.0.5.0",
+      "summary": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
+      "meta": "nodejs/node"
     },
     {
-      "id": "hn-51053272",
+      "id": "hn-51065904",
       "source": "hn",
-      "title": "I Built a Ruby Compiler",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "summary": "",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "meta": "160 points · 95 comments"
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "meta": "360 points · 30 comments"
     },
     {
       "id": "devto-5363632",
@@ -162,20 +66,68 @@
       "meta": "EffessDev · discuss, ai, llm"
     },
     {
-      "id": "gh-denoland/deno-v2.9.10",
+      "id": "gh-vitejs/vite-v8.4.6",
       "source": "github",
-      "title": "deno v2.9.10",
+      "title": "vite v8.4.6",
       "summary": "",
-      "url": "https://github.com/denoland/deno/releases/tag/v2.9.10",
-      "meta": "denoland/deno"
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
+      "meta": "vitejs/vite"
     },
     {
-      "id": "hn-51047663",
+      "id": "hn-51055663",
       "source": "hn",
-      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
       "summary": "",
-      "url": "https://github.com/1c3d1v3r/C-Portify",
-      "meta": "226 points · 69 comments"
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "meta": "327 points · 77 comments"
+    },
+    {
+      "id": "devto-5367613",
+      "source": "devto",
+      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+      "summary": "Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...",
+      "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
+      "meta": "Peter Vivo · opensource, discuss, gamedev"
+    },
+    {
+      "id": "gh-pnpm/pnpm-v12.31.0",
+      "source": "github",
+      "title": "pnpm v12.31.0",
+      "summary": "pnpm 12.31",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.31.0",
+      "meta": "pnpm/pnpm"
+    },
+    {
+      "id": "hn-51066416",
+      "source": "hn",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "summary": "",
+      "url": "https://ukpirateradio.co.uk/",
+      "meta": "198 points · 60 comments"
+    },
+    {
+      "id": "devto-5376327",
+      "source": "devto",
+      "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+      "summary": "What if you needed official permission to procrastinate? What if eating snacks outside scheduled...",
+      "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
+      "meta": "Puneet Kumar Mishra · webdev, javascript, showdev"
+    },
+    {
+      "id": "gh-spring-projects/spring-boot-v4.2.1",
+      "source": "github",
+      "title": "spring-boot v4.2.1",
+      "summary": "",
+      "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1",
+      "meta": "spring-projects/spring-boot"
+    },
+    {
+      "id": "hn-51061657",
+      "source": "hn",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "summary": "",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "meta": "407 points · 413 comments"
     },
     {
       "id": "devto-5368741",
@@ -184,6 +136,54 @@
       "summary": "In one tab, I'm pulling all-nighters tuning a 2.5D stop-motion forest animation frame by frame. In...",
       "url": "https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj",
       "meta": "CatNight A · programming, discuss, beginners"
+    },
+    {
+      "id": "gh-vercel/next.js-v16.5.3",
+      "source": "github",
+      "title": "next.js v16.5.3",
+      "summary": "",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+      "meta": "vercel/next.js"
+    },
+    {
+      "id": "hn-51066798",
+      "source": "hn",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "summary": "",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "meta": "176 points · 42 comments"
+    },
+    {
+      "id": "devto-5368516",
+      "source": "devto",
+      "title": "i Was Learning Programming Wrong for 4 Years",
+      "summary": "A few days back, while learning networking, I had a very basic doubt. If DNS already gave me the IP...",
+      "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
+      "meta": "Taqui · productivity, programming, network"
+    },
+    {
+      "id": "gh-denoland/deno-v2.9.10",
+      "source": "github",
+      "title": "deno v2.9.10",
+      "summary": "",
+      "url": "https://github.com/denoland/deno/releases/tag/v2.9.10",
+      "meta": "denoland/deno"
+    },
+    {
+      "id": "hn-51057952",
+      "source": "hn",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "summary": "",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "meta": "234 points · 69 comments"
+    },
+    {
+      "id": "devto-5357033",
+      "source": "devto",
+      "title": "Free Coffee for Anyone Who Doesn't Ask",
+      "summary": "At 9 PM on Christmas Eve, Dennis had a window seat, total confidence and no coffee. The confidence...",
+      "url": "https://dev.to/thethirdcup/free-coffee-for-anyone-who-doesnt-ask-2d1e",
+      "meta": "Shubhra Pokhariya · discuss, watercooler, ai"
     }
   ]
 }
