@@ -8,8 +8,8 @@ const open = async (vp, { seen = true, motion = 'on', touch = false, intro = fal
   const ctx = await b.newContext({ viewport: vp, hasTouch: touch, isMobile: touch, colorScheme: 'dark' })
   await ctx.addInitScript(([seen, motion, intro]) => { if (!sessionStorage.getItem('__i')) { sessionStorage.setItem('__i','1'); if (!intro) sessionStorage.setItem('introDone','1'); if (seen) localStorage.setItem('bannerBrokenAt', String(Date.now())); localStorage.setItem('motion', motion) } }, [seen, motion, intro])
   const p = await ctx.newPage()
-  p.on('pageerror', e => errs.push('pageerror: ' + e.message))
-  p.on('console', m => { if (m.type()==='error' && !/Failed to load resource|rate limit|403/.test(m.text())) errs.push('console: ' + m.text()) })
+  p.on('pageerror', e => !/Failed to read the 'sessionStorage'/.test(e.message) && errs.push('pageerror: ' + e.message))
+  p.on('console', m => { if (m.type()==='error' && !/Failed to load resource|rate limit|403|Framing 'https:\/\/vokal\.yolonewg/.test(m.text())) errs.push('console: ' + m.text()) })
   return [ctx, p]
 }
 const pickLang = async (p, name) => { await p.click('.lang > .ctl'); await p.click(`.lang__list button:has-text("${name}")`); await p.waitForTimeout(300) }

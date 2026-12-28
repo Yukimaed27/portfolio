@@ -184,3 +184,4 @@ Pendiente (ver `CONTENIDO.md`): repos (Vokal 404 = privado; Yurstore privado), t
 
 ## 2026-12-28 — Vokal en línea
 Vokal ya está desplegada en https://vokal.yolonewg.workers.dev: `embed`+`demo` en `projects.ts`, origen añadido a `frame-src` (vercel.json y public/_headers), pruebas e2e actualizadas (3 tarjetas en vivo). **PENDIENTE EN VOKAL (Yohaldo):** su Worker responde `X-Frame-Options: DENY` y `frame-ancestors 'none'`, por lo que la subventana sale en blanco. Hay que quitar `X-Frame-Options` y poner `frame-ancestors 'self' https://<dominio del portfolio> http://localhost:5173`. Repo de Vokal privado: sin botón de código.
+(2026-12-28) `packageManager` subido a pnpm@12.30.1: `pnpm audit` avisó de un fallo crítico en pnpm >=12.0 <12.10 (GHSA-jg5c-8mvg-5wph). Pruebas: e2e 144/144, seguridad 52/52.
