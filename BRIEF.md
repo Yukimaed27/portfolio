@@ -20,7 +20,7 @@ Sitio estático en Vite, React y TypeScript, con efectos 3D cargados solo cuando
 | Base | Vite + React + TypeScript | Rápido, conocido y fácil de desplegar como sitio estático |
 | Estilos | CSS moderno con variables de diseño (tokens) | Control total del look, sin kits de componentes genéricos |
 | Animación | GSAP con ScrollTrigger y Lenis | Scroll suave, revelado de titulares, curvas finas |
-| 3D y ruptura del banner | Three.js (con React Three Fiber) | Fragmentos con púas, fondo 3D discreto y distorsión en tarjetas |
+| 3D y ruptura del banner | Canvas 2D (antes Three.js; se eliminó por no verse y pesar) | Fragmentos con púas, fondo 3D discreto y distorsión en tarjetas |
 | Idiomas | i18next | Español, inglés y alemán, con detección del navegador |
 | GitHub | API pública de GitHub, usuario Yukimaed27 | Lista de repositorios públicos siempre al día |
 | Despliegue | Vercel o Netlify, repo en GitHub | Gratis, con vista previa por rama |

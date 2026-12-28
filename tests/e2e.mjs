@@ -41,7 +41,7 @@ console.log('\n[Banner]')
 { const [c,p] = await open({width:1280,height:800},{seen:false, motion:'off'}); await p.goto(URL); await p.waitForTimeout(800)
   ok('no banner when animations are off', await p.locator('.banner').count()===0); await c.close() }
 { const [c,p] = await open({width:390,height:780},{seen:false, touch:true}); await p.goto(URL); await p.waitForTimeout(700)
-  ok('mobile uses light banner (no WebGL canvas)', await p.locator('.banner--lite').count()===1 && await p.locator('.banner__canvas').count()===0)
+  ok('mobile uses light banner (halves, no WebGL)', await p.locator('.banner--lite').count()===1 && await p.locator('.banner__canvas').count()===0)
   await p.touchscreen.tap(200,300); await p.waitForTimeout(1500); ok('mobile banner breaks on tap', await p.locator('.banner').count()===0); await c.close() }
 
 console.log('\n[Terminal emergente: muro → terminal → página]')

@@ -1,7 +1,7 @@
 import {
   siApachejmeter, siC, siCplusplus, siCss, siCucumber, siDocker, siExpress, siFigma, siGit, siGithub, siGo, siHtml5,
   siJavascript, siLinuxmint, siMariadb, siMysql, siNextdotjs, siNodedotjs, siOpenjdk, siPhp, siPostgresql, siPostman,
-  siPnpm, siPrisma, siPython, siReact, siSelenium, siSpringboot, siSupabase, siThreedotjs, siTypescript, siUnity, siVite,
+  siPnpm, siPrisma, siPython, siReact, siSelenium, siSpringboot, siSupabase, siTypescript, siUnity, siVite,
 } from 'simple-icons'
 
 export type Logo = { path?: string; hex: string; mono?: string }
@@ -25,7 +25,6 @@ export const LOGOS: Record<string, Logo> = {
   React: { path: siReact.path, hex: siReact.hex },
   'Next.js': { path: siNextdotjs.path, hex: siNextdotjs.hex },
   Vite: { path: siVite.path, hex: siVite.hex },
-  'Three.js': { path: siThreedotjs.path, hex: siThreedotjs.hex },
   Figma: { path: siFigma.path, hex: siFigma.hex },
   'Node.js': { path: siNodedotjs.path, hex: siNodedotjs.hex },
   Express: { path: siExpress.path, hex: siExpress.hex },

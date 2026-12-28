@@ -19,7 +19,7 @@ export const DOCS: Record<string, string> = {
   React: 'https://react.dev/',
   'Next.js': 'https://nextjs.org/docs',
   Vite: 'https://vite.dev/guide/',
-  'Three.js': 'https://threejs.org/docs/',
+  Canvas: 'https://developer.mozilla.org/docs/Web/API/Canvas_API',
   Figma: 'https://help.figma.com/',
   'Node.js': 'https://nodejs.org/docs/latest/api/',
   Express: 'https://expressjs.com/',

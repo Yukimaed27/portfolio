@@ -1,10 +1,7 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useMotionOn } from '../hooks/usePrefs'
-import CircuitField from './CircuitField'
-import type { Impact } from './Shatter'
-
-const Shatter = lazy(() => import('./Shatter'))
+import CircuitField, { type Impact } from './CircuitField'
 
 const WEEK = 7 * 24 * 60 * 60 * 1000
 const KEY = 'bannerBrokenAt'
@@ -31,7 +28,6 @@ export default function Banner({ onBreak, onGone }: Props) {
   const [impact, setImpact] = useState<Impact | null>(null)
   const [twist, setTwist] = useState<{ r: number; y: number; s: number }[]>([])
   const [count, setCount] = useState<number | null>(null)
-  const [ready, setReady] = useState(false)
   const broken = useRef(false)
   const gone = useRef(false)
 
@@ -50,8 +46,8 @@ export default function Banner({ onBreak, onGone }: Props) {
     setTwist(Array.from({ length: 40 }, () => ({ r: (Math.random() - 0.5) * 34, y: (Math.random() - 0.5) * 0.3, s: 0.9 + Math.random() * 0.35 })))
     setImpact(at)
     onBreak()
-    if (lite) window.setTimeout(finish, 1500)
-  }, [onBreak, lite, finish])
+    window.setTimeout(finish, 1500)
+  }, [onBreak, finish])
 
   // Con las animaciones apagadas no hay banner.
   useEffect(() => { if (!motion) { broken.current = true; onBreak(); finish() } }, [motion, onBreak, finish])
@@ -80,7 +76,7 @@ export default function Banner({ onBreak, onGone }: Props) {
 
   // Inactividad: a los 8 s aparece "¿Estás ahí?" y una cuenta de 5 s rompe el banner solo.
   useEffect(() => {
-    if (!motion || (!lite && !ready)) return // el reloj de inactividad empieza cuando el muro ya se ve
+    if (!motion) return
     let tick = 0
     const idle = window.setTimeout(() => {
       let n = COUNT_FROM
@@ -91,21 +87,15 @@ export default function Banner({ onBreak, onGone }: Props) {
       }, 1000)
     }, IDLE_MS)
     return () => { clearTimeout(idle); clearInterval(tick) }
-  }, [motion, lite, ready, breakNow])
+  }, [motion, breakNow])
 
   return (
     <div className={`banner${impact ? ' banner--breaking' : ''}${lite ? ' banner--lite' : ''}`} role="dialog" aria-modal="true" aria-label={t('banner.enter')}>
-      {lite ? (
+      {lite && (
         <>
           <div className="banner__half banner__half--a" />
           <div className="banner__half banner__half--b" />
         </>
-      ) : (
-        <Suspense fallback={null}>
-          <div className={`banner__stage${ready ? ' is-ready' : ''}`}>
-            <Shatter impact={impact} onReady={() => setReady(true)} onDone={finish} />
-          </div>
-        </Suspense>
       )}
       <CircuitField impact={impact} />
       <div className="banner__content">

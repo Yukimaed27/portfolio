@@ -1,19 +1,20 @@
 import { useEffect, useRef } from 'react'
-import type { Impact } from './Shatter'
+export type Impact = { x: number; y: number } // coordenadas normalizadas (-1..1)
 
 /* ───────── Ajustes ───────── */
-const COLORS = ['#22e5ff', '#ff3df0', '#9a6bff', '#a6ff3d', '#ffb629'] // cian, magenta, violeta, lima, ámbar (uno por ruta)
-const RADIUS_VMIN = 0.2 // radio de la linterna (fracción del lado menor de la pantalla)
-const DENSITY = 5.2 // rutas por cada 100 000 px²
-const SPEED = 420 // velocidad de las cargas (px/s)
+const COLORS = ['#9a86ff', '#4d8dff', '#7b6dff', '#6fd3f0', '#b9a9ff'] // violeta, azul, índigo, cian suave y lavanda: la paleta de la web (uno por ruta)
+const RADIUS_VMIN = 0.16 // radio de la linterna (fracción del lado menor de la pantalla)
+const DENSITY = 4 // rutas por cada 100 000 px²
+const SPEED = 360 // velocidad de las cargas (px/s)
 const GROW = 900 // velocidad a la que una pista se dibuja desde el cursor (px/s)
 const FADE = 1.3 // segundos que tarda en apagarse una pista
 const WAVE_SPEED = 1700 // velocidad de la onda del clic (px/s)
-const WAVE_WIDTH = 70 // grosor de la onda (px)
-const IDLE_ALPHA = 0.022 // lo poco que se ve la placa en reposo
-const SAMPLE = 5 // separación de las muestras a lo largo de cada pista (px)
-const MAX_CHARGES = 140
-const TAIL = 80 // largo de la estela de una carga (px)
+const WAVE_WIDTH = 55 // grosor de la onda (px)
+const IDLE_ALPHA = 0.016 // lo poco que se ve la placa en reposo
+const GLOW = 0.5 // intensidad general (1 = máximo; todo se multiplica por GLOW × 2)
+const SAMPLE = 6 // separación de las muestras a lo largo de cada pista (px)
+const MAX_CHARGES = 60
+const TAIL = 64 // largo de la estela de una carga (px)
 
 type Pt = { x: number; y: number }
 type Shape = 'circle' | 'square' | 'hex' | 'chip'
@@ -99,7 +100,7 @@ function drawNode(ctx: CanvasRenderingContext2D, n: Node, size: number, color: s
   if (a < 0.02) return
   ctx.save()
   ctx.translate(n.x, n.y)
-  ctx.lineWidth = 1.6
+  ctx.lineWidth = 1.3
   ctx.strokeStyle = rgba(color, a)
   ctx.fillStyle = rgba(color, a * 0.22)
   ctx.beginPath()
@@ -122,10 +123,11 @@ export default function CircuitField({ impact }: { impact: Impact | null }) {
   const ref = useRef<HTMLCanvasElement>(null)
   const idleRef = useRef<HTMLCanvasElement>(null)
   const waveRequest = useRef<((x: number, y: number) => void) | null>(null)
+  const breakAt = useRef(0)
 
   // El clic (o la ruptura automática) lanza una onda desde ese punto.
   useEffect(() => {
-    if (impact) waveRequest.current?.((impact.x * 0.5 + 0.5) * innerWidth, (0.5 - impact.y * 0.5) * innerHeight)
+    if (impact) { breakAt.current = performance.now(); waveRequest.current?.((impact.x * 0.5 + 0.5) * innerWidth, (0.5 - impact.y * 0.5) * innerHeight) }
   }, [impact])
 
   useEffect(() => {
@@ -145,8 +147,10 @@ export default function CircuitField({ impact }: { impact: Impact | null }) {
     const resize = () => {
       w = innerWidth; h = innerHeight
       dpr = Math.min(1.5, devicePixelRatio || 1)
-      for (const c of [canvas, idle]) { c.width = Math.round(w * dpr); c.height = Math.round(h * dpr) }
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ictx.setTransform(dpr, 0, 0, dpr, 0, 0)
+      const ddpr = Math.min(1.15, dpr) // la capa de efectos se repinta cada fotograma: resolución contenida
+      idle.width = Math.round(w * dpr); idle.height = Math.round(h * dpr)
+      canvas.width = Math.round(w * ddpr); canvas.height = Math.round(h * ddpr)
+      ctx.setTransform(ddpr, 0, 0, ddpr, 0, 0); ictx.setTransform(dpr, 0, 0, dpr, 0, 0)
       radius = Math.min(w, h) * RADIUS_VMIN + 40
       nodeSize = Math.max(6, Math.min(10, Math.min(w, h) / 70))
       routes = buildBoard(w, h)
@@ -191,6 +195,7 @@ export default function CircuitField({ impact }: { impact: Impact | null }) {
     const energyAt = (r: Route, s: number) => r.E[Math.max(0, Math.min(r.E.length - 1, Math.round(s / SAMPLE)))]
 
     const frame = (now: number) => {
+      if (breakAt.current && now - breakAt.current > 1800) { ctx.clearRect(0, 0, w, h); return } // el banner ya se desvaneció: se detiene el bucle
       raf = requestAnimationFrame(frame)
       const dt = Math.min(0.05, (now - last) / 1000)
       last = now
@@ -234,16 +239,21 @@ export default function CircuitField({ impact }: { impact: Impact | null }) {
         wv.t += dt
         const rad = wv.t * WAVE_SPEED
         if (rad > Math.hypot(w, h) + WAVE_WIDTH * 2) { waves.splice(k, 1); continue }
+        const lo2 = Math.max(0, rad - WAVE_WIDTH) ** 2, hi2 = (rad + WAVE_WIDTH) ** 2
         for (const r of routes) {
+          // la onda solo toca esta pista si el anillo cruza su caja
+          const nx = Math.max(r.x0, Math.min(wv.x, r.x1)), ny = Math.max(r.y0, Math.min(wv.y, r.y1))
+          const fx = Math.max(Math.abs(wv.x - r.x0), Math.abs(wv.x - r.x1)), fy = Math.max(Math.abs(wv.y - r.y0), Math.abs(wv.y - r.y1))
+          if ((nx - wv.x) ** 2 + (ny - wv.y) ** 2 > hi2 || fx * fx + fy * fy < lo2) continue
           let hit = false
           for (let i = 0; i < r.xs.length; i++) {
-            const dist = Math.hypot(r.xs[i] - wv.x, r.ys[i] - wv.y)
-            if (Math.abs(dist - rad) < WAVE_WIDTH) { r.E[i] = Math.max(r.E[i], 1 - Math.abs(dist - rad) / WAVE_WIDTH * 0.4); hit = true }
+            const dx = r.xs[i] - wv.x, dy = r.ys[i] - wv.y, d2 = dx * dx + dy * dy
+            if (d2 > lo2 && d2 < hi2) { const v = 0.75 * (1 - Math.abs(Math.sqrt(d2) - rad) / WAVE_WIDTH); if (v > r.E[i]) r.E[i] = v; hit = true }
           }
           if (hit && r.wave !== wv.id) { r.wave = wv.id; spawn(r, Math.random() * r.len, Math.random() < 0.5 ? 1 : -1) }
-          for (const n of r.nodes) if (Math.abs(Math.hypot(n.x - wv.x, n.y - wv.y) - rad) < WAVE_WIDTH) n.flash = 1
+          for (const n of r.nodes) { const d2 = (n.x - wv.x) ** 2 + (n.y - wv.y) ** 2; if (d2 > lo2 && d2 < hi2) n.flash = 0.9 }
         }
-        ctx.strokeStyle = `rgba(190,200,255,${(0.16 * Math.max(0, 1 - rad / Math.hypot(w, h))).toFixed(3)})`
+        ctx.strokeStyle = `rgba(185,169,255,${(0.1 * Math.max(0, 1 - rad / Math.hypot(w, h))).toFixed(3)})`
         ctx.lineWidth = 1.2
         ctx.beginPath(); ctx.arc(wv.x, wv.y, rad, 0, Math.PI * 2); ctx.stroke()
       }
@@ -255,7 +265,7 @@ export default function CircuitField({ impact }: { impact: Impact | null }) {
         let any = false
         for (let i = 0; i < E.length; i++) if (E[i] > 0) { E[i] = Math.max(0, E[i] - dt / FADE); any = true }
         for (const n of r.nodes) n.flash = Math.max(0, n.flash - dt / 0.9)
-        if (!any) { for (const n of r.nodes) { if (n.flash > 0) { drawNode(ctx, n, nodeSize, r.color, n.flash); alive = true } } continue }
+        if (!any) { for (const n of r.nodes) { if (n.flash > 0) { drawNode(ctx, n, nodeSize, r.color, n.flash * GLOW * 2); alive = true } } continue }
         alive = true
         const bk: number[][] = [[], [], [], []]
         for (let i = 0; i < E.length - 1; i++) {
@@ -267,11 +277,11 @@ export default function CircuitField({ impact }: { impact: Impact | null }) {
           const a = (q + 0.6) / 4
           ctx.beginPath()
           for (const i of list) { ctx.moveTo(r.xs[i], r.ys[i]); ctx.lineTo(r.xs[i + 1], r.ys[i + 1]) }
-          ctx.strokeStyle = rgba(r.color, a * 0.17); ctx.lineWidth = 6; ctx.stroke() // resplandor
-          ctx.strokeStyle = rgba(r.color, a * 0.9); ctx.lineWidth = 1.5; ctx.stroke() // núcleo
+          ctx.strokeStyle = rgba(r.color, a * 0.1 * GLOW * 2); ctx.lineWidth = 4; ctx.stroke() // resplandor
+          ctx.strokeStyle = rgba(r.color, a * 0.75 * GLOW * 2); ctx.lineWidth = 1.2; ctx.stroke() // núcleo
         })
         const ends = [E[0], E[E.length - 1]]
-        r.nodes.forEach((n, k) => drawNode(ctx, n, nodeSize, r.color, Math.max(n.flash, ends[k] * 0.8)))
+        r.nodes.forEach((n, k) => drawNode(ctx, n, nodeSize, r.color, Math.max(n.flash, ends[k] * 0.6) * GLOW * 2))
       }
       if (alive) dirty = true
 
@@ -285,19 +295,19 @@ export default function CircuitField({ impact }: { impact: Impact | null }) {
         if (c.life <= 0) { charges.splice(k, 1); continue }
         const head = at(c.r, c.s), tail = at(c.r, Math.max(0, Math.min(c.r.len, c.s - c.dir * TAIL)))
         const grad = ctx.createLinearGradient(head.x, head.y, tail.x, tail.y)
-        grad.addColorStop(0, rgba('#ffffff', 0.7 * c.life)); grad.addColorStop(1, rgba(c.r.color, 0))
+        grad.addColorStop(0, rgba('#ffffff', 0.55 * c.life * GLOW * 2)); grad.addColorStop(1, rgba(c.r.color, 0))
         ctx.strokeStyle = grad; ctx.lineWidth = 2.4
         ctx.beginPath(); ctx.moveTo(head.x, head.y)
         const mid = at(c.r, c.s - c.dir * TAIL * 0.5); ctx.lineTo(mid.x, mid.y); ctx.lineTo(tail.x, tail.y); ctx.stroke()
-        ctx.globalAlpha = c.life
-        ctx.drawImage(sprite(c.r.color), head.x - 16, head.y - 16, 32, 32)
+        ctx.globalAlpha = c.life * GLOW * 2
+        ctx.drawImage(sprite(c.r.color), head.x - 13, head.y - 13, 26, 26)
         ctx.globalAlpha = 1
       }
     }
 
     // Ratón y dedo (la linterna sigue al puntero; en pantallas táctiles solo mientras se toca).
-    const move = (e: PointerEvent) => { ptr.x = e.clientX; ptr.y = e.clientY; ptr.on = true }
-    const down = (e: PointerEvent) => { ptr.x = e.clientX; ptr.y = e.clientY; ptr.on = true }
+    const move = (e: PointerEvent) => { ptr.x = e.clientX; ptr.y = e.clientY; ptr.on = !breakAt.current }
+    const down = (e: PointerEvent) => { ptr.x = e.clientX; ptr.y = e.clientY; ptr.on = !breakAt.current }
     const up = (e: PointerEvent) => { if (e.pointerType !== 'mouse') ptr.on = false }
     const leave = () => { ptr.on = false }
     addEventListener('pointermove', move, { passive: true })

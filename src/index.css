@@ -211,10 +211,8 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 .banner {
   position: fixed; inset: 0; z-index: 100; background: #05070d; color: #e8eaed; overflow: hidden;
 }
-.banner--breaking:not(.banner--lite) { background: transparent; pointer-events: none; }
-.banner__stage { position: absolute; inset: 0; opacity: 0; transition: opacity 1400ms var(--ease-out) 700ms; }
-.banner__stage.is-ready { opacity: 1; }
-.banner__canvas { position: absolute; inset: 0; }
+.banner--breaking:not(.banner--lite) { pointer-events: none; animation: banner-out 260ms ease 1240ms both; }
+@keyframes banner-out { from { opacity: 1; } to { opacity: 0; } }
 .banner__circuit { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0; animation: reveal-circuit 1200ms var(--ease-out) 0.5s forwards; }
 .banner--breaking .banner__circuit { animation: fade-circuit 700ms ease 850ms both; }
 @keyframes reveal-circuit { to { opacity: 1; } }
