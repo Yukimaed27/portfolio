@@ -11,7 +11,7 @@ const es = {
     animationsOn: 'Desactivar animaciones', animationsOff: 'Activar animaciones',
     themeToDark: 'Cambiar a modo noche', themeToLight: 'Cambiar a modo día',
   },
-  banner: { hint: '¿Construyamos algo?', go: '¡CONSTRUYAMOS ALGO!', idle: '¿Estás ahí?', countdown: 'Autodestrucción en {{n}}', enter: 'Entrar al portfolio' },
+  banner: { hint: '¿Construimos algo?', go: '¡HAGÁMOSLO!', idle: '¿Estás ahí?', countdown: 'Autodestrucción en {{n}}', enter: 'Entrar al portfolio' },
   intro: {
     title: 'yukastael@portfolio: ~',
     boot: ['Cargando perfil', 'Idiomas disponibles: es · en · de', 'Interfaz lista'],
@@ -92,9 +92,9 @@ const es = {
     reposLoading: 'Cargando repositorios…', reposError: 'No se pudieron cargar los repositorios.', reposEmpty: 'Aún no hay repositorios públicos.', noDescription: 'Sin descripción.', otherLang: 'Otros',
   },
   projects: {
-    lead: 'Los proyectos desplegados se ejecutan aquí mismo en una subventana; los demás muestran su estado.', code: 'Código', demo: 'Demo',
+    lead: 'Los tres proyectos están en línea: pruébalos aquí en una subventana o en una pestaña nueva.', code: 'Código', demo: 'Demo',
     top: 'Volver al inicio',
-    live: 'En vivo', soon: 'Próximamente', run: 'Abrir en subventana', details: 'Ver estado',
+    live: 'En vivo', soon: 'Próximamente', run: 'Abrir en subventana', openTab: 'Abrir en pestaña nueva', details: 'Ver estado',
     window: {
       offline: 'sin desplegar', device: 'Cambiar tamaño de la vista', mobile: 'Móvil', desktop: 'Escritorio', newTab: 'Abrir en pestaña nueva',
       loading: 'Cargando…', slow: 'Tarda más de lo normal. Prueba abrirlo en una pestaña nueva (↗).', pending: 'Pendiente de despliegue', soonHint: 'Se ejecutará aquí cuando esté en línea.',

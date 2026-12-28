@@ -7,7 +7,7 @@ const de: Resources = {
     animationsOn: 'Animationen ausschalten', animationsOff: 'Animationen einschalten',
     themeToDark: 'Zum Nachtmodus wechseln', themeToLight: 'Zum Tagmodus wechseln',
   },
-  banner: { hint: 'Sollen wir etwas bauen?', go: 'LASS UNS ETWAS BAUEN!', idle: 'Bist du da?', countdown: 'Selbstzerstörung in {{n}}', enter: 'Portfolio betreten' },
+  banner: { hint: 'Sollen wir etwas bauen?', go: "MACHEN WIR'S!", idle: 'Bist du da?', countdown: 'Selbstzerstörung in {{n}}', enter: 'Portfolio betreten' },
   intro: {
     title: 'yukastael@portfolio: ~',
     boot: ['Profil wird geladen', 'Verfügbare Sprachen: es · en · de', 'Oberfläche bereit'],
@@ -88,9 +88,9 @@ const de: Resources = {
     reposLoading: 'Repositories werden geladen…', reposError: 'Die Repositories konnten nicht geladen werden.', reposEmpty: 'Noch keine öffentlichen Repositories.', noDescription: 'Keine Beschreibung.', otherLang: 'Andere',
   },
   projects: {
-    lead: 'Veröffentlichte Projekte laufen direkt hier in einem Unterfenster; die anderen zeigen ihren Status.', code: 'Code', demo: 'Demo',
+    lead: 'Alle drei Projekte sind online: Probiere sie hier in einem Unterfenster oder in einem neuen Tab aus.', code: 'Code', demo: 'Demo',
     top: 'Nach oben',
-    live: 'Live', soon: 'Demnächst', run: 'Im Unterfenster öffnen', details: 'Status ansehen',
+    live: 'Live', soon: 'Demnächst', openTab: 'In neuem Tab öffnen', run: 'Im Unterfenster öffnen', details: 'Status ansehen',
     window: {
       offline: 'nicht veröffentlicht', device: 'Ansichtsgröße ändern', mobile: 'Mobil', desktop: 'Desktop', newTab: 'In neuem Tab öffnen',
       loading: 'Lädt…', slow: 'Das dauert länger als üblich. Öffne es besser in einem neuen Tab (↗).', pending: 'Veröffentlichung ausstehend', soonHint: 'Es läuft hier, sobald es online ist.',

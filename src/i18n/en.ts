@@ -7,7 +7,7 @@ const en: Resources = {
     animationsOn: 'Turn animations off', animationsOff: 'Turn animations on',
     themeToDark: 'Switch to night mode', themeToLight: 'Switch to day mode',
   },
-  banner: { hint: 'Shall we build something?', go: 'LET\'S BUILD SOMETHING!', idle: 'Are you there?', countdown: 'Self-destruct in {{n}}', enter: 'Enter the portfolio' },
+  banner: { hint: 'Shall we build something?', go: 'LET\'S DO IT!', idle: 'Are you there?', countdown: 'Self-destruct in {{n}}', enter: 'Enter the portfolio' },
   intro: {
     title: 'yukastael@portfolio: ~',
     boot: ['Loading profile', 'Available languages: es · en · de', 'Interface ready'],
@@ -88,9 +88,9 @@ const en: Resources = {
     reposLoading: 'Loading repositories…', reposError: 'Could not load the repositories.', reposEmpty: 'No public repositories yet.', noDescription: 'No description.', otherLang: 'Other',
   },
   projects: {
-    lead: 'Deployed projects run right here in a sub-window; the others show their status.', code: 'Code', demo: 'Demo',
+    lead: 'All three projects are live: try them here in a sub-window or in a new tab.', code: 'Code', demo: 'Demo',
     top: 'Back to the top',
-    live: 'Live', soon: 'Coming soon', run: 'Open in sub-window', details: 'View status',
+    live: 'Live', soon: 'Coming soon', openTab: 'Open in a new tab', run: 'Open in sub-window', details: 'View status',
     window: {
       offline: 'not deployed', device: 'Change view size', mobile: 'Mobile', desktop: 'Desktop', newTab: 'Open in a new tab',
       loading: 'Loading…', slow: 'This is taking longer than usual. Try opening it in a new tab (↗).', pending: 'Pending deployment', soonHint: 'It will run here once it is online.',

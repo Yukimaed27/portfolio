@@ -55,7 +55,7 @@ export default function Projects() {
             <li key={p.id} className="project">
               <Cover p={p} title={tx.title} />
               <div className="project__body">
-                <p className="project__meta">{String(i + 1).padStart(2, '0')} · {tx.role}<em data-live={p.embed || p.self ? '1' : '0'}>{p.embed || p.self ? t('projects.live') : t('projects.soon')}</em></p>
+                <p className="project__meta">{String(i + 1).padStart(2, '0')} · {tx.role}<em data-live={p.embed || p.self || p.external ? '1' : '0'}>{p.embed || p.self || p.external ? t('projects.live') : t('projects.soon')}</em></p>
                 <h3>{tx.title}</h3>
                 <p className="project__desc">{tx.desc}</p>
                 {p.langs && (
@@ -67,11 +67,13 @@ export default function Projects() {
                   </div>
                 )}
                 {p.tech.length > 0 && <ul className="project__tech">{p.tech.map((x) => <TechTag key={x} name={x} />)}</ul>}
-                <button type="button" className="project__open" onClick={() => (p.self ? scrollToTop() : setOpen(i))}>{p.self ? t('projects.top') : p.embed ? t('projects.run') : t('projects.details')}<span aria-hidden="true">{p.self ? ' ↑' : ' →'}</span></button>
-                {(repo || demo) && (
+                {p.external && demo ? (
+                  <a className="project__open" href={demo} target="_blank" rel="noopener noreferrer">{t('projects.openTab')}<span aria-hidden="true"> ↗</span></a>
+                ) : <button type="button" className="project__open" onClick={() => (p.self ? scrollToTop() : setOpen(i))}>{p.self ? t('projects.top') : p.embed ? t('projects.run') : t('projects.details')}<span aria-hidden="true">{p.self ? ' ↑' : ' →'}</span></button>}
+                {(repo || (demo && !p.external)) && (
                   <p className="project__links">
                     {repo && <a href={repo} target="_blank" rel="noopener noreferrer">{t('projects.code')}</a>}
-                    {demo && <a href={demo} target="_blank" rel="noopener noreferrer">{t('projects.demo')}</a>}
+                    {demo && !p.external && <a href={demo} target="_blank" rel="noopener noreferrer">{t('projects.demo')}</a>}
                   </p>
                 )}
               </div>

@@ -1,5 +1,5 @@
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
-import { useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef } from 'react'
 import * as THREE from 'three'
 import { cumulative, generatePCB, sample, type Pt } from '../lib/pcb'
 
@@ -132,6 +132,87 @@ function Bolts({ board, W, H, hidden }: { board: Board; W: number; H: number; hi
   )
 }
 
+const TRAIL_MAX = 56
+const TRAIL_LIFE = 2.2 // segundos que tarda en apagarse la estela
+
+/** Estela cibernética: el recorrido del mouse se "ajusta" a una rejilla y avanza en ángulos rectos, como una pista de circuito por la que viaja la señal. */
+function Trail({ W, H, hidden }: { W: number; H: number; hidden: boolean }) {
+  const tex = useMemo(glowTexture, [])
+  const pts = useRef<{ x: number; y: number; t: number }[]>([])
+  const grid = H / 34
+  const segPos = useMemo(() => new Float32Array(TRAIL_MAX * 2 * 2 * 3), [])
+  const segCol = useMemo(() => new Float32Array(TRAIL_MAX * 2 * 2 * 3), [])
+  const nodePos = useMemo(() => new Float32Array(TRAIL_MAX * 3), [])
+  const nodeCol = useMemo(() => new Float32Array(TRAIL_MAX * 3), [])
+  const lineGeo = useMemo(() => {
+    const g = new THREE.BufferGeometry()
+    g.setAttribute('position', new THREE.BufferAttribute(segPos, 3))
+    g.setAttribute('color', new THREE.BufferAttribute(segCol, 3))
+    g.setDrawRange(0, 0)
+    return g
+  }, [segPos, segCol])
+  const nodeGeo = useMemo(() => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(nodePos, 3)); g.setAttribute('color', new THREE.BufferAttribute(nodeCol, 3)); g.setDrawRange(0, 0); return g }, [nodePos, nodeCol])
+  const clock = useRef(0)
+
+  useEffect(() => {
+    const move = (e: PointerEvent) => {
+      if (e.pointerType === 'touch') return
+      const x = Math.round(((e.clientX / innerWidth - 0.5) * W) / grid) * grid
+      const y = Math.round(((0.5 - e.clientY / innerHeight) * H) / grid) * grid
+      const last = pts.current[pts.current.length - 1]
+      if (last && last.x === x && last.y === y) return
+      pts.current.push({ x, y, t: clock.current })
+      if (pts.current.length > TRAIL_MAX) pts.current.shift()
+    }
+    addEventListener('pointermove', move, { passive: true })
+    return () => removeEventListener('pointermove', move)
+  }, [W, H, grid])
+
+  useFrame((state) => {
+    const now = state.clock.elapsedTime
+    clock.current = now
+    const a = pts.current
+    while (a.length && now - a[0].t > TRAIL_LIFE) a.shift()
+    let n = 0
+    const flick = 0.75 + Math.random() * 0.25
+    const put = (x: number, y: number, k: number) => {
+      segPos[n * 3] = x; segPos[n * 3 + 1] = y; segPos[n * 3 + 2] = 0.06
+      segCol[n * 3] = 0.6 * k; segCol[n * 3 + 1] = 0.8 * k; segCol[n * 3 + 2] = 1 * k
+      n++
+    }
+    for (let i = 1; i < a.length; i++) {
+      const p = a[i - 1], q = a[i]
+      const k = Math.max(0, 1 - (now - q.t) / TRAIL_LIFE) * flick
+      const k0 = Math.max(0, 1 - (now - p.t) / TRAIL_LIFE) * flick
+      // codo: primero en horizontal y luego en vertical (como una pista de placa)
+      put(p.x, p.y, k0); put(q.x, p.y, (k0 + k) / 2)
+      put(q.x, p.y, (k0 + k) / 2); put(q.x, q.y, k)
+    }
+    lineGeo.setDrawRange(0, n)
+    lineGeo.attributes.position.needsUpdate = true
+    lineGeo.attributes.color.needsUpdate = true
+    a.forEach((q, i) => {
+      const k = Math.max(0, 1 - (now - q.t) / TRAIL_LIFE) * (i === a.length - 1 ? 1.6 : 1)
+      nodePos[i * 3] = q.x; nodePos[i * 3 + 1] = q.y; nodePos[i * 3 + 2] = 0.07
+      nodeCol[i * 3] = 0.6 * k; nodeCol[i * 3 + 1] = 0.78 * k; nodeCol[i * 3 + 2] = k
+    })
+    nodeGeo.setDrawRange(0, a.length)
+    nodeGeo.attributes.position.needsUpdate = true
+    nodeGeo.attributes.color.needsUpdate = true
+  })
+
+  return (
+    <group visible={!hidden}>
+      <lineSegments geometry={lineGeo} frustumCulled={false}>
+        <lineBasicMaterial vertexColors transparent blending={THREE.AdditiveBlending} depthTest={false} depthWrite={false} />
+      </lineSegments>
+      <points geometry={nodeGeo} frustumCulled={false}>
+        <pointsMaterial map={tex} vertexColors size={20} sizeAttenuation={false} transparent depthWrite={false} depthTest={false} blending={THREE.AdditiveBlending} />
+      </points>
+    </group>
+  )
+}
+
 function Wall({ impact, onDone }: { impact: Impact | null; onDone: () => void }) {
   const { viewport } = useThree()
   const W = viewport.width
@@ -180,6 +261,7 @@ function Wall({ impact, onDone }: { impact: Impact | null; onDone: () => void })
   return (
     <>
       <Bolts board={board} W={W} H={H} hidden={!!impact} />
+      <Trail W={W} H={H} hidden={!!impact} />
       {shards.map((s, i) => (
         <mesh key={i} ref={(el) => { meshes.current[i] = el }} geometry={s.geo} material={material} position={s.pos} />
       ))}
