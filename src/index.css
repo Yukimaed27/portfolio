@@ -209,12 +209,16 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 
 /* Banner */
 .banner {
-  position: fixed; inset: 0; z-index: 100; background: #040407; color: #e8eaed; overflow: hidden;
+  position: fixed; inset: 0; z-index: 100; background: #05070d; color: #e8eaed; overflow: hidden;
 }
 .banner--breaking:not(.banner--lite) { background: transparent; pointer-events: none; }
 .banner__stage { position: absolute; inset: 0; opacity: 0; transition: opacity 1400ms var(--ease-out) 700ms; }
 .banner__stage.is-ready { opacity: 1; }
 .banner__canvas { position: absolute; inset: 0; }
+.banner__circuit { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0; animation: reveal-circuit 1200ms var(--ease-out) 0.5s forwards; }
+.banner--breaking .banner__circuit { animation: fade-circuit 700ms ease 850ms both; }
+@keyframes reveal-circuit { to { opacity: 1; } }
+@keyframes fade-circuit { from { opacity: 1; } to { opacity: 0; } }
 .banner__content {
   position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 1.25rem;
   text-align: center; pointer-events: none; padding: 24px;
@@ -592,24 +596,16 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 @media (hover: hover) and (pointer: fine) { .rail__brand:hover { transform: translateY(-2px); filter: drop-shadow(0 4px 10px color-mix(in srgb, var(--accent) 60%, transparent)); } }
 
 
-.banner__bolts { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; transition: opacity 250ms var(--ease-out); }
-.banner--breaking .banner__bolts { opacity: 0; }
-.bolt { fill: none; stroke: #cfe0ff; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 26 3800; stroke-dashoffset: 3826; filter: drop-shadow(0 0 3px #6f9eff); animation: bolt-run 2.6s linear infinite, bolt-blink 0.45s steps(2, jump-none) infinite; }
-@keyframes bolt-run { to { stroke-dashoffset: 0; } }
-@keyframes bolt-blink { 50% { opacity: 0.35; } }
 
 
 /* Secuencia de entrada: todo oscuro; a los 2 s aparece el logo y después el texto */
 :root:not([data-motion='off']) .banner__emblem { opacity: 0; animation: reveal-logo 900ms var(--ease-out) 2s forwards; }
 :root:not([data-motion='off']) .banner__name { opacity: 0; animation: reveal-text 1000ms var(--ease-out) 2.9s forwards; }
-:root:not([data-motion='off']) .banner__bolts { opacity: 0; animation: reveal-bolts 1400ms var(--ease-out) 0.7s forwards; }
-:root:not([data-motion='off']) .banner--breaking .banner__bolts { animation: none; opacity: 0; }
 @keyframes reveal-logo {
   from { opacity: 0; transform: scale(0.94); filter: blur(8px) drop-shadow(0 0 24px rgb(154 134 255 / 0.45)); }
   to { opacity: 1; transform: none; filter: blur(0) drop-shadow(0 0 24px rgb(154 134 255 / 0.45)); }
 }
 @keyframes reveal-text { from { opacity: 0; transform: translateY(10px); filter: blur(5px); } to { opacity: 1; transform: none; filter: blur(0); } }
-@keyframes reveal-bolts { to { opacity: 1; } }
 
 /* ===== Proyectos ===== */
 .projects__lead { max-width: 60ch; }

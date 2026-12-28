@@ -17,6 +17,13 @@ const pickLang = async (p, name) => { await p.click('.lang > .ctl'); await p.cli
 console.log('\n[Banner]')
 { const [c,p] = await open({width:1280,height:800},{seen:false}); await p.goto(URL); await p.waitForTimeout(2500)
   ok('banner visible on first visit', await p.locator('.banner').count()===1)
+  ok('circuito: dos capas de canvas (placa en reposo + efectos)', await p.locator('canvas.banner__circuit').count()===2)
+  const lit = () => p.evaluate(() => { const c = document.querySelectorAll('canvas.banner__circuit')[1]; const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i] > 40) n++; return n })
+  await p.waitForTimeout(1800)
+  ok('circuito: en reposo no hay nada encendido', await lit()===0)
+  await p.evaluate(() => { for (let i = 0; i < 30; i++) document.body.dispatchEvent(new PointerEvent('pointermove', { clientX: 300 + i * 25, clientY: 300 + (i % 5) * 20, pointerType: 'mouse', bubbles: true })) })
+  await p.waitForTimeout(700)
+  ok('circuito: al pasar el cursor se encienden pistas', await lit()>200)
   ok('page behind banner is inert', await p.evaluate(()=>!!document.querySelector('[inert] .rail')))
   ok('scroll locked', await p.evaluate(()=>getComputedStyle(document.documentElement).overflow==='hidden'))
   await p.mouse.click(600,400); await p.waitForTimeout(4500)
@@ -34,7 +41,7 @@ console.log('\n[Banner]')
 { const [c,p] = await open({width:1280,height:800},{seen:false, motion:'off'}); await p.goto(URL); await p.waitForTimeout(800)
   ok('no banner when animations are off', await p.locator('.banner').count()===0); await c.close() }
 { const [c,p] = await open({width:390,height:780},{seen:false, touch:true}); await p.goto(URL); await p.waitForTimeout(700)
-  ok('mobile uses light banner (no canvas)', await p.locator('.banner--lite').count()===1 && await p.locator('canvas').count()===0)
+  ok('mobile uses light banner (no WebGL canvas)', await p.locator('.banner--lite').count()===1 && await p.locator('.banner__canvas').count()===0)
   await p.touchscreen.tap(200,300); await p.waitForTimeout(1500); ok('mobile banner breaks on tap', await p.locator('.banner').count()===0); await c.close() }
 
 console.log('\n[Terminal emergente: muro → terminal → página]')
