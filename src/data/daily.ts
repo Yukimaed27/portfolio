@@ -1,34 +1,38 @@
 import { safeUrl } from './projects'
 
 /**
- * Sección "Del día": una entrada corta (truco, concepto, historia…) que cambia cada día.
+ * Sección "Del día": una curiosidad corta (lenguajes, bases de datos, historia de la computación) que cambia cada día.
  * Los textos (título y cuerpo) viven en i18n: `daily.items[i]` en el MISMO orden que este arreglo.
  * El orden de aparición es una permutación pseudoaleatoria FIJA de la lista (ver `entryOfDay`): sin repetir hasta agotarla, igual para todos los visitantes ese día.
  * Para añadir una: agregarla aquí (al final) y su texto en es/en/de.
  * - `code`: fragmento opcional (sin comentarios traducibles). `link`: documentación o fuente https.
  */
-export type DailyCat = 'tip' | 'concept' | 'history' | 'security' | 'web' | 'tool'
+export type DailyCat = 'language' | 'database' | 'history'
 export type DailyEntry = { id: string; cat: DailyCat; code?: string; lang?: string; link: string }
 
 export const DAILY: DailyEntry[] = [
-  { id: 'git-restore', cat: 'tip', lang: 'bash', code: 'git restore archivo.txt\ngit restore --staged archivo.txt', link: 'https://git-scm.com/docs/git-restore' },
-  { id: 'binary-search', cat: 'concept', link: 'https://en.wikipedia.org/wiki/Binary_search_algorithm' },
+  { id: 'js-typeof-null', cat: 'language', lang: 'js', code: 'typeof null // \'object\'', link: 'https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/typeof' },
+  { id: 'js-floats', cat: 'language', lang: 'js', code: 'console.log(0.1 + 0.2)\n// 0.30000000000000004', link: 'https://0.30000000000000004.com/' },
+  { id: 'js-ten-days', cat: 'language', link: 'https://en.wikipedia.org/wiki/JavaScript' },
+  { id: 'python-name', cat: 'language', link: 'https://docs.python.org/3/faq/general.html#why-is-it-called-python' },
+  { id: 'python-zen', cat: 'language', lang: 'py', code: 'import this', link: 'https://peps.python.org/pep-0020/' },
+  { id: 'java-oak', cat: 'language', link: 'https://en.wikipedia.org/wiki/Java_%28programming_language%29' },
+  { id: 'c-hello-world', cat: 'language', lang: 'c', code: '#include <stdio.h>\n\nint main(void) {\n  puts("Hello, World!");\n}', link: 'https://en.wikipedia.org/wiki/%22Hello%2C_World%21%22_program' },
+  { id: 'cpp-name', cat: 'language', lang: 'cpp', code: 'int c = 0;\nc++;', link: 'https://en.wikipedia.org/wiki/C%2B%2B' },
+  { id: 'csharp-sharp', cat: 'language', link: 'https://en.wikipedia.org/wiki/C_Sharp_%28programming_language%29' },
+  { id: 'php-name', cat: 'language', link: 'https://www.php.net/manual/en/history.php.php' },
+  { id: 'sql-sequel', cat: 'database', link: 'https://en.wikipedia.org/wiki/SQL' },
+  { id: 'sql-null', cat: 'database', lang: 'sql', code: 'SELECT NULL = NULL;   -- NULL\nSELECT NULL IS NULL;  -- true', link: 'https://www.postgresql.org/docs/current/functions-comparison.html' },
+  { id: 'codd-relational', cat: 'database', link: 'https://en.wikipedia.org/wiki/Relational_model' },
+  { id: 'postgres-name', cat: 'database', link: 'https://www.postgresql.org/docs/current/history.html' },
+  { id: 'sqlite-everywhere', cat: 'database', link: 'https://www.sqlite.org/mostdeployed.html' },
+  { id: 'redis-name', cat: 'database', link: 'https://en.wikipedia.org/wiki/Redis' },
+  { id: 'btree-name', cat: 'database', link: 'https://en.wikipedia.org/wiki/B-tree' },
+  { id: 'acid-name', cat: 'database', link: 'https://en.wikipedia.org/wiki/ACID' },
+  { id: 'git-linus', cat: 'history', link: 'https://en.wikipedia.org/wiki/Git' },
   { id: 'first-bug', cat: 'history', link: 'https://en.wikipedia.org/wiki/Software_bug' },
-  { id: 'sql-injection', cat: 'security', lang: 'js', code: "db.query('SELECT * FROM users WHERE id = $1', [id])", link: 'https://owasp.org/www-community/attacks/SQL_Injection' },
-  { id: 'css-has', cat: 'web', lang: 'css', code: '.card:has(img) {\n  padding: 0;\n}', link: 'https://developer.mozilla.org/docs/Web/CSS/:has' },
-  { id: 'structured-clone', cat: 'tip', lang: 'js', code: 'const copia = structuredClone(original)', link: 'https://developer.mozilla.org/docs/Web/API/Window/structuredClone' },
-  { id: 'optional-chaining', cat: 'tip', lang: 'js', code: "const ciudad = user?.address?.city ?? 'N/D'", link: 'https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/Optional_chaining' },
-  { id: 'pnpm-store', cat: 'tool', link: 'https://pnpm.io/motivation' },
-  { id: 'idempotent', cat: 'concept', link: 'https://developer.mozilla.org/docs/Glossary/Idempotent' },
   { id: 'epoch-2038', cat: 'history', link: 'https://en.wikipedia.org/wiki/Year_2038_problem' },
-  { id: 'python-fstring', cat: 'tip', lang: 'py', code: 'x = 42\nprint(f"{x=}")', link: 'https://docs.python.org/3/reference/lexical_analysis.html#f-strings' },
-  { id: 'docker-multistage', cat: 'tool', lang: 'dockerfile', code: 'FROM node:22 AS build\nRUN pnpm build\nFROM nginx:alpine\nCOPY --from=build /app/dist /usr/share/nginx/html', link: 'https://docs.docker.com/build/building/multi-stage/' },
-  { id: 'wcag-contrast', cat: 'web', link: 'https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html' },
-  { id: 'sql-explain', cat: 'tip', lang: 'sql', code: 'EXPLAIN ANALYZE\nSELECT * FROM pedidos WHERE cliente_id = 7;', link: 'https://www.postgresql.org/docs/current/using-explain.html' },
   { id: 'conway', cat: 'history', link: 'https://en.wikipedia.org/wiki/Conway%27s_law' },
-  { id: 'ts-satisfies', cat: 'tip', lang: 'ts', code: "const colores = {\n  rojo: [255, 0, 0],\n  verde: '#0f0',\n} satisfies Record<string, string | number[]>", link: 'https://www.typescriptlang.org/docs/handbook/release-notes/typescript-4-9.html' },
-  { id: 'ctrl-r', cat: 'tool', link: 'https://www.gnu.org/software/bash/manual/html_node/Searching.html' },
-  { id: 'lazy-images', cat: 'web', lang: 'html', code: '<img src="foto.webp" alt="" loading="lazy">', link: 'https://developer.mozilla.org/docs/Web/HTML/Element/img#loading' },
 ]
 
 /** Orden fijo pseudoaleatorio (mulberry32 con semilla constante): cada día toca una entrada distinta y se recorren todas antes de repetir. */

@@ -163,7 +163,7 @@ console.log('\n[Móvil 390px]')
 
 console.log('\n[Del día]')
 { const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(900)
-  ok('del día: sección con tarjeta, título largo y enlace https (el resumen es opcional: las noticias de Hacker News no lo traen)', (await p.locator('#daily .daily__card h3').innerText()).length>10 && await p.locator('#daily .daily__foot a[href^="https://"]').count()===1 && (await p.locator('#daily .daily__text').count()===0 || (await p.locator('#daily .daily__text').innerText()).length>20))
+  ok('del día: sección con tarjeta, título largo y enlace https', (await p.locator('#daily .daily__card h3').innerText()).length>10 && await p.locator('#daily .daily__foot a[href^="https://"]').count()===1 && (await p.locator('#daily .daily__text').count()===0 || (await p.locator('#daily .daily__text').innerText()).length>20))
   const t0 = await p.locator('#daily h3').innerText()
   await p.locator('#daily .daily__nav button').first().click(); await p.waitForTimeout(300)
   ok('del día: "Ver otra" cambia la entrada y aparece "Volver a la de hoy"', (await p.locator('#daily h3').innerText())!==t0 && await p.locator('#daily .daily__nav button').count()===2)
@@ -173,28 +173,15 @@ console.log('\n[Del día]')
   ok('del día: es la misma entrada al recargar el mismo día', await (async()=>{ await p.reload(); await p.waitForTimeout(900); return (await p.locator('#daily h3').innerText())===t0 })())
   await c.close() }
 
-console.log('\n[Noticias automáticas]')
-{ const [c,p] = await open({width:1280,height:800}); await p.goto(URL); await p.waitForTimeout(1500)
-  ok('noticias: hoy toca una noticia automática (fuente + etiqueta EN + enlace https)', await p.locator('#daily .daily__cat [data-cat="news"]').count()===1 && /EN/.test(await p.locator('#daily .daily__tag').innerText()) && await p.locator('#daily .daily__foot a[href^="https://"]').count()===1)
-  const hrefs = []; for (let i=0;i<6;i++) { hrefs.push(await p.locator('#daily .daily__foot a').getAttribute('href')); await p.locator('#daily .daily__nav button').first().click(); await p.waitForTimeout(150) }
-  ok('noticias: "Ver otra" recorre varias entradas distintas', new Set(hrefs).size>=5)
-  await c.close() }
-{ // archivo hostil: javascript:, data:, HTML en el título, fuente desconocida → se descarta / se muestra como texto
-  const [c,p] = await open({width:1280,height:800}); await p.route('**/daily-feed.json', r => r.fulfill({ contentType:'application/json', body: JSON.stringify({ updated: new Date().toISOString().slice(0,10), items: [
-    { id:'a', source:'hn', title:'<img src=x onerror=window.__feed=1>Título', summary:'<script>window.__feed=1</script>texto', url:'https://example.com/ok', meta:'m' },
-    { id:'b', source:'hn', title:'malo js', summary:'', url:'javascript:window.__feed=1', meta:'' },
-    { id:'c', source:'devto', title:'malo data', summary:'', url:'data:text/html,<script>window.__feed=1</script>', meta:'' },
-    { id:'d', source:'evil', title:'fuente rara', summary:'', url:'https://example.com/x', meta:'' },
-    { id:'e', source:'github', title:'segundo bueno', summary:'', url:'https://example.com/2', meta:'' },
-    { id:'f', source:'github', title:'tercero bueno', summary:'', url:'https://example.com/3', meta:'' } ] }) }))
+console.log('\n[Curiosidades]')
+{ const [c,p] = await open({width:1280,height:800}); const pedidos = []; p.on('request', r => { if (/daily-feed/.test(r.url())) pedidos.push(r.url()) })
   await p.goto(URL); await p.waitForTimeout(1500)
-  const bad = await p.evaluate(()=>window.__feed ?? 0)
-  ok('noticias hostiles: no se ejecuta nada y no hay enlaces javascript:/data:', bad===0 && await p.locator('#daily a[href^="javascript:"], #daily a[href^="data:"]').count()===0 && await p.locator('#daily img[onerror]').count()===0)
-  await c.close() }
-{ // archivo viejo o roto → respaldo con entradas propias
-  const [c,p] = await open({width:1280,height:800}); await p.route('**/daily-feed.json', r => r.fulfill({ contentType:'application/json', body: JSON.stringify({ updated:'2020-01-01', items: [] }) }))
-  await p.goto(URL); await p.waitForTimeout(1500)
-  ok('noticias: archivo viejo → se usa el respaldo propio (sin etiqueta de noticia)', await p.locator('#daily .daily__card h3').count()===1 && await p.locator('#daily [data-cat="news"]').count()===0)
+  ok('curiosidades: sin noticias automáticas (no se pide ningún feed)', pedidos.length===0 && await p.locator('#daily [data-cat="news"], #daily .daily__tag').count()===0)
+  ok('curiosidades: categoría de lenguajes, bases de datos o historia, con texto', ['language','database','history'].includes(await p.locator('#daily .daily__cat span').getAttribute('data-cat')) && (await p.locator('#daily .daily__text').innerText()).length>60)
+  const titulos = new Set(); const cats = new Set()
+  for (let i=0;i<22;i++) { titulos.add(await p.locator('#daily h3').innerText()); cats.add(await p.locator('#daily .daily__cat span').getAttribute('data-cat')); await p.locator('#daily .daily__nav button').first().click(); await p.waitForTimeout(120) }
+  ok('curiosidades: 22 entradas distintas, de las tres categorías', titulos.size===22 && cats.size===3, [...cats].join())
+  ok('curiosidades: todos los enlaces son https', await (async()=>{ for (let i=0;i<22;i++) { const h = await p.locator('#daily .daily__foot a').getAttribute('href'); if (!h || !h.startsWith('https://')) return false; await p.locator('#daily .daily__nav button').first().click(); await p.waitForTimeout(80) } return true })())
   await c.close() }
 
 console.log('\n[404]')
