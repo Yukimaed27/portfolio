@@ -15,7 +15,7 @@ export type Project = { id: string; tech: string[]; langs?: [string, number][]; 
 
 export const PROJECTS: Project[] = [
   { id: 'yurstore', image: true, tech: ['Next.js', 'TypeScript', 'Express', 'Prisma', 'Supabase', 'pnpm'], langs: [['HTML', 50.2], ['TypeScript', 37.3], ['CSS', 9.5], ['JavaScript', 2.6], ['other', 0.4]], embed: 'https://yurstore.vercel.app', demo: 'https://yurstore.vercel.app' },
-  { id: 'vokal', image: true, langs: [['JavaScript', 90.2], ['CSS', 3.9], ['Python', 3.4], ['PLpgSQL', 1.8], ['HTML', 0.6]], tech: ['JavaScript', 'ES modules', 'HTML', 'CSS', 'Node.js'] },
+  { id: 'vokal', image: true, langs: [['JavaScript', 90.2], ['CSS', 3.9], ['Python', 3.4], ['PLpgSQL', 1.8], ['HTML', 0.6]], tech: ['JavaScript', 'ES modules', 'HTML', 'CSS', 'Node.js'], embed: 'https://vokal.yolonewg.workers.dev', demo: 'https://vokal.yolonewg.workers.dev' },
   { id: 'portfolio', self: true, image: true, langs: [['TypeScript', 56.9], ['CSS', 25.4], ['JavaScript', 17.2], ['HTML', 0.5]], tech: ['React', 'TypeScript', 'Vite', 'Three.js'], repo: 'https://github.com/Yukimaed27/portfolio' },
 ]
 
