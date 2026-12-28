@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
     {
-      "id": "hn-51071146",
+      "id": "hn-51081074",
       "source": "hn",
-      "title": "Dav1d 1.6.0 Concorde",
+      "title": "Writing Leads to Thinking",
       "summary": "",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "meta": "151 points · 31 comments"
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "meta": "579 points · 134 comments"
     },
     {
-      "id": "devto-5077196",
+      "id": "devto-5385349",
       "source": "devto",
-      "title": "What was your win this week!?",
-      "summary": "👋👋👋👋 For some of you this is a holiday week, and for plenty of others it's a regular work week....",
-      "url": "https://dev.to/devteam/what-was-your-win-this-week-550e",
-      "meta": "Jess Lee · weeklyretro"
+      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+      "summary": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
+      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+      "meta": "Sylwia Laskowska · javascript, typescript, webdev"
     },
     {
       "id": "gh-microsoft/TypeScript-v7.1.2",
@@ -26,20 +26,20 @@
       "meta": "microsoft/TypeScript"
     },
     {
-      "id": "hn-51062875",
+      "id": "hn-51080048",
       "source": "hn",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
       "summary": "",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "meta": "1065 points · 413 comments"
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "meta": "634 points · 316 comments"
     },
     {
-      "id": "devto-5356216",
+      "id": "devto-5386231",
       "source": "devto",
-      "title": "My account got suspended, because of my own tool 😢",
-      "summary": "I wasn't serious yesterday. But it happened again today. 🤯 I had built a small VS Code extension...",
-      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
-      "meta": "EffessDev · productivity, tools, ai"
+      "title": "🐾 DEV Pet Corner #12: Show Us Your Pets!",
+      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
+      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p",
+      "meta": "Hemapriya Kanagala · discuss, community, watercooler"
     },
     {
       "id": "gh-nodejs/node-v27.0.0-alpha.0.5.0",
@@ -50,20 +50,20 @@
       "meta": "nodejs/node"
     },
     {
-      "id": "hn-51065904",
+      "id": "hn-51085372",
       "source": "hn",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "title": "I Give Up on Games",
       "summary": "",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "meta": "360 points · 30 comments"
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "meta": "285 points · 235 comments"
     },
     {
-      "id": "devto-5363632",
+      "id": "devto-5384180",
       "source": "devto",
-      "title": "Replying to a comment is much harder now 😖",
-      "summary": "Previously, replying to a comment was just: Read the comment Write the reply Press...",
-      "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
-      "meta": "EffessDev · discuss, ai, llm"
+      "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
+      "summary": "🗓️ Week of 21 to 27 December 2026 · Edition №3 · The holiday table Hey friend, you made it. Take the...",
+      "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
+      "meta": "Hanzla Baig · community, startup, discuss"
     },
     {
       "id": "gh-vitejs/vite-v8.4.6",
@@ -74,20 +74,20 @@
       "meta": "vitejs/vite"
     },
     {
-      "id": "hn-51055663",
+      "id": "hn-51081476",
       "source": "hn",
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
       "summary": "",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "meta": "327 points · 77 comments"
+      "url": "https://it.arizona.edu/incident",
+      "meta": "162 points · 13 comments"
     },
     {
-      "id": "devto-5367613",
+      "id": "devto-5392489",
       "source": "devto",
-      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
-      "summary": "Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...",
-      "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
-      "meta": "Peter Vivo · opensource, discuss, gamedev"
+      "title": "The Third Cup: Uneventful Days",
+      "summary": "Christmas was over. One of the paper snowflakes on the glass by the door had started to peel. I...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac",
+      "meta": "xulingfeng · discuss, career, testing"
     },
     {
       "id": "gh-pnpm/pnpm-v12.31.0",
@@ -98,20 +98,20 @@
       "meta": "pnpm/pnpm"
     },
     {
-      "id": "hn-51066416",
+      "id": "hn-51080837",
       "source": "hn",
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "summary": "",
-      "url": "https://ukpirateradio.co.uk/",
-      "meta": "198 points · 60 comments"
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "meta": "1942 points · 552 comments"
     },
     {
-      "id": "devto-5376327",
+      "id": "devto-5386198",
       "source": "devto",
-      "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
-      "summary": "What if you needed official permission to procrastinate? What if eating snacks outside scheduled...",
-      "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
-      "meta": "Puneet Kumar Mishra · webdev, javascript, showdev"
+      "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
+      "summary": "Yet, I am pretty sure DEV.to has far more bots (at least, you come across bots more often). I was...",
+      "url": "https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675",
+      "meta": "EffessDev · discuss, career, networking"
     },
     {
       "id": "gh-spring-projects/spring-boot-v4.2.1",
@@ -122,20 +122,20 @@
       "meta": "spring-projects/spring-boot"
     },
     {
-      "id": "hn-51061657",
+      "id": "hn-51079983",
       "source": "hn",
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
       "summary": "",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "meta": "407 points · 413 comments"
+      "url": "https://status.ansible.community/",
+      "meta": "189 points · 78 comments"
     },
     {
-      "id": "devto-5368741",
+      "id": "devto-5388156",
       "source": "devto",
-      "title": "The Third Cup: Stop-Motion All-Nighters vs. Chapter 3",
-      "summary": "In one tab, I'm pulling all-nighters tuning a 2.5D stop-motion forest animation frame by frame. In...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj",
-      "meta": "CatNight A · programming, discuss, beginners"
+      "title": "Over 400 comments fixed my AI audit record",
+      "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
+      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+      "meta": "Nnamdi Felix Ibe · ai, discuss, security"
     },
     {
       "id": "gh-vercel/next.js-v16.5.3",
@@ -146,20 +146,20 @@
       "meta": "vercel/next.js"
     },
     {
-      "id": "hn-51066798",
+      "id": "hn-51072633",
       "source": "hn",
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "title": "New Collision Attacks on SHA-512",
       "summary": "",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "meta": "176 points · 42 comments"
+      "url": "https://eprint.iacr.org/2026/3595",
+      "meta": "637 points · 196 comments"
     },
     {
-      "id": "devto-5368516",
+      "id": "devto-5376327",
       "source": "devto",
-      "title": "i Was Learning Programming Wrong for 4 Years",
-      "summary": "A few days back, while learning networking, I had a very basic doubt. If DNS already gave me the IP...",
-      "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
-      "meta": "Taqui · productivity, programming, network"
+      "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+      "summary": "What if you needed official permission to procrastinate? What if eating snacks outside scheduled...",
+      "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
+      "meta": "Puneet Kumar Mishra · webdev, javascript, showdev"
     },
     {
       "id": "gh-denoland/deno-v2.9.10",
@@ -170,20 +170,20 @@
       "meta": "denoland/deno"
     },
     {
-      "id": "hn-51057952",
+      "id": "hn-51079804",
       "source": "hn",
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "title": "AI in 2050: Three obsessions and a utopia",
       "summary": "",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "meta": "234 points · 69 comments"
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "meta": "160 points · 110 comments"
     },
     {
-      "id": "devto-5357033",
+      "id": "devto-5374400",
       "source": "devto",
-      "title": "Free Coffee for Anyone Who Doesn't Ask",
-      "summary": "At 9 PM on Christmas Eve, Dennis had a window seat, total confidence and no coffee. The confidence...",
-      "url": "https://dev.to/thethirdcup/free-coffee-for-anyone-who-doesnt-ask-2d1e",
-      "meta": "Shubhra Pokhariya · discuss, watercooler, ai"
+      "title": "The Underrated Luxury of Having Time to Think.",
+      "summary": "Hi, I'm Adam. For the better part of six years, I've worked in startup environments where moving...",
+      "url": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
+      "meta": "Adam - The Developer ✨ · productivity, mentalhealth, startup"
     }
   ]
 }
