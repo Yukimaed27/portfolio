@@ -10,6 +10,7 @@ export const DOCS: Record<string, string> = {
   JavaScript: 'https://developer.mozilla.org/docs/Web/JavaScript',
   PHP: 'https://www.php.net/docs.php',
   Go: 'https://go.dev/doc/',
+  Rust: 'https://www.rust-lang.org/learn',
   TypeScript: 'https://www.typescriptlang.org/docs/',
   HTML: 'https://developer.mozilla.org/docs/Web/HTML',
   HTML5: 'https://developer.mozilla.org/docs/Web/HTML',

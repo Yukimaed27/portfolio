@@ -1,7 +1,7 @@
 import {
-  siApachejmeter, siC, siCplusplus, siCss, siCucumber, siDocker, siFigma, siGit, siGithub, siGo, siHtml5,
-  siJavascript, siLinuxmint, siMariadb, siMysql, siNodedotjs, siOpenjdk, siPhp, siPostgresql, siPostman,
-  siPython, siReact, siSelenium, siSpringboot,
+  siApachejmeter, siC, siCplusplus, siCss, siCucumber, siDocker, siExpress, siFigma, siGit, siGithub, siGo, siHtml5,
+  siJavascript, siLinuxmint, siMariadb, siMysql, siNextdotjs, siNodedotjs, siOpenjdk, siPhp, siPostgresql, siPostman,
+  siPython, siReact, siRust, siSelenium, siSpringboot, siTypescript,
 } from 'simple-icons'
 import type { SimpleIcon } from 'simple-icons'
 
@@ -12,15 +12,15 @@ export type TechGroup = { id: string; items: TechItem[] }
 export const TECH: TechGroup[] = [
   { id: 'languages', items: [
     { name: 'Java', icon: siOpenjdk }, { name: 'C++', icon: siCplusplus }, { name: 'C#', mono: 'C#' }, { name: 'C', icon: siC },
-    { name: 'Python', icon: siPython }, { name: 'JavaScript', icon: siJavascript }, { name: 'PHP', icon: siPhp },
-    { name: 'Go', icon: siGo, note: 'learning' },
+    { name: 'Python', icon: siPython }, { name: 'JavaScript', icon: siJavascript }, { name: 'TypeScript', icon: siTypescript }, { name: 'PHP', icon: siPhp },
+    { name: 'Rust', icon: siRust, note: 'intermediate' }, { name: 'Go', icon: siGo, note: 'intermediate' },
   ] },
   { id: 'frontend', items: [
     { name: 'HTML5', icon: siHtml5 }, { name: 'CSS3', icon: siCss }, { name: 'JavaScript', icon: siJavascript },
-    { name: 'React', icon: siReact }, { name: 'Figma', icon: siFigma },
+    { name: 'React', icon: siReact }, { name: 'Next.js', icon: siNextdotjs }, { name: 'Figma', icon: siFigma },
   ] },
   { id: 'backend', items: [
-    { name: 'Node.js', icon: siNodedotjs }, { name: 'Spring Boot', icon: siSpringboot },
+    { name: 'Node.js', icon: siNodedotjs }, { name: 'Express', icon: siExpress }, { name: 'Spring Boot', icon: siSpringboot },
     { name: 'RESTful APIs', mono: 'API' }, { name: 'Postman', icon: siPostman },
   ] },
   { id: 'databases', items: [

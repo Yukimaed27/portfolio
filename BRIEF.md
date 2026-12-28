@@ -4,7 +4,7 @@
 
 ## Resumen y objetivo
 
-Portfolio personal de Yohaldo Vega, desarrollador fullstack de 10.º ciclo de Ingeniería de Software, pensado para impresionar a reclutadores y equipos técnicos en los primeros segundos y demostrar su versatilidad. Este documento no contiene código: es la guía completa para construirlo con Claude Code. Lo marcado como "Decidido" lo definió Yohaldo; lo marcado como "Propuesta" se puede ajustar.
+Portfolio personal de Yohaldo Vega, desarrollador fullstack, bachiller en Ingeniería de Software, pensado para impresionar a reclutadores y equipos técnicos en los primeros segundos y demostrar su versatilidad. Este documento no contiene código: es la guía completa para construirlo con Claude Code. Lo marcado como "Decidido" lo definió Yohaldo; lo marcado como "Propuesta" se puede ajustar.
 
 - **Identidad:** Fullstack con perfil versátil (web, backend, videojuegos y móvil).
 - **Impresión buscada:** sobrio, minimalista, delicado y elegante, con espíritu Apple sin copiarlo, y sin el aspecto genérico de una página hecha por IA.
@@ -108,7 +108,7 @@ $ whoami
 Yohaldo Vega · Desarrollador Fullstack
 
 $ cat sobre-mi.txt
-Soy estudiante de Ingeniería de Software, próximo a egresar, y me mueve una curiosidad constante por aprender de todo un poco. Esa versatilidad es la que me ha permitido desempeñarme como desarrollador fullstack, con experiencia también en videojuegos y aplicaciones móviles.
+Soy bachiller en Ingeniería de Software y me mueve una curiosidad constante por aprender de todo un poco. Esa versatilidad es la que me ha permitido desempeñarme como desarrollador fullstack, con experiencia también en videojuegos y aplicaciones móviles.
 Me apasionan la tecnología y la resolución de problemas: disfruto convertir ideas complejas en soluciones claras, sólidas y bien cuidadas.
 Mis lenguajes favoritos son Java, C++ y C#.
 Estoy abierto a nuevas oportunidades y colaboraciones.
@@ -156,7 +156,7 @@ Solo el nombre con su icono, sin barras ni porcentajes. Lo más usado y valorado
 
 | Grupo | Tecnologías |
 |---|---|
-| Lenguajes | Java, C++, C#, C, Python, JavaScript, PHP, Go (en aprendizaje) |
+| Lenguajes | Java, C++, C#, C, Python, JavaScript, TypeScript, PHP, Rust (intermedio), Go (intermedio) |
 | Frontend y diseño | HTML5, CSS3, JavaScript, React, Figma |
 | Backend y APIs | Node.js, Spring Boot, APIs RESTful, Postman |
 | Bases de datos | MySQL, PostgreSQL, SQL Server, MariaDB |
@@ -182,7 +182,7 @@ Se muestran como tarjetas; al abrir una se ve la imagen del certificado. Las sei
 - **Procetradi (feb–may 2025), Process Engineer Trainee. Destacado.** Solución automatizada con Python y la API de ChatGPT (REST), con validación de la integración y de la consistencia de los datos y control de versiones con Git. Levantamiento de requerimientos y validación de funcionalidades en entornos web con la gerencia, mejorando la administración de la información en un 35 %. Pruebas continuas con despliegue iterativo y retroalimentación del usuario.
 - **Saekano Translations (feb 2021 – mar 2022):** encargado de radio y medios de comunicación. En pequeño.
 - **Transportes Margarita (nov 2019 – mar 2020):** asistente de atención al cliente. En pequeño.
-- **Educación:** Ingeniería de Software, Universidad Tecnológica del Perú, desde oct 2021, 10.º ciclo, Décimo Superior.
+- **Educación:** Ingeniería de Software, Universidad Tecnológica del Perú, oct 2021 – dic 2026, bachiller (sin «Décimo Superior»).
 
 ### Enlaces
 
