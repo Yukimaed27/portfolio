@@ -6,7 +6,7 @@ const ok = (name, cond, extra='') => { if (cond) { pass++; console.log('  ok  ',
 const errs = []
 const open = async (vp, { seen = true, motion = 'on', touch = false, intro = false } = {}) => {
   const ctx = await b.newContext({ viewport: vp, hasTouch: touch, isMobile: touch, colorScheme: 'dark' })
-  await ctx.addInitScript(([seen, motion, intro]) => { if (!sessionStorage.getItem('__i')) { sessionStorage.setItem('__i','1'); if (!intro) sessionStorage.setItem('introDone','1'); if (seen) localStorage.setItem('bannerBrokenAt', String(Date.now())); localStorage.setItem('motion', motion) } }, [seen, motion, intro])
+  await ctx.addInitScript(([seen, motion, intro]) => { if (!sessionStorage.getItem('__i')) { sessionStorage.setItem('__i','1'); if (!intro) localStorage.setItem('introDoneAt', String(Date.now())); if (seen) localStorage.setItem('bannerBrokenAt', String(Date.now())); localStorage.setItem('motion', motion) } }, [seen, motion, intro])
   const p = await ctx.newPage()
   p.on('pageerror', e => !/Failed to read the 'sessionStorage'/.test(e.message) && errs.push('pageerror: ' + e.message))
   p.on('console', m => { if (m.type()==='error' && !/Failed to load resource|rate limit|403|Framing 'https:\/\/vokal\.yolonewg/.test(m.text())) errs.push('console: ' + m.text()) })
@@ -61,6 +61,7 @@ console.log('\n[Terminal emergente: muro → terminal → página]')
   ok('al terminar la secuencia la terminal se cierra sola', await p.locator('.intro').count()===0)
   ok('y aparece la página', await p.evaluate(()=>!document.querySelector('.page').classList.contains('is-hidden') && !document.querySelector('.page').inert))
   await p.reload(); await p.waitForTimeout(800); ok('misma sesión: no repite la terminal', await p.locator('.intro').count()===0)
+  { const p2 = await c.newPage(); await p2.goto(URL); await p2.waitForTimeout(1500); ok('pestaña nueva (otra sesión): la terminal tampoco vuelve en la semana', await p2.locator('.intro').count()===0 && await p2.evaluate(()=>!!localStorage.getItem('introDoneAt'))); await p2.close() }
   await c.close() }
 { const [c,p] = await open({width:1280,height:800},{intro:true}); await p.goto(URL); await p.waitForTimeout(1800)
   ok('visita repetida (sin banner): entra directo a la terminal', await p.locator('.banner').count()===0 && await p.locator('.intro').count()===1)

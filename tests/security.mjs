@@ -41,7 +41,7 @@ const open = async ({ ls = {}, ss = {}, locale = 'es-ES', routes } = {}) => {
     window.__xss = 0
     document.addEventListener('securitypolicyviolation', (e) => (window.__csp = [...(window.__csp ?? []), e.violatedDirective + ' ' + e.blockedURI]))
     if (!sessionStorage.getItem('__seed')) {
-      sessionStorage.setItem('__seed', '1'); sessionStorage.setItem('introDone', '1')
+      sessionStorage.setItem('__seed', '1'); localStorage.setItem('introDoneAt', String(Date.now()))
       localStorage.setItem('bannerBrokenAt', String(Date.now()))
       for (const [k, v] of Object.entries(ls)) localStorage.setItem(k, v)
       for (const [k, v] of Object.entries(ss)) sessionStorage.setItem(k, v)
@@ -127,7 +127,7 @@ console.log('\n[Enlaces y DOM]')
   ok('el correo no está en el DOM ni como mailto', !/mailto:|@gmail|yohaldovegaquinto/i.test(await p.content()))
   await p.waitForTimeout(500)
   const keys = await p.evaluate(() => Object.keys(localStorage).sort())
-  ok('localStorage solo guarda claves esperadas', keys.every((k) => ['bannerBrokenAt', 'lang', 'theme', 'motion', 'i18nextLng', '__seed'].includes(k)), JSON.stringify(keys))
+  ok('localStorage solo guarda claves esperadas', keys.every((k) => ['bannerBrokenAt', 'introDoneAt', 'lang', 'theme', 'motion', 'i18nextLng', '__seed'].includes(k)), JSON.stringify(keys))
   await ctx.close()
 }
 

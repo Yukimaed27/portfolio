@@ -41,9 +41,12 @@ export default function Experience() {
 
   useEffect(() => {
     if (!pinned) return
+    let near = true // solo se calcula mientras la sección está cerca de la pantalla
+    const io = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(([e]) => { near = e.isIntersecting; if (near) onScroll() }, { rootMargin: '60% 0px' })
+    if (track.current) io?.observe(track.current)
     const onScroll = () => {
       const el = track.current
-      if (!el) return
+      if (!el || !near) return
       const r = el.getBoundingClientRect()
       const run = r.height - (stage.current?.offsetHeight ?? 0) // recorrido en el que la escena permanece fija
       const p = Math.min(0.999, Math.max(0, ((geoTop.current) - r.top) / Math.max(1, run)))
@@ -51,7 +54,7 @@ export default function Experience() {
     }
     onScroll()
     addEventListener('scroll', onScroll, { passive: true })
-    return () => removeEventListener('scroll', onScroll)
+    return () => { removeEventListener('scroll', onScroll); io?.disconnect() }
   }, [pinned, steps.length])
 
   return (

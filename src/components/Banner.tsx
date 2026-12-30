@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useMotionOn } from '../hooks/usePrefs'
+import { markSeen, seenThisWeek } from '../lib/weekly'
 import CircuitField, { type Impact } from './CircuitField'
 
-const WEEK = 7 * 24 * 60 * 60 * 1000
 const KEY = 'bannerBrokenAt'
 const IDLE_MS = 8000
 const COUNT_FROM = 5
@@ -12,11 +12,7 @@ const COUNT_FROM = 5
 export function shouldShowBanner(): boolean {
   if (document.documentElement.dataset.motion === 'off') return false
   if (new URLSearchParams(location.search).has('banner')) return true
-  try {
-    const at = Number(localStorage.getItem(KEY))
-    const now = Date.now()
-    return !(Number.isFinite(at) && at > 0 && at <= now && now - at < WEEK)
-  } catch { return true }
+  return !seenThisWeek(KEY)
 }
 
 type Props = { onBreak: () => void; onGone: () => void }
@@ -40,7 +36,7 @@ export default function Banner({ onBreak, onGone }: Props) {
   const breakNow = useCallback((at: Impact) => {
     if (broken.current) return
     broken.current = true
-    try { localStorage.setItem(KEY, String(Date.now())) } catch { /* sin almacenamiento */ }
+    markSeen(KEY)
     setCount(null)
     // Cada letra se tuerce de forma aleatoria al romper (distinto en cada clic).
     setTwist(Array.from({ length: 40 }, () => ({ r: (Math.random() - 0.5) * 34, y: (Math.random() - 0.5) * 0.3, s: 0.9 + Math.random() * 0.35 })))

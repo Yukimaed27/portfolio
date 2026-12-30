@@ -351,6 +351,7 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 
 /* Página: oculta mientras corre la terminal emergente y aparece cuando ésta se cierra */
 .page { transition: opacity 800ms var(--ease-out); }
+.page[data-covered='true'] { visibility: hidden; } /* mientras el banner la tapa no se pinta */
 .page.is-hidden { opacity: 0; }
 
 /* Terminal emergente */
@@ -446,8 +447,8 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 /* Onda luminosa (ribbons): relleno suave + línea con resplandor, fluye con SMIL (sin movimiento si las animaciones están apagadas) */
 .home__wave { position: absolute; z-index: -1; left: -6%; width: 112%; bottom: 0; height: clamp(170px, 32vh, 300px); pointer-events: none; }
 .wv-line { fill: none; stroke: url(#wv-stroke); vector-effect: non-scaling-stroke; }
-.wv-glow { fill: none; stroke: url(#wv-stroke); stroke-width: 9; opacity: 0.55; vector-effect: non-scaling-stroke; }
-:root[data-theme='light'] .wv-glow { opacity: 0.25; }
+.wv-glow { fill: none; stroke: url(#wv-stroke); stroke-width: 16; stroke-linecap: round; opacity: 0.13; vector-effect: non-scaling-stroke; } /* resplandor sin filtro SVG (el desenfoque animado era muy caro) */
+:root[data-theme='light'] .wv-glow { opacity: 0.1; }
 :root[data-theme='light'] .wv-area { opacity: 0.6; }
 .b-day { display: none; }
 :root[data-theme='light'] .b-night { display: none; }
@@ -537,7 +538,7 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 .exp__company { margin: 0; line-height: 0; position: relative; overflow: hidden; font-size: 0; }
 .exp__logo { height: clamp(30px, 4.4vw, 52px); width: auto; display: block; }
 :root:not([data-motion='off']) .exp__company::after { content: ''; position: absolute; inset: 0; pointer-events: none; transform: translateX(-120%);
-  background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / 0.55) 50%, transparent 70%); mix-blend-mode: overlay; }
+  background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / 0.32) 50%, transparent 70%); }
 :root:not([data-motion='off']) .exp__company::after { animation: shine 6s ease-in-out 1.2s infinite; }
 @keyframes shine { 0% { transform: translateX(-120%); } 35%, 100% { transform: translateX(120%); } }
 .exp__head { position: relative; }
@@ -560,7 +561,7 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
     radial-gradient(35% 30% at 50% 50%, #cfd0ee 0%, transparent 80%);
   background-attachment: fixed;
 }
-:root[data-theme='light'] .rail { background: color-mix(in srgb, var(--bg) 88%, #ffffff); backdrop-filter: blur(10px); }
+:root[data-theme='light'] .rail { background: color-mix(in srgb, var(--bg) 94%, #ffffff); }
 :root[data-theme='light'] .page::before, :root[data-theme='light'] .page::after { opacity: 1; }
 /* Terminal de día: mismo aspecto que la tarjeta de "Del día" (lavanda suave, texto oscuro, borde fino) */
 :root[data-theme='light'] .term, :root[data-theme='light'] .intro__win {
@@ -574,12 +575,12 @@ section p { color: var(--text-soft); margin-top: 1rem; max-width: 52ch; }
 :root[data-theme='light'] .chip, :root[data-theme='light'] .home__photo, :root[data-theme='light'] .cert, :root[data-theme='light'] .btn {
   background-color: rgb(232 234 250 / 0.6); box-shadow: 0 1px 2px rgb(60 40 140 / 0.06), 0 10px 26px -14px rgb(60 40 140 / 0.28);
 }
-:root[data-theme='light'] .btn { border-color: color-mix(in srgb, var(--accent) 28%, transparent); backdrop-filter: blur(6px); }
+:root[data-theme='light'] .btn { border-color: color-mix(in srgb, var(--accent) 28%, transparent); }
 :root[data-theme='light'] .home__photo { box-shadow: 0 24px 50px -24px rgb(60 40 160 / 0.6); border-color: rgb(90 70 220 / 0.3); }
 :root[data-theme='light'] .home__name { background: linear-gradient(100deg, var(--text) 40%, var(--accent) 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 :root[data-theme='light'] .home__name .home__y { -webkit-text-fill-color: var(--accent); }
 :root[data-theme='light'] .wv-area { opacity: 1; }
-:root[data-theme='light'] .wv-glow { opacity: 0.5; }
+:root[data-theme='light'] .wv-glow { opacity: 0.16; }
 :root[data-theme='light'] section { border-bottom-color: rgb(72 52 170 / 0.12); }
 :root[data-theme='light'] .exp__metric { text-shadow: 0 0 40px color-mix(in srgb, var(--accent-2) 30%, transparent); }
 :root[data-theme='light'] .home__photo::after { background: linear-gradient(180deg, transparent 55%, rgb(15 13 31 / 0.85)); }

@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react'
 import { useMotionOn } from '../hooks/usePrefs'
 
 /** Capa de onda: dos formas (a, b) entre las que la curva fluye; sin animación queda en la forma a. */
@@ -20,9 +21,18 @@ function Morph({ from, to, dur, phase = 0 }: { from: string; to: string; dur: nu
 
 export default function Wave({ className }: { className?: string }) {
   const motion = useMotionOn()
+  const svg = useRef<SVGSVGElement>(null)
+  // Las ondas se morfean con SMIL en el hilo principal: fuera de pantalla se pausan.
+  useEffect(() => {
+    const el = svg.current
+    if (!el || !motion || typeof IntersectionObserver === 'undefined') return
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) el.unpauseAnimations(); else el.pauseAnimations() }, { rootMargin: '80px' })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [motion])
   const area = (d: string) => `${d} L 1260 200 L -60 200 Z`
   return (
-    <svg className={className} viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <svg ref={svg} className={className} viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true" focusable="false">
       <defs>
         <linearGradient id="wv-stroke" x1="0" x2="1" y1="0" y2="0">
           <stop offset="0" style={{ stopColor: 'var(--accent)', stopOpacity: 0 }} />
@@ -34,12 +44,11 @@ export default function Wave({ className }: { className?: string }) {
           <stop offset="0" style={{ stopColor: 'var(--accent)', stopOpacity: 0.2 }} />
           <stop offset="1" style={{ stopColor: 'var(--accent)', stopOpacity: 0 }} />
         </linearGradient>
-        <filter id="wv-blur" x="-5%" y="-60%" width="110%" height="220%"><feGaussianBlur stdDeviation="7" /></filter>
       </defs>
       <path className="wv-area" d={area(A)} fill="url(#wv-fill)">
         {motion && <Morph from={area(A)} to={area(B)} dur={12} />}
       </path>
-      <path className="wv-glow" d={A} filter="url(#wv-blur)">
+      <path className="wv-glow" d={A}>
         {motion && <Morph from={A} to={B} dur={12} />}
       </path>
       {LAYERS.map((l, i) => (
